@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Thunderbird で翻訳する方法｜貼る方法・翻訳サービス・ThunderAI</title>
-<meta name="description" content="Thunderbird で外国語のメールを翻訳する方法。翻訳サービスに貼る手順、ThunderAI の翻訳、気をつけること（機密・訳の確認）を説明します。">
+<title>Thunderbird で翻訳する方法｜翻訳アドオン・貼る方法・ThunderAI</title>
+<meta name="description" content="Thunderbird で外国語のメールを翻訳する方法。受信メールも書いたメールもその場で訳せる翻訳アドオン、翻訳サービスに貼る手順、ThunderAI、気をつけること（機密・訳の確認）を説明します。">
 <meta name="author" content="杉本 啓輔">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-honyaku/">
@@ -14,28 +14,28 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pohoda">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:title" content="Thunderbird で翻訳する方法｜貼る方法・翻訳サービス・ThunderAI">
-<meta property="og:description" content="Thunderbird で外国語のメールを翻訳する方法。翻訳サービスに貼る手順、ThunderAI の翻訳、気をつけること（機密・訳の確認）を説明します。">
+<meta property="og:title" content="Thunderbird で翻訳する方法｜翻訳アドオン・貼る方法・ThunderAI">
+<meta property="og:description" content="Thunderbird で外国語のメールを翻訳する方法。受信メールも書いたメールもその場で訳せる翻訳アドオン、翻訳サービスに貼る手順、ThunderAI、気をつけること（機密・訳の確認）を説明します。">
 <meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/thunderbird-honyaku/">
 <meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Thunderbird で翻訳する方法｜貼る方法・翻訳サービス・ThunderAI">
-<meta name="twitter:description" content="Thunderbird で外国語のメールを翻訳する方法。翻訳サービスに貼る手順、ThunderAI の翻訳、気をつけること（機密・訳の確認）を説明します。">
+<meta name="twitter:title" content="Thunderbird で翻訳する方法｜翻訳アドオン・貼る方法・ThunderAI">
+<meta name="twitter:description" content="Thunderbird で外国語のメールを翻訳する方法。受信メールも書いたメールもその場で訳せる翻訳アドオン、翻訳サービスに貼る手順、ThunderAI、気をつけること（機密・訳の確認）を説明します。">
 <meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=3">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/styles.css?v=25">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird で翻訳する方法", "description": "Thunderbird で外国語のメールを翻訳する方法。翻訳サービスに貼る手順、ThunderAI の翻訳、気をつけること（機密・訳の確認）を説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-honyaku/", "datePublished": "2026-11-22", "dateModified": "2026-11-22", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-honyaku/"}
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird で翻訳する方法", "description": "Thunderbird で外国語のメールを翻訳する方法。受信メールも書いたメールもその場で訳せる翻訳アドオン、翻訳サービスに貼る手順、ThunderAI、気をつけること（機密・訳の確認）を説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-honyaku/", "datePublished": "2026-11-22", "dateModified": "2026-12-02", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-honyaku/"}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "AI Mail Auto for Thunderbird", "item": "https://pohoda.jp/ai-mail-auto/"}, {"@type": "ListItem", "position": 3, "name": "Thunderbird で AI を使う方法 2026", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-ai/"}, {"@type": "ListItem", "position": 4, "name": "Thunderbird で翻訳する方法", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-honyaku/"}]}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird で翻訳するには？", "acceptedAnswer": {"@type": "Answer", "text": "本文をコピーして、翻訳のサービスや AI に貼る方法が手軽です。API をつなげば、ThunderAI でも翻訳できます。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird で翻訳するには？", "acceptedAnswer": {"@type": "Answer", "text": "本文をコピーして、翻訳のサービスや AI に貼る方法が手軽です。メールを開いた画面で訳したいなら、翻訳のアドオン（例：Magic Translator）を入れます。API をつなげば、ThunderAI でも翻訳できます。"}}, {"@type": "Question", "name": "Thunderbird の翻訳アドオンで、書いたメールも訳せますか？", "acceptedAnswer": {"@type": "Answer", "text": "Magic Translator は、作成画面のボタンで件名・本文・選んだ部分を訳せます（アドオンのページに記載）。訳した後に元の文へ戻すボタンもあります。"}}]}
 </script>
 </head>
 <body>
@@ -62,12 +62,12 @@
       <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">翻訳</span></div>
       <h1>Thunderbird で<wbr>翻訳する方法</h1>
       <p class="jr-lead">外国語のメールを読みたい、日本語のメールを訳して返信したい。Thunderbird で翻訳するやり方を整理します。</p>
-      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-11-22">2026年11月22日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-11-22">2026年11月22日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-02">2026年12月2日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
     </div>
   </header>
   <div class="jr-wrap jr-body">
-<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>いちばん手軽なのは、本文をコピーして翻訳のサービスや AI に貼る方法です。</li><li>ThunderAI は、API をつなげば翻訳ができます（ThunderAI のページに記載）。</li><li>機密を含むメールは、翻訳サービスにも貼らない判断が要ります。</li></ul></aside>
-<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">方法1　翻訳サービスや AI に貼る</a></li><li><a href="#s2">方法2　ThunderAI の翻訳</a></li><li><a href="#s3">気をつけること</a></li><li><a href="#s4">AI Mail Auto で翻訳はできますか</a></li></ol></nav>
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>いちばん手軽なのは、本文をコピーして翻訳のサービスや AI に貼る方法です。</li><li>メールを開いた画面のまま訳したいなら、翻訳のアドオンを入れます。Magic Translator は受信メールも、書いている途中のメールも訳せます。</li><li>ThunderAI は、API をつなげば翻訳ができます（ThunderAI のページに記載）。</li><li>機密を含むメールは、翻訳サービスにも貼らない判断が要ります。</li></ul></aside>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">方法1　翻訳サービスや AI に貼る</a></li><li><a href="#s5">方法2　翻訳のアドオンを入れる</a></li><li><a href="#s2">方法3　ThunderAI の翻訳</a></li><li><a href="#s3">気をつけること</a></li><li><a href="#s4">AI Mail Auto で翻訳はできますか</a></li></ol></nav>
 
 <h2 id="s1">方法1　翻訳サービスや AI に貼る</h2>
 <ol>
@@ -77,9 +77,31 @@
 </ol>
 <p>サービスごとの使える言語・文字数の制限・料金は、各サービスのページで確かめてください。</p>
 
-<h2 id="s2">方法2　ThunderAI の翻訳</h2>
+<h2 id="s5">方法2　翻訳のアドオンを入れる</h2>
+<p>メールを開いた画面のまま訳したいときは、翻訳のアドオンを入れます。例として、<a href="https://addons.thunderbird.net/ja/thunderbird/addon/magic-translator/">Magic Translator</a> のページに書かれていることをまとめます（2026年12月2日に確認・版 2.5.0）。</p>
+<table>
+<thead><tr><th>項目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>使える Thunderbird</td><td>128 以降</td></tr>
+<tr><td>受信メール</td><td>メールの画面の「翻訳」ボタン（Alt+Shift+T）で本文をその場で訳す。「原文」ボタンで元に戻せる。開いたときに自動で訳す設定もある</td></tr>
+<tr><td>書いているメール</td><td>作成画面のボタン（Alt+Shift+M）で、件名・本文全体・選んだ部分を訳す。元の文に戻すボタンもある</td></tr>
+<tr><td>訳すしくみ</td><td>Google 翻訳（キー不要）、DeepL の API、Gemini や OpenAI などの AI、自分の PC で動かす AI（Ollama・LM Studio）から選ぶ</td></tr>
+<tr><td>料金</td><td>アドオンは無料・オープンソース（MPL 2.0）。DeepL や AI の API は、それぞれの料金がかかる場合がある</td></tr>
+</tbody>
+</table>
+<h3>入れ方</h3>
+<ol>
+<li>Thunderbird のメニューから「アドオンとテーマ」を開きます。</li>
+<li>検索欄に「Magic Translator」と入れ、「Thunderbird に追加」を押します。</li>
+<li>アドオンの設定で、訳すしくみ（Google 翻訳・DeepL など）と、訳したい言語（日本語）を選びます。</li>
+<li>外国語のメールを開き、「翻訳」ボタンを押します。</li>
+</ol>
+<p>Google 翻訳や DeepL、外部の AI を選ぶと、訳す本文はそのサービスに送られます。会社のメールに使う前に、下の「気をつけること」を読んでください。Ollama・LM Studio を選べば、本文は自分の PC の外に出ません（アドオンのページに記載）。</p>
+<p>なお、Firefox にある組み込みの翻訳を Thunderbird にも入れてほしい、という要望は <a href="https://connect.mozilla.org/t5/ideas/firefox-translations-in-thunderbird/idc-p/27215">Mozilla Connect</a> に出ています。</p>
+
+<h2 id="s2">方法3　ThunderAI の翻訳</h2>
 <p>ThunderAI は、API をつなげば翻訳もできるアドオンです。無料のオープンソースで、Thunderbird 140 以降で使えます。くわしくは<a href="https://addons.thunderbird.net/ja/thunderbird/addon/thunderai/">ThunderAI のページ</a>と、<a href="/ai-mail-auto/articles/thunderbird-ai/">全体の記事</a>で。</p>
-<p>Thunderbird に翻訳の機能を足すアドオンは、ほかにもあるかもしれません。入れる前に、アドオンのページで、対応する Thunderbird の版・求める権限・メールの内容の送り先を確かめてください。</p>
+<p>翻訳のアドオンは、ほかにもあります。入れる前に、アドオンのページで、対応する Thunderbird の版・求める権限・メールの内容の送り先を確かめてください。</p>
 
 <h2 id="s3">気をつけること</h2>
 <ul>

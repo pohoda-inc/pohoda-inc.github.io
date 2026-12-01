@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thunderbird の署名の設定｜入らない・ハイフン（--）・薄いときの直し方</title>
+<meta name="description" content="Thunderbird の署名の作り方（文字・HTML・画像）と、返信や転送で署名が入らない、署名の前に「-- 」が付く、署名が薄く見えるときの理由と直し方を、Thunderbird 公式のヘルプと設定の中身で説明します。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-shomei/">
+<link rel="alternate" hreflang="ja" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-shomei/">
+<link rel="alternate" hreflang="x-default" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-shomei/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Thunderbird の署名の設定｜入らない・ハイフン（--）・薄いときの直し方">
+<meta property="og:description" content="Thunderbird の署名の作り方（文字・HTML・画像）と、返信や転送で署名が入らない、署名の前に「-- 」が付く、署名が薄く見えるときの理由と直し方を、Thunderbird 公式のヘルプと設定の中身で説明します。">
+<meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/thunderbird-shomei/">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thunderbird の署名の設定｜入らない・ハイフン（--）・薄いときの直し方">
+<meta name="twitter:description" content="Thunderbird の署名の作り方（文字・HTML・画像）と、返信や転送で署名が入らない、署名の前に「-- 」が付く、署名が薄く見えるときの理由と直し方を、Thunderbird 公式のヘルプと設定の中身で説明します。">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=3">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=25">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird の署名の設定", "description": "Thunderbird の署名の作り方（文字・HTML・画像）と、返信や転送で署名が入らない、署名の前に「-- 」が付く、署名が薄く見えるときの理由と直し方を、Thunderbird 公式のヘルプと設定の中身で説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-shomei/", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-shomei/"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "AI Mail Auto for Thunderbird", "item": "https://pohoda.jp/ai-mail-auto/"}, {"@type": "ListItem", "position": 3, "name": "Thunderbird を便利にする設定とアドオン 2026", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-benri/"}, {"@type": "ListItem", "position": 4, "name": "Thunderbird の署名の設定", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-shomei/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird で返信のときに署名が入らないのはなぜ？", "acceptedAnswer": {"@type": "Answer", "text": "アカウント設定の「編集とアドレス入力」で「返信メッセージに自分の署名を挿入する」のチェックが外れているか、返信に使う差出人に署名が無いことが多いです。転送は、初めの設定では署名が入りません（「転送メッセージに自分の署名を挿入する」がオフ）。"}}, {"@type": "Question", "name": "Thunderbird の署名の前に付く「-- 」は消せますか？", "acceptedAnswer": {"@type": "Answer", "text": "設定エディターで mail.identity.default.suppress_signature_separator を true にすると付かなくなります。ただし「-- 」は、相手のメールソフトが署名を見分けるための区切りなので、消すと返信の引用に署名が残りやすくなります。"}}, {"@type": "Question", "name": "Thunderbird で署名が薄い（灰色）のはなぜ？", "acceptedAnswer": {"@type": "Answer", "text": "Thunderbird は、メールを表示するとき、テキストの署名の部分を薄く（不透明度 0.6）表示する決まりになっているためです。相手の画面でも薄く見えるとは限りません。"}}]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人の方へ</a>
+      <a href="/development.html">アプリ開発のご相談</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="/ai-mail-auto/">AI Mail Auto</a>
+  </div>
+</header>
+
+<main class="marketing jr aima">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/ai-mail-auto/">AI Mail Auto</a></li><li><a href="/ai-mail-auto/articles/thunderbird-benri/">Thunderbird を便利にする設定とアドオン 2026</a></li><li>署名</li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">署名</span></div>
+      <h1>Thunderbird の<wbr>署名の設定</h1>
+      <p class="jr-lead">署名を作りたい。返信で署名が入らない。署名の前に「-- 」が付く。署名が薄く見える。Thunderbird の署名でよくある4つを、公式のヘルプと Thunderbird の設定の中身で確かめて書きます。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-02">2026年12月2日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>署名は「アカウント設定」で、アカウント（差出人）ごとに作ります。</li><li>転送には、初めの設定では署名が入りません。「編集とアドレス入力」で変えられます。</li><li>「-- 」は署名の区切りの決まりで、消せますが、消すと相手の返信に署名が残りやすくなります。</li><li>署名が薄いのは Thunderbird の表示の決まりで、相手の画面でも薄いとは限りません。</li></ul></aside>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">署名を作る</a></li><li><a href="#s2">HTML の署名・画像を入れる</a></li><li><a href="#s3">返信・転送で署名が入らないとき</a></li><li><a href="#s4">署名の前の「-- 」（ハイフン）を消したい</a></li><li><a href="#s5">署名が薄い（灰色）に見えるとき</a></li><li><a href="#s6">AI で返信を下書きするときの署名</a></li><li><a href="#s7">出典</a></li></ol></nav>
+
+<h2 id="s1">署名を作る</h2>
+<ol>
+<li>メニュー（≡）から「アカウント設定」を開きます（メニューバーなら「ツール」→「アカウント設定」）。</li>
+<li>左の一覧で、署名を付けたいメールアカウントを選びます。</li>
+<li>「署名編集」の欄に、署名の文を入れます。</li>
+<li>新しいメールを開いて、署名が入るかを確かめます。</li>
+</ol>
+<p>署名は、アカウントごとの設定です。アカウントが複数あるなら、それぞれに入れます。1つのアカウントに差出人（差出人情報）を足している場合は、差出人ごとにも設定できます。</p>
+<p>例：</p>
+<pre>山田 太郎
+株式会社〇〇 営業部
+電話 03-0000-0000</pre>
+
+<h2 id="s2">HTML の署名・画像を入れる</h2>
+<table><thead><tr><th>したいこと</th><th>設定</th></tr></thead><tbody>
+<tr><td>太字・リンクなど書式を付ける</td><td>「HTML 形式で記述する」にチェックを入れ、「署名編集」に HTML を書く（例：&lt;b&gt;太字&lt;/b&gt;、改行は &lt;br&gt;）</td></tr>
+<tr><td>見た目どおりに作る・画像を入れる</td><td>メールの作成画面で署名を作り、「ファイル」→「名前を付けて保存」→「ファイル」で HTML として保存。アカウント設定で「ファイルから署名を挿入する」にチェックを入れ、そのファイルを選ぶ</td></tr>
+</tbody></table>
+<p>画像は、作成画面の「挿入」→「画像」で入れます。そのとき「この画像をメッセージに添付する」にチェックを入れないと、相手がインターネットにつながっていないと画像が見えません。外部の画像を表示しない設定にしている人も多いので、画像の署名は、相手の画面で見えないことがある前提で作ります。</p>
+<p>相手が HTML のメールを表示しない設定なら、署名は文字だけで表示され、画像は出ません。</p>
+
+<h2 id="s3">返信・転送で署名が入らないとき</h2>
+<p>アカウント設定で、アカウントの下の「編集とアドレス入力」を開いて、次を確かめます。</p>
+<table><thead><tr><th>項目</th><th>初めの設定</th><th>見ること</th></tr></thead><tbody>
+<tr><td>返信メッセージに自分の署名を挿入する</td><td>オン</td><td>外れていると、返信に署名が入りません</td></tr>
+<tr><td>転送メッセージに自分の署名を挿入する</td><td>オフ</td><td>転送にも入れたいなら、チェックを入れます</td></tr>
+<tr><td>署名を挿入する位置</td><td>引用部の下（推奨）</td><td>署名は長い引用の一番下に入るので、入っていないように見えることがあります</td></tr>
+</tbody></table>
+<p>このほか、返信に使われる差出人が、署名を入れたアカウントと違うことがあります。Thunderbird は、届いたメールの宛先に合わせて差出人を選びます。作成画面の「差出人」を見て、そのアカウント（差出人）に署名があるかを確かめます。</p>
+<p>署名を引用の上（自分の返事のすぐ下）に入れたいときは、「引用部の上」で返事を書く設定にしてから、「署名を挿入する位置」を「返信部の下 (引用部の上)」にします。</p>
+
+<h2 id="s4">署名の前の「-- 」（ハイフン）を消したい</h2>
+<p>Thunderbird は、署名の前に「-- 」（ハイフン2つと空白）の行を入れます。これはメールの決まりで、本文と署名の区切りを示す行です（RFC 3676 の 4.3）。この行があると、相手のメールソフトが署名を見分けて、返信の引用から署名を外せます。</p>
+<p>どうしても消したいときは、次の手順です。</p>
+<ol>
+<li>「設定」→「一般」の一番下にある「設定エディター...」を開きます。</li>
+<li>検索欄に <code>suppress_signature_separator</code> と入れます。</li>
+<li><code>mail.identity.default.suppress_signature_separator</code> を <code>true</code> にします（初めは <code>false</code>）。</li>
+<li>新しいメールを開いて、「-- 」が無くなったかを確かめます。</li>
+</ol>
+<p>差出人ごとに <code>mail.identity.id1.suppress_signature_separator</code> のような項目がある場合は、そちらが優先されます。設定エディターは、変える項目を間違えると動きがおかしくなるので、上の項目だけを変えてください。</p>
+<p>消すと、相手が返信したとき、あなたの署名が引用に残りやすくなります。</p>
+
+<h2 id="s5">署名が薄い（灰色）に見えるとき</h2>
+<p>Thunderbird は、メールを表示するとき、テキストの署名（「-- 」から下）を不透明度 0.6 で、薄く表示します。Thunderbird の表示用の決まり（messageQuotes.css）にそう書かれています。</p>
+<ul>
+<li>送ったメールの文字の色が変わったわけではありません。Thunderbird 以外のメールソフトでは、この表示の決まりは使われません。</li>
+<li>印刷のときは、薄くなりません（印刷を除く画面だけの決まりです）。</li>
+<li>薄くなるのは、テキストの署名です。「HTML 形式で記述する」で作った署名は、この決まりの対象ではありません。</li>
+</ul>
+
+<h2 id="s6">AI で返信を下書きするときの署名</h2>
+<p>AI に返信を書かせると、署名や名前が崩れたり、別の人の名前で締めたりすることがあります。<a href="/ai-mail-auto/?from=thunderbird-shomei">AI Mail Auto for Thunderbird</a> は、宛名と署名を AI に書かせず、コードで付けます。下書きの終わりに入れる署名は、アドオンの設定に入れておけます。</p>
+<p>AI Mail Auto は、返信が必要なメールに AI が下書きを作って「下書き」フォルダーに入れる Thunderbird のアドオンです。メールを自動では送りません。送るのは、必ずご自分です。日本語の本文検索は無料、AI の機能は14日間のお試しのあと月 ¥1,000 です。AI で返信を書く方法の全体は、<a href="/ai-mail-auto/articles/thunderbird-ai-henshin/">Thunderbird で返信を AI に書かせる方法</a>にあります。</p>
+
+<h2 id="s7">出典</h2>
+<ul>
+<li><a href="https://support.mozilla.org/ja/kb/signatures" rel="noopener">署名について｜Thunderbird ヘルプ</a>（署名の作り方・HTML・ファイル・画像・位置。2026年12月2日に確認）</li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc3676#section-4.3" rel="noopener">RFC 3676 4.3 Usenet Signature Convention</a>（「-- 」の区切り）</li>
+<li><a href="https://searchfox.org/comm-central/source/mailnews/mailnews.js" rel="noopener">Thunderbird のソース mailnews.js</a>（sig_on_reply・sig_on_fwd・sig_bottom・suppress_signature_separator の初めの値。2026年12月2日に確認）</li>
+<li><a href="https://searchfox.org/comm-central/source/mail/themes/shared/mail/messageQuotes.css" rel="noopener">Thunderbird のソース messageQuotes.css</a>（署名を opacity: 0.6 で表示。2026年12月2日に確認）</li>
+</ul>
+<p class="jr-note">画面の項目名は、Thunderbird の日本語版の表示（2026年12月時点）です。版によって、場所や名前が少し違うことがあります。</p>
+
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>自分たちのアプリとウェブサービスを設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する記事"><h2 class="jr-h2">関連する記事</h2><div class="jr-rel"><a href="/ai-mail-auto/articles/thunderbird-benri/"><small>便利な設定</small><b>Thunderbird を便利にする設定とアドオン 2026</b></a><a href="/ai-mail-auto/articles/thunderbird-gososhin-boshi/"><small>誤送信防止</small><b>Thunderbird の誤送信を防ぐ設定とアドオン 2026</b></a><a href="/ai-mail-auto/articles/thunderbird-ai-henshin/"><small>AI で返信</small><b>Thunderbird で返信を AI に書かせる方法</b></a></div></nav>
+<p class="jr-back"><a href="/ai-mail-auto/articles/thunderbird-benri/">← Thunderbird を便利にする設定とアドオン 2026 へ</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/business.html">法人向けサービス</a>
+        <a href="/development.html">アプリ開発のご相談</a>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">pohoda.inc@gmail.com</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
