@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""全ページの共通部品（ヘッダー・フッター・計測タグ・hreflang・サイトマップ）を1か所の定義からそろえる。
+"""日本語ページの共通部品（ヘッダーのナビ・フッター）と、計測タグ・hreflang・サイトマップを1か所の定義からそろえる。
 
-ページを足したら、このファイルの NAV / FOOTER（と必要なら EN_PAIRS）を直して
+ページやサービスを足したら、このファイルの APPS / WEB / BIZ / JA_NAV / JA_SUPPORT を直して
     python3 tools/sync_chrome.py          # 書き換え
     python3 tools/sync_chrome.py --check  # 差分があれば一覧して終了コード1（書き換えない）
 を実行する。本文（<main> など）には触らない。
 
-- 日本語ページ: 日本語のヘッダー・フッター。英語ページ（/en/・/about.html）: 英語のもの。
-- 他言語の法務ページ（/ko/ /zh-hant/ /es/ /pt-br/ /fr/）: 各言語の切替メニューをそのまま残し、計測タグだけ足す。
+- ヘッダーは <nav class="nav"> の中だけをそろえる。右のボタン（.nav-cta）はページごとに違うので触らない。
+- 紹介ページ（<header class="lp-top"> のあるページ）のヘッダーは、ページごとの目次なので触らない。フッターだけそろえる。
+- 英語と他言語のページは、ヘッダー・フッターともそのまま（計測タグだけ足す）。
 - 転送用のページ（meta refresh）は対象外。サイトマップからも外す。
 - 日本語の法務ページ（pohoda.jp/legal/）は別リポ pohoda-inc/legal が配信する。`--legal <そのリポのパス>` を付けると
-  そちらにも同じ部品を流し、サイトマップにも載せる（付けなければ既存の /legal/ の項目はそのまま残す）。
-- ヘッダーにあるページ内リンク（href="#..."、例: 料金）はページごとに残す。
+  そちらにも同じ部品を流す（付けなければ既存の /legal/ の項目はそのまま残す）。
 """
 import re
 import subprocess
@@ -24,22 +24,20 @@ BEACON = ("<!-- Cloudflare Web Analytics --><script defer src='https://static.cl
           "data-cf-beacon='{\"token\": \"0edf017e187e4defbdbfdf457f3a7f1a\"}'></script><!-- End Cloudflare Web Analytics -->")
 
 # ---- 日本語
-APPS = [("/katachi.html", "KATACHI"), ("/katachi-plus.html", "KATACHI +"), ("/keep-in-touch.html", "Keep In Touch"),
-        ("/glidwell.html", "Glidwell"), ("/graph.html", "Graph"), ("/one-crm.html", "One CRM"),
-        ("/utility.html", "Utility"), ("/costs.html", "Costs"), ("/pre-interview.html", "Pre Interview")]
-WEB = [("/insight.html", "Insight"), ("/drivescape.html", "DriveScape"), ("/yane.html", "YANE")]
-JA_NAV = APPS + WEB + [("/journal/", "読みもの"), ("/news.html", "お知らせ")]
-JA_SUPPORT = [("/news.html", "お知らせ"), ("/journal/", "読みもの"), ("/request.html", "要望箱"), ("/development.html", "アプリ開発のご相談"),
-              ("/legal/support.html", "サポート"), ("/legal/privacy.html", "プライバシーポリシー"),
+APPS = [("/katachi.html", "KATACHI"), ("/keep-in-touch.html", "Keep In Touch"), ("/glidwell.html", "Glidwell"),
+        ("/graph.html", "Graph"), ("/utility.html", "Utility"), ("/costs.html", "Costs"), ("/dayglyph.html", "Dayglyph"),
+        ("/dayday.html", "DayDay"), ("/pre-interview.html", "Pre Interview")]
+WEB = [("/ai-mail-auto/", "AI Mail Auto"), ("/yane.html", "YANE"), ("/insight.html", "Insight"), ("/drivescape.html", "DriveScape")]
+# 法人向けは、トップの #business・business.html・ここの3か所で同じ顔ぶれにする。
+BIZ = [("/business.html", "サービスの一覧と料金"), ("/one-crm.html", "One CRM"), ("/katachi-plus.html", "KATACHI +"),
+       ("/ai-mail-auto/business/", "AI Mail Auto（会社で使う）"), ("https://yane.pohoda.jp/business/", "YANE for Business"),
+       ("/pre-interview-business.html", "Pre Interview（法人・団体）"), ("/development.html", "iPhone アプリ開発")]
+JA_NAV = [("/#apps", "アプリ"), ("/business.html", "法人向けサービス"), ("/journal/", "読みもの"), ("/news.html", "お知らせ"),
+          ("/#about", "Pohodaについて")]
+JA_SUPPORT = [("/legal/support.html", "サポート"), ("/request.html", "要望箱"), ("/news.html", "お知らせ"), ("/journal/", "読みもの"),
+              ("/operator.html", "運営者情報"), ("/legal/privacy.html", "プライバシーポリシー"),
               ("/legal/terms.html", "利用規約"), ("/legal/tokushoho.html", "特定商取引法に基づく表記")]
 
-# ---- 英語（海外でも配信しているアプリだけ）
-EN_APPS = [("/en/graph.html", "Graph"), ("/en/katachi.html", "KATACHI"),
-           ("/en/keep-in-touch.html", "Keep In Touch"), ("/en/utility.html", "Utility"),
-           ("/en/costs.html", "Costs")]
-EN_NAV = EN_APPS + [("/about.html", "About"), ("/en/legal/support.html", "Support"), ("/", "日本語")]
-EN_SUPPORT = [("/en/legal/support.html", "Support"), ("/en/legal/privacy.html", "Privacy Policy"),
-              ("/en/legal/terms.html", "Terms of Use")]
 # 日本語ページ ⇔ 英語ページ（hreflang で互いに指す）
 EN_PAIRS = {"/": "/en/", "/graph.html": "/en/graph.html", "/katachi.html": "/en/katachi.html",
             "/keep-in-touch.html": "/en/keep-in-touch.html", "/utility.html": "/en/utility.html", "/costs.html": "/en/costs.html"}
@@ -57,45 +55,23 @@ def url_path(f: Path) -> str:
     return p[: -len("index.html")] if p.endswith("index.html") else p
 
 
-def links(items, here, indent):
-    out = []
-    for href, label in items:
-        cur = ' style="color:var(--gold)"' if href == here else ""
-        lang = ' lang="ja"' if label == "日本語" else ""
-        out.append(f'{indent}<a href="{href}"{cur}{lang}>{label}</a>')
-    return "\n".join(out)
-
-
-def header(nav, home, here, anchors):
-    extra = "".join(f'\n      <a href="{h}">{t}</a>' for h, t in anchors)
-    return (f'<header class="site-header">\n  <div class="wrap">\n'
-            f'    <a class="brand" href="{home}"><img src="/assets/brand/pohoda-logo.svg" alt="Pohoda" width="117" height="34"></a>\n'
-            f'    <nav class="nav">\n{links(nav, here, "      ")}{extra}\n    </nav>\n  </div>\n</header>')
+def links(items, indent):
+    return "\n".join(f'{indent}<a {"class=" + chr(34) + "nav-sub" + chr(34) + " " if h == "/journal/" and len(indent) == 6 else ""}href="{h}">{t}</a>' for h, t in items)
 
 
 def col(title, items):
-    return (f'      <div class="footer-col">\n        <h4>{title}</h4>\n'
-            + links(items, None, "        ") + "\n      </div>")
+    return f'      <div class="footer-col">\n        <h4>{title}</h4>\n' + links(items, "        ") + "\n      </div>"
 
 
-def ja_footer():
+def ja_footer(en_extra=()):
     return ('<footer class="site-footer">\n  <div class="wrap">\n    <div class="footer-cols">\n'
-            + "\n".join([col("アプリ", APPS), col("Web サービス", WEB), col("サポート・規約", JA_SUPPORT),
+            + "\n".join([col("アプリ", APPS), col("Web サービス", WEB), col("法人向けサービス", BIZ), col("サポート・規約", JA_SUPPORT),
                          '      <div class="footer-col">\n        <h4>お問い合わせ</h4>\n'
-                         '        <a href="mailto:pohoda.inc@gmail.com">pohoda.inc@gmail.com</a>\n'
+                         '        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>\n'
+                         '        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>\n'
                          '        <a href="/about.html" lang="en">About Pohoda (English)</a>\n'
-                         '        <a href="/en/" lang="en">Apps in English</a>\n      </div>'])
+                         '        <a href="/en/" lang="en">Apps in English</a>\n' + "".join(f"        {x}\n" for x in en_extra) + '      </div>'])
             + '\n    </div>\n    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>\n  </div>\n</footer>')
-
-
-def en_footer():
-    return ('<footer class="site-footer">\n  <div class="wrap">\n    <div class="footer-cols">\n'
-            + "\n".join([col("Apps", EN_APPS), col("Support", EN_SUPPORT),
-                         '      <div class="footer-col">\n        <h4>Contact</h4>\n'
-                         '        <a href="mailto:pohoda.inc@gmail.com">pohoda.inc@gmail.com</a>\n'
-                         '        <a href="/about.html">About Pohoda</a>\n'
-                         '        <a href="/" lang="ja">日本語サイト</a>\n      </div>'])
-            + '\n    </div>\n    <div class="copyright">© 2026 Pohoda (Keisuke Sugimoto)</div>\n  </div>\n</footer>')
 
 
 def kind(f: Path, text: str) -> str | None:
@@ -109,12 +85,6 @@ def kind(f: Path, text: str) -> str | None:
     if rel.startswith("en/") or rel == "about.html":
         return "en"
     return "ja"
-
-
-def nav_here(path: str, nav) -> str | None:
-    if path.startswith("/journal/"):
-        return "/journal/"
-    return path if any(h == path for h, _ in nav) else None
 
 
 def hreflang(path: str) -> str | None:
@@ -132,15 +102,15 @@ def sync(f: Path, text: str) -> str:
     if k is None:
         return text
     path = url_path(f)
+    if k == "ja":
+        nav = [(h[1:] if path == "/" and h.startswith("/#") else h, t) for h, t in JA_NAV]
+        text = re.sub(r'<nav class="nav">.*?</nav>', lambda m: f'<nav class="nav">\n{links(nav, "      ")}\n    </nav>', text, count=1, flags=re.S)
+        foot = re.search(r'<footer class="site-footer">.*?</footer>', text, re.S)
+        if foot:
+            extra = [x for x in re.findall(r'<a [^>]*lang="en"[^>]*>.*?</a>', foot.group(0)) if 'href="/about.html"' not in x and 'href="/en/"' not in x]
+            text = text.replace(foot.group(0), ja_footer(extra), 1)
     if k in ("ja", "en"):
-        nav, home, foot = (JA_NAV, "/", ja_footer()) if k == "ja" else (EN_NAV, "/en/", en_footer())
-        old = re.search(r'<header class="site-header">.*?</header>', text, re.S)
-        if old and not path.startswith("/en/legal/"):   # 英語の法務ページは各言語への切替メニューを残す
-            anchors = re.findall(r'<a href="(#[^"]+)"[^>]*>([^<]+)</a>', old.group(0))
-            text = text.replace(old.group(0), header(nav, home, nav_here(path, nav), anchors), 1)
-        text = re.sub(r'<footer class="site-footer">.*?</footer>', lambda m: foot, text, count=1, flags=re.S)
-        # hreflang: 日本語⇔英語の組があるページだけ差し替える（法務ページの多言語の hreflang には触らない）
-        hl = hreflang(path)
+        hl = hreflang(path)   # 日本語⇔英語の組があるページだけ（法務ページの多言語の hreflang には触らない）
         if hl:
             text = re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n?', "", text)
             text = re.sub(r'(<link rel="canonical"[^>]*>\n)', lambda m: m.group(1) + hl + "\n", text, count=1)
@@ -186,7 +156,7 @@ def main() -> int:
     changed, live = [], []
     for f in pages():
         text = f.read_text(encoding="utf-8")
-        if kind(f, text) is not None:
+        if kind(f, text) is not None and f.name != "404.html":
             live.append(f)
         new = sync(f, text)
         if new != text:

@@ -9,7 +9,7 @@
 <link rel="alternate" hreflang="ja" href="https://pohoda.jp/development.html">
 <link rel="alternate" hreflang="en" href="https://pohoda.jp/en/development.html">
 <link rel="alternate" hreflang="x-default" href="https://pohoda.jp/development.html">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#fbfaf8">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pohoda">
 <meta property="og:locale" content="ja_JP">
@@ -26,7 +26,8 @@
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="./styles.css?v=24">
+<link rel="stylesheet" href="./styles.css?v=31">
+<link rel="stylesheet" href="./assets/saas.css?v=4">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "Service", "name": "iPhoneアプリ開発", "serviceType": "iPhoneアプリの受託開発", "description": "企画から設計・課金・審査対応、App Store 公開までを一人で通して担当する、iPhoneアプリの受託開発。着手から公開までの目安は約1か月。", "url": "https://pohoda.jp/development.html", "provider": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "areaServed": "JP", "offers": [{"@type": "Offer", "name": "公開まで", "description": "小さな iPhone アプリを、設計・審査を経て App Store に公開するまで。着手から公開まで目安1か月。50万円から（画面5つまで・データは端末内・審査申請込み）。機能に応じて加算。", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 500000, "priceCurrency": "JPY"}, "price": "500000", "priceCurrency": "JPY", "url": "https://pohoda.jp/development.html"}, {"@type": "Offer", "name": "保守", "description": "OS 更新への対応・小さな修正・審査の対応。月3万円から。", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": 30000, "priceCurrency": "JPY", "unitText": "MONTH"}, "price": "30000", "priceCurrency": "JPY", "url": "https://pohoda.jp/development.html"}]}
 </script>
@@ -34,348 +35,82 @@
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "iPhoneアプリ開発のご依頼", "item": "https://pohoda.jp/development.html"}]}
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "開発期間はどのくらいですか？", "acceptedAnswer": {"@type": "Answer", "text": "お支払いを確認して着手した日から、App Store への公開まで約1か月が目安です。1週目に設計、2〜3週目に開発と仕上げ、4週目に審査への申請と公開、という流れです。納期はお見積りのときに日付でお示しします。"}}, {"@type": "Question", "name": "1か月より長くかかるのは、どんなときですか？", "acceptedAnswer": {"@type": "Answer", "text": "機能が多いとき、サーバーや外部の仕組みとつなぐとき、途中で作るものが変わったときです。この場合は、お見積りの段階で納期をお示しします。Apple の審査で却下が続いたときも、公開日は後ろにずれます。"}}, {"@type": "Question", "name": "個人に依頼して大丈夫ですか？", "acceptedAnswer": {"@type": "Answer", "text": "規模によります。小さなアプリを一人で通すのは得意ですが、Android の同時開発、大人数の基幹の仕組み、24時間の監視には向きません。合わないときは、ご相談の段階でそうお伝えします。実物は App Store で「Pohoda」と検索するとご覧いただけます。"}}, {"@type": "Question", "name": "作りかけのアプリも相談できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。今の状況をうかがい、必要な作業と金額をお見積りします。審査対応だけのご依頼はお受けしていません。"}}, {"@type": "Question", "name": "Apple のアカウントは誰の名義になりますか？", "acceptedAnswer": {"@type": "Answer", "text": "お客様の名義で登録していただきます。登録費用もお客様のご負担です。審査への提出もお客様のアカウントで行い、こちらはいただいた権限の範囲で作業します。アカウントがお客様のものなので、公開後のアプリもお客様の手元で管理できます。"}}, {"@type": "Question", "name": "審査に落ちたらどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "審査は Apple が行うため、合格と時期は保証できません。却下されたときは、契約の範囲内で修正して再申請します。自社アプリで受けた却下と直し方は実例の記事にまとめています。"}}, {"@type": "Question", "name": "公開後に不具合が見つかったら？", "acceptedAnswer": {"@type": "Answer", "text": "検収の合格から3か月以内に、仕様どおりに動かない点が見つかれば無償で直します。その後の OS 更新への対応や修正は、保守（月3万円から）でお受けします。"}}, {"@type": "Question", "name": "途中で仕様を変えられますか？", "acceptedAnswer": {"@type": "Answer", "text": "変えられます。書面で変更内容をいただき、金額と納期への影響をお示しして、合意できたら変更します。"}}, {"@type": "Question", "name": "契約書はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "業務委託契約書を、電子契約で取り交わします。作るもの・金額・納期・権利の扱いを決めてから着手します。"}}, {"@type": "Question", "name": "支払いはいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "着手前に、全額を前払いでお願いしています。カード（Stripe のお支払いページ）か、請求書払い（銀行振込）をお選びいただけます。"}}, {"@type": "Question", "name": "作ったアプリの権利は？", "acceptedAnswer": {"@type": "Answer", "text": "検収の完了後、ソースコードを含む著作権をお客様にお渡しします。"}}, {"@type": "Question", "name": "インボイス（適格請求書）は出せますか？", "acceptedAnswer": {"@type": "Answer", "text": "出せません。Pohoda はインボイス制度の登録をしていない、消費税の免税事業者です。金額は総額で、消費税を別に上乗せすることはありません。"}}, {"@type": "Question", "name": "開発に AI を使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "使います。お預かりした情報は、学習に使われない設定のサービスでのみ扱います。"}}]}</script>
-<style>
-/* 開発のご相談ページ専用（共通 styles.css は変更しない） */
-.dev { scroll-padding-top: 70px; }
-.marketing.dev > section { padding: 64px 0; scroll-margin-top: 70px; }
-.marketing.dev > section.hero:first-child:not(.app-hero) { padding: 96px 0 80px; }
-.marketing.dev > section.hero:first-child:not(.app-hero) h1 { font-size: clamp(30px, 4.6vw, 52px); max-width: 15em; text-wrap: balance; }
-.dev .nw { white-space: nowrap; }
-.dev .hero-sub { font-size: 17px; line-height: 1.9; color: var(--ink-2); max-width: 34em; }
-.dev .hero .btn-row { margin-top: 28px; }
-.dev .sec-head { border-top: 1px solid var(--ink); padding-top: 20px; margin-bottom: 28px; }
-.dev .sec-head h2 { margin-bottom: 0; text-wrap: balance; }
-.dev .sec-lead { margin-top: 10px; font-size: 15px; color: var(--ink-2); }
-.dev p, .dev li { text-wrap: pretty; }
-.dev a:focus-visible, .dev summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
-.dev .btn:focus-visible { border-radius: 999px; }
-
-/* 最初の画面の3つの数字 */
-.dev .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; max-width: 640px; margin-top: 28px; text-align: left; }
-.dev .facts > div { border-top: 1px solid var(--ink); padding-top: 12px; }
-.dev .facts dt { font-size: 13px; font-weight: 600; color: var(--ink-2); }
-.dev .facts dd { margin-top: 2px; font-size: clamp(19px, 2.4vw, 24px); font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; line-height: 1.4; }
-.dev .facts small { display: block; font-size: 12.5px; font-weight: 400; color: var(--ink-2); }
-
-/* つくってきたもの */
-.dev .grp { font-size: 13px; font-weight: 600; color: var(--ink-2); margin: 24px 0 4px; }
-.dev .grp:first-of-type { margin-top: 0; }
-.dev .works { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
-.dev .works a { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line-2); color: var(--ink); }
-.dev .works a:hover { text-decoration: none; }
-.dev .works a:hover strong { text-decoration: underline; text-underline-offset: .2em; }
-.dev .works .app-icon { width: 48px; height: 48px; flex: none; }
-.dev .works span { font-size: 13.5px; line-height: 1.6; color: var(--ink-2); }
-.dev .works strong { display: block; font-size: 15.5px; font-weight: 600; color: var(--ink); }
-.dev .works-note { margin-top: 28px; font-size: 15.5px; font-weight: 600; }
-
-/* メニューと料金 */
-.dev .plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.dev .plans .price-card { display: flex; flex-direction: column; padding: 24px; }
-.dev .plans .amount { font-variant-numeric: tabular-nums; font-size: 34px; }
-.dev .plans .amount small { display: inline; font-size: 15px; font-weight: 400; margin-left: 2px; }
-.dev .plans .desc { margin-top: 14px; font-size: 14.5px; line-height: 1.85; color: var(--ink); }
-.dev .addons-title { margin-top: 32px; font-size: 16.5px; font-weight: 600; color: var(--ink); }
-.dev .addons { width: 100%; margin-top: 10px; border-collapse: collapse; font-size: 15px; }
-.dev .addons th, .dev .addons td { padding: 10px 0; border-top: 1px solid var(--line-2); font-weight: 400; text-align: left; color: var(--ink-2); }
-.dev .addons td { padding-left: 16px; text-align: right; white-space: nowrap; color: var(--ink); }
-.dev .addons-note { margin-top: 12px; font-size: 13.5px; line-height: 1.85; color: var(--ink-2); }
-.dev .plan-notes { list-style: none; margin-top: 22px; font-size: 13.5px; line-height: 1.85; color: var(--ink-2); }
-.dev .plan-notes li + li { margin-top: 4px; }
-
-/* 進め方 */
-.dev .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
-.dev .steps li { counter-increment: s; border-top: 1px solid var(--line-2); padding-top: 14px; font-size: 14px; line-height: 1.8; color: var(--ink-2); }
-.dev .steps li::before { content: counter(s); display: block; font-size: 13px; font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums; }
-.dev .steps strong { display: block; font-size: 16.5px; font-weight: 600; color: var(--ink); margin: 2px 0 6px; }
-
-.dev .steps-pre { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 720px; margin-bottom: 8px; }
-.dev .steps-week li::before { content: none; }
-.dev .steps .wk { display: block; font-size: 13px; font-weight: 600; color: var(--ink-2); }
-.dev .steps-week li { border-top: 2px solid var(--ink); }
-.dev .periods { max-width: 720px; margin-top: 0; }
-.dev .why-list { margin-top: 32px; gap: 20px 40px; }
-.dev .mid-cta { margin-top: 32px; }
-
-/* お受けしていないもの */
-.dev .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
-.dev .chips li { border: 1px solid var(--line-2); border-radius: 999px; padding: 6px 16px; font-size: 14.5px; background: #fff; }
-.dev .scope-note { margin-top: 16px; font-size: 15px; color: var(--ink-2); }
-
-/* 合う・合わない／読みもの */
-.dev .fit { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
-.dev .fit li { border-top: 1px solid var(--line-2); padding-top: 14px; font-size: 15px; line-height: 1.85; color: var(--ink-2); }
-.dev .fit strong { display: block; font-size: 16.5px; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
-.dev .reads { list-style: none; }
-.dev .reads a { display: block; padding: 12px 0; border-top: 1px solid var(--line-2); font-size: 14px; line-height: 1.7; color: var(--ink-2); }
-.dev .reads a:hover { text-decoration: none; }
-.dev .reads a:hover strong { text-decoration: underline; text-underline-offset: .2em; }
-.dev .reads strong { display: block; font-size: 16px; font-weight: 600; color: var(--ink); }
-.dev .plan-notes a, .dev .scope-note a, .dev .faq a { text-decoration: underline; text-underline-offset: .2em; }
-
-/* よくある質問 */
-.dev .faq { max-width: 720px; margin: 0; }
-.dev .faq summary { font-size: 16px; line-height: 1.6; }
-
-/* 相談 */
-.marketing.dev > section.cta-band { background: var(--ink); color: #fff; padding: 56px 0; }
-.dev .cta-band h2 { color: #fff; margin-bottom: 10px; }
-.dev .cta-inner { display: flex; justify-content: space-between; align-items: center; gap: 40px; }
-.dev .cta-band p { color: #d9d5cd; font-size: 15.5px; line-height: 1.85; }
-.dev .cta-actions { flex: none; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
-.dev .cta-band .btn-primary { background: #fff; color: var(--ink); }
-.dev .cta-band .btn-primary:hover { background: #e9e6df; }
-.dev .cta-band a:focus-visible { outline-color: #fff; }
-.dev .cta-band .cta-lead { margin-top: 14px; color: #fff; font-weight: 600; }
-.dev .cta-list { margin: 4px 0 0 1.2em; color: #d9d5cd; font-size: 14.5px; line-height: 1.85; }
-.dev .cta-actions small { font-size: 13px; color: #d9d5cd; }
-
-@media (max-width: 900px) {
-  .dev .plans { grid-template-columns: 1fr; }
-  .dev .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 700px) {
-  .marketing.dev > section { padding: 44px 0; }
-  .marketing.dev > section.hero:first-child:not(.app-hero) { padding: 56px 0 48px; }
-  .dev .works, .dev .fit { grid-template-columns: 1fr; }
-  .dev .fit li + li { margin-top: 16px; }
-  .dev .steps { grid-template-columns: 1fr; gap: 16px; }
-  .dev .steps li { display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: 8px; }
-  .dev .steps li::before { grid-row: 1 / span 2; padding-top: 2px; }
-  .dev .steps-week li { grid-template-columns: 52px minmax(0, 1fr); }
-  .dev .steps .wk { grid-row: 1 / span 2; padding-top: 3px; }
-  .dev .facts { grid-template-columns: 1fr; gap: 12px; }
-  .dev .facts > div { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); align-items: baseline; }
-  .dev .why-list { gap: 0; }
-  .dev .cta-inner { flex-direction: column; align-items: flex-start; gap: 22px; }
-  .dev .hero .btn { width: 100%; text-align: center; }
-}
-</style>
 </head>
-<body>
+<body class="saas">
+<header class="lp-top"><div class="lp">
+  <a class="m" href="/" aria-label="Pohoda トップ"><img src="./assets/brand/pohoda-mark.svg" alt="" width="30" height="30"></a>
+  <a class="up" href="/business.html">法人向けサービス</a>
+  <nav aria-label="iPhone アプリ開発 のページ"><a class="me" href="#top">iPhone アプリ開発</a><a href="#works">実績</a><a href="#plans">料金</a><a href="#flow">スケジュール</a><a href="#faq">よくある質問</a></nav>
+  <a class="lp-btn lp-btn-main" href="#contact">相談する（無料）</a>
+</div></header>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
-    <nav class="nav">
-      <a href="/#apps">アプリ</a>
-      <a href="/business.html">法人の方へ</a>
-      <a href="/development.html">アプリ開発のご相談</a>
-      <a class="nav-sub" href="/journal/">読みもの</a>
-      <a href="/news.html">お知らせ</a>
-      <a href="/#about">Pohodaについて</a>
-    </nav>
-    <a class="nav-cta" href="#contact">相談する</a>
-  </div>
-</header>
+<main class="lp">
+  <section class="lp-hero" id="top">
+    <h1><span class="lp-kind">iPhoneアプリの開発を、個人の開発者に依頼</span>約1か月で、<br>App Store 公開まで。</h1>
+    <p class="lp-lead">自社で iPhone・Apple Watch のアプリ12本を企画・開発・公開してきた Pohoda の杉本 啓輔が、同じ手順で、企画から設計・課金・審査まで一人で担当します。金額と納期は、着手前に固定します。</p>
+    <div class="lp-actions"><a class="lp-btn lp-btn-main" href="#contact">相談する（無料）</a><a class="lp-btn lp-btn-sub" href="#plans">料金を見る</a></div>
+    <p class="lp-assure">50万円から・着手から約1か月・ご相談とお見積りは無料</p>
+    <figure class="lp-phones">
+      <div><img src="./assets/home/katachi.jpg" alt="自社アプリ KATACHI の画面" width="500" height="1086" fetchpriority="high"><span>KATACHI</span></div>
+      <div><img src="./assets/home/graph.jpg" alt="自社アプリ Graph の画面" width="500" height="1086" fetchpriority="high"><span>Graph</span></div>
+      <div><img src="./assets/home/one-crm.jpg" alt="自社アプリ One CRM の画面" width="500" height="1086"><span>One CRM</span></div>
+    </figure>
+    <p class="lp-cap">自社で企画・開発し、App Store で公開しているアプリです。</p>
+  </section>
 
-<main class="marketing dev" id="top">
-  <section class="hero">
-    <div class="wrap">
-      <h1>iPhoneアプリの開発を、<wbr><span class="nw">約1か月で</span> <span class="nw">App Store</span> 公開まで。</h1>
-      <p class="hero-sub">iPhone アプリの開発を、個人の開発者に依頼できます。Pohoda の杉本 啓輔が、自社で iPhone・Apple Watch のアプリ12本と Web サービスなどを企画・開発・公開してきた同じ手順で、企画から公開まで一人で担当します。</p>
-      <dl class="facts">
-        <div><dt>公開まで</dt><dd>約1か月<small>着手から</small></dd></div>
-        <div><dt>費用</dt><dd>50万円から<small>固定金額でお見積り</small></dd></div>
-        <div><dt>実績</dt><dd>自社アプリ12本<small>App Store で公開中</small></dd></div>
-      </dl>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="#contact">相談する（無料）</a>
-        <a class="btn btn-ghost" href="#flow">1か月のスケジュールを見る</a>
-      </div>
+  <section class="lp-sec" id="why" aria-labelledby="h-why">
+    <div class="lp-head"><h2 class="lp-h2" id="h-why">1か月で公開できる理由</h2></div>
+    <div class="lp-kinds"><div><h3>話した相手が、そのまま作る</h3><p>営業や管理者をはさまないので、伝言と待ち時間がありません。</p></div><div><h3>課金・同期・審査は、通した手順を使う</h3><p>10本で確かめた作り方と、審査で却下された11回の記録をそのまま使います。</p></div><div><h3>作るものを、着手前に決めきる</h3><p>範囲と金額を固定してから始めるので、途中で止まりません。</p></div><div><h3>毎週、実機で確認できる</h3><p>TestFlight で途中から触れるので、最後にまとめて直すことがありません。</p></div></div>
+    <div class="lp-row" style="margin:56px 0 0">
+      <div class="lp-text"><h3>自社アプリ6本の、企画から公開まで</h3><p>10日〜1か月でした。ご依頼では、毎週の確認の時間を入れて1か月としています。</p></div>
+      <div class="lp-scroll" style="margin:0;padding:0"><table class="lp-table lp-addons"><tbody><tr><th scope="row">KATACHI +（トレーナーの顧客カルテと店舗共有）</th><td>10日</td></tr><tr><th scope="row">Glidwell（転職活動の選考スケジュール管理）</th><td>10日</td></tr><tr><th scope="row">One CRM（個人事業主・サロンの顧客台帳）</th><td>2週間</td></tr><tr><th scope="row">YANE（住所から物件の災害リスクを調べる）</th><td>2週間</td></tr><tr><th scope="row">Pre Interview（AI と声で模擬面接・サーバーあり）</th><td>3週間</td></tr><tr><th scope="row">KATACHI（筋トレ・体重・体型写真の記録）</th><td>1か月</td></tr></tbody></table></div>
     </div>
   </section>
 
-  <section id="works">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>つくってきたもの</h2>
-      </div>
-      <p class="grp">iPhone アプリ</p>
-      <ul class="works">
-        <li><a href="/katachi.html"><img class="app-icon" src="./assets/katachi-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>KATACHI</strong>筋トレ・体重・体型写真の記録</span></a></li>
-        <li><a href="/katachi-plus.html"><img class="app-icon" src="./assets/katachi-plus-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>KATACHI +</strong>トレーナーの顧客カルテと店舗共有</span></a></li>
-        <li><a href="/keep-in-touch.html"><img class="app-icon" src="./assets/keep-in-touch-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Keep In Touch</strong>誕生日と連絡のタイミングを忘れない</span></a></li>
-        <li><a href="/graph.html"><img class="app-icon" src="./assets/graph-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Graph</strong>数字を2タップで記録してグラフ化</span></a></li>
-        <li><a href="/glidwell.html"><img class="app-icon" src="./assets/glidwell-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Glidwell</strong>転職活動の選考スケジュール管理</span></a></li>
-        <li><a href="/one-crm.html"><img class="app-icon" src="./assets/onecrm-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>One CRM</strong>個人事業主・サロンの顧客台帳</span></a></li>
-        <li><a href="/utility.html"><img class="app-icon" src="./assets/utility-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Utility</strong>メモ・ToDo・カレンダー・体重管理</span></a></li>
-        <li><a href="/yane.html"><img class="app-icon" src="./assets/yane-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>YANE</strong>住所から物件の災害リスクを調べて比べる</span></a></li>
-        <li><a href="/pre-interview.html"><img class="app-icon" src="./assets/pre-interview-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Pre Interview</strong>AIの面接官と声で模擬面接</span></a></li>
-        <li><a href="/costs.html"><img class="app-icon" src="./assets/costs-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Costs</strong>固定費がひと目で分かる家計簿</span></a></li>
-        <li><a href="/dayglyph.html"><img class="app-icon" src="./assets/dayglyph-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Dayglyph</strong>Apple Watch で今日の調子の目安を文字盤の印に</span></a></li>
-        <li><a href="/dayday.html"><img class="app-icon" src="./assets/dayday-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>DayDay</strong>一日の会話を録って、夜に報告にまとめる</span></a></li>
-      </ul>
-      <p class="grp">Web サービス</p>
-      <ul class="works">
-        <li><a href="/insight.html"><img class="app-icon" src="./assets/insight-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Insight</strong>自己理解のアセスメント</span></a></li>
-        <li><a href="/drivescape.html"><img class="app-icon" src="./assets/drivescape-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>DriveScape</strong>絶景ドライブを地図から探す</span></a></li>
-        <li><a href="/ai-mail-auto/"><img class="app-icon" src="./assets/ai-mail-auto-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>AI Mail Auto</strong>Thunderbird のメール検索と返信の下書き</span></a></li>
-      </ul>
-      <p class="works-note">課金、iCloud 同期、多言語、審査対応、Web 決済まで、一人で通しています。</p>
-    </div>
+  <section class="lp-sec" id="works" aria-labelledby="h-works">
+    <div class="lp-head"><h2 class="lp-h2" id="h-works">つくってきたもの</h2><p>課金、iCloud 同期、多言語、審査対応、Web 決済まで、一人で通しています。</p></div>
+    <ul class="lp-works"><li><a href="/katachi.html"><img src="./assets/katachi-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>KATACHI</strong>筋トレ・体重・体型写真の記録</span></a></li><li><a href="/katachi-plus.html"><img src="./assets/katachi-plus-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>KATACHI +</strong>トレーナーの顧客カルテと店舗共有</span></a></li><li><a href="/keep-in-touch.html"><img src="./assets/keep-in-touch-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Keep In Touch</strong>誕生日と連絡のタイミングを忘れない</span></a></li><li><a href="/graph.html"><img src="./assets/graph-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Graph</strong>数字を2タップで記録してグラフ化</span></a></li><li><a href="/glidwell.html"><img src="./assets/glidwell-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Glidwell</strong>転職活動の選考スケジュール管理</span></a></li><li><a href="/one-crm.html"><img src="./assets/onecrm-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>One CRM</strong>個人事業主・サロンの顧客台帳</span></a></li><li><a href="/utility.html"><img src="./assets/utility-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Utility</strong>メモ・ToDo・カレンダー・体重管理</span></a></li><li><a href="/yane.html"><img src="./assets/yane-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>YANE</strong>住所から物件の災害リスクを調べて比べる</span></a></li><li><a href="/pre-interview.html"><img src="./assets/pre-interview-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Pre Interview</strong>AIの面接官と声で模擬面接</span></a></li><li><a href="/costs.html"><img src="./assets/costs-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Costs</strong>固定費がひと目で分かる家計簿</span></a></li><li><a href="/dayglyph.html"><img src="./assets/dayglyph-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Dayglyph</strong>Apple Watch で今日の調子の目安を文字盤の印に</span></a></li><li><a href="/dayday.html"><img src="./assets/dayday-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>DayDay</strong>一日の会話を録って、夜に報告にまとめる</span></a></li><li><a href="/insight.html"><img src="./assets/insight-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>Insight</strong>自己理解のアセスメント</span></a></li><li><a href="/drivescape.html"><img src="./assets/drivescape-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>DriveScape</strong>絶景ドライブを地図から探す</span></a></li><li><a href="/ai-mail-auto/"><img src="./assets/ai-mail-auto-icon.png" alt="" width="48" height="48" loading="lazy"><span><strong>AI Mail Auto</strong>Thunderbird のメール検索と返信の下書き</span></a></li></ul>
   </section>
 
-  <section id="fit">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>個人に頼むのが合う場合、合わない場合</h2>
-      </div>
-      <ul class="fit">
-        <li><strong>合う</strong>小さく作って試したい。話した相手がそのまま作るほうがいい。作りかけのアプリを形にしたい。</li>
-        <li><strong>合わない</strong>Android も同時に出したい。大人数で使う基幹の仕組み。24時間の監視や、担当者が複数いる体制が必要。</li>
-      </ul>
-      <p class="scope-note"><a href="/journal/app-kaihatsu-kojin-irai.html">開発会社との違いと、頼む前に確かめること</a></p>
+  <section class="lp-sec" id="plans" aria-labelledby="h-plans">
+    <div class="lp-head"><h2 class="lp-h2" id="h-plans">料金</h2><p>作るものを決めてから、固定金額でお見積りします。</p></div>
+    <div class="lp-plans">
+      <div class="lp-plan is-pro"><h3>公開まで</h3><div class="amount">50万円<small>から</small></div><p class="sub">着手から 約1か月</p><a class="lp-btn lp-btn-main" href="#contact">相談する（無料）</a><ul><li>小さな iPhone アプリを、設計・審査を経て App Store に公開するまで</li><li>画面5つまで・データは端末内の基本料金</li><li>公開後にソースコードをお渡し</li></ul></div>
+      <div class="lp-plan"><h3>公開までの金額の内訳</h3><table class="lp-table lp-addons"><tbody><tr><th scope="row">基本（画面5つまで・データは端末内・審査申請込み）</th><td>50万円</td></tr><tr><th scope="row">画面の追加（1画面）</th><td>＋3万円</td></tr><tr><th scope="row">アプリ内課金</th><td>＋10万円</td></tr><tr><th scope="row">iCloud 同期</th><td>＋10万円</td></tr><tr><th scope="row">通知</th><td>＋5万円</td></tr><tr><th scope="row">ウィジェット</th><td>＋8万円</td></tr><tr><th scope="row">多言語（1言語）</th><td>＋3万円</td></tr><tr><th scope="row">AI（API）連携</th><td>＋10万円から</td></tr><tr><th scope="row">ログイン・サーバー連携</th><td>＋20万円から</td></tr></tbody></table></div>
     </div>
+    <div class="lp-where"><div><h3>保守は月3万円から</h3><p>公開後の OS 更新への対応・小さな修正・審査の対応。</p></div><div><h3>お支払い</h3><p>着手前に全額の前払いです。カード（Stripe）か、請求書払い（銀行振込）を選べます。</p></div><div><h3>インボイス</h3><p>金額は総額です。Pohoda は免税事業者のため、適格請求書（インボイス）は発行していません。</p></div></div>
+    <p class="lp-note">80万円は、基本に機能を2〜3個足した規模の目安です。たとえば、基本にアプリ内課金、iCloud 同期、通知を足すと75万円です。ご相談のうえ、固定金額でお見積りします。決済・クラウド・AI など外部サービスの利用料は別にかかります。 くわしくは<a href="/journal/iphone-app-kaihatsu-hiyou.html">機能で費用が増える理由と、開発費のほかにかかるお金</a>へ。</p>
   </section>
 
-  <section id="plans">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>メニューと料金</h2>
-      </div>
-      <div class="plans">
-        <div class="price-card feature-on">
-          <div class="plan">① 公開まで</div>
-          <div class="amount">50万円<small>から</small></div>
-          <div class="note">着手から 約1か月</div>
-          <p class="desc">小さな iPhone アプリを、設計・審査を経て App Store に公開するまで。画面5つまで・データは端末内の基本料金です。</p>
-        </div>
-        <div class="price-card">
-          <div class="plan">② 保守</div>
-          <div class="amount">月3万円<small>から</small></div>
-          <div class="note">公開後</div>
-          <p class="desc">OS 更新への対応・小さな修正・審査の対応。</p>
-        </div>
-      </div>
-      <h3 class="addons-title">公開までの金額の内訳</h3>
-      <table class="addons"><tr><th scope="row">基本（画面5つまで・データは端末内・審査申請込み）</th><td>50万円</td></tr><tr><th scope="row">画面の追加（1画面）</th><td>＋3万円</td></tr><tr><th scope="row">アプリ内課金</th><td>＋10万円</td></tr><tr><th scope="row">iCloud 同期</th><td>＋10万円</td></tr><tr><th scope="row">通知</th><td>＋5万円</td></tr><tr><th scope="row">ウィジェット</th><td>＋8万円</td></tr><tr><th scope="row">多言語（1言語）</th><td>＋3万円</td></tr><tr><th scope="row">AI（API）連携</th><td>＋10万円から</td></tr><tr><th scope="row">ログイン・サーバー連携</th><td>＋20万円から</td></tr></table>
-      <p class="addons-note">80万円は、基本に機能を2〜3個足した規模の目安です。たとえば、基本にアプリ内課金、iCloud 同期、通知を足すと75万円です。ご相談のうえ、固定金額でお見積りします。決済・クラウド・AI など外部サービスの利用料は別にかかります。</p>
-      <ul class="plan-notes">
-        <li>金額は総額です（Pohoda は免税事業者のため、適格請求書（インボイス）は発行していません）。</li>
-        <li><a href="/journal/iphone-app-kaihatsu-hiyou.html">機能で費用が増える理由と、開発費のほかにかかるお金</a></li>
-      </ul>
-    </div>
+  <section class="lp-sec" id="flow" aria-labelledby="h-flow">
+    <div class="lp-head"><h2 class="lp-h2" id="h-flow">ご相談から公開まで、約1か月のスケジュール</h2><p>お支払いを確認した日から数えて、4週間で App Store への公開を目指します。</p></div>
+    <div class="lp-kinds" style="margin:0 0 40px"><div><h3>ご相談</h3><p class="who">着手まで・無料</p><p>オンラインで、作りたいものをうかがいます。イメージだけでも大丈夫です。</p></div><div><h3>お見積り・ご契約</h3><p class="who">着手まで・無料</p><p>作るもの・金額・納期を固定で提示します。電子契約とお支払いのあと着手します。</p></div></div>
+    <ol class="lp-steps four plain"><li><span class="lp-time">1週目</span><h3>設計</h3><p>画面の流れとデザインを決め、最初の画面を実機で確認していただきます。</p></li><li><span class="lp-time">2週目</span><h3>開発</h3><p>主な機能を作ります。TestFlight で、お手元の iPhone から触れます。</p></li><li><span class="lp-time">3週目</span><h3>仕上げ</h3><p>残りの機能と、いただいた修正を反映します。ストアの説明文と画像も用意します。</p></li><li><span class="lp-time">4週目</span><h3>審査・公開</h3><p>検収のあと App Store へ申請します。公開後にソースコードをお渡しします。</p></li></ol>
+    <ul class="lp-list" style="margin-top:32px"><li>毎週、進み具合をお伝えします。確認のお返事が早いほど、予定どおりに進みます。</li><li>Apple の開発者登録（お客様の名義）は、着手までにお済ませください。手順はご相談のときにご案内します。</li><li>審査の合格と時期は Apple が決めるため、保証はできません。却下されたときは、契約の範囲内で修正して再申請します。</li><li><a href="/journal/app-kaihatsu-kikan.html">アプリ開発の期間の相場と、1か月で公開するための進め方</a></li></ul>
   </section>
 
-  <section id="flow">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>ご相談から公開まで、約1か月のスケジュール</h2>
-        <p class="sec-lead">お支払いを確認した日から数えて、4週間で App Store への公開を目指します。</p>
-      </div>
-      <p class="grp">着手まで（無料）</p>
-      <ol class="steps steps-pre">
-        <li><strong>ご相談</strong>オンラインで、作りたいものをうかがいます。イメージだけでも大丈夫です。</li>
-        <li><strong>お見積り・ご契約</strong>作るもの・金額・納期を固定で提示します。電子契約とお支払いのあと着手します。</li>
-      </ol>
-      <p class="grp">着手から公開まで（約1か月）</p>
-      <ol class="steps steps-week">
-        <li><span class="wk">1週目</span><strong>設計</strong>画面の流れとデザインを決め、最初の画面を実機で確認していただきます。</li>
-        <li><span class="wk">2週目</span><strong>開発</strong>主な機能を作ります。TestFlight で、お手元の iPhone から触れます。</li>
-        <li><span class="wk">3週目</span><strong>仕上げ</strong>残りの機能と、いただいた修正を反映します。ストアの説明文と画像も用意します。</li>
-        <li><span class="wk">4週目</span><strong>審査・公開</strong>検収のあと App Store へ申請します。公開後にソースコードをお渡しします。</li>
-      </ol>
-      <ul class="plan-notes">
-        <li>毎週、進み具合をお伝えします。確認のお返事が早いほど、予定どおりに進みます。</li>
-        <li>Apple の開発者登録（お客様の名義）は、着手までにお済ませください。手順はご相談のときにご案内します。</li>
-        <li>審査の合格と時期は Apple が決めるため、保証はできません。却下されたときは、契約の範囲内で修正して再申請します。</li>
-        <li><a href="/journal/app-kaihatsu-kikan.html">アプリ開発の期間の相場と、1か月で公開するための進め方</a></li>
-      </ul>
-    </div>
+  <section class="lp-sec" id="fit" aria-labelledby="h-fit">
+    <div class="lp-head"><h2 class="lp-h2" id="h-fit">個人に頼むのが合う場合、合わない場合</h2></div>
+    <div class="lp-where"><div><h3>合う</h3><p>小さく作って試したい。話した相手がそのまま作るほうがいい。作りかけのアプリを形にしたい。</p></div><div><h3>合わない</h3><p>Android も同時に出したい。大人数で使う基幹の仕組み。24時間の監視や、担当者が複数いる体制が必要。</p></div><div class="off" id="scope"><h3>お受けしていないもの</h3><p>Android アプリ、ゲーム、常駐・長期の時間契約、大規模なシステム</p></div></div>
+    <p class="lp-note"><a href="/journal/app-kaihatsu-kojin-irai.html">開発会社との違いと、頼む前に確かめること</a></p>
   </section>
 
-  <section id="why">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>1か月で公開できる理由</h2>
-        <p class="sec-lead">下の自社アプリ6本は、企画から公開まで10日〜1か月でした。ご依頼では、毎週の確認の時間を入れて1か月としています。</p>
-      </div>
-      <table class="addons periods"><tr><th scope="row">KATACHI +（トレーナーの顧客カルテと店舗共有）</th><td>10日</td></tr><tr><th scope="row">Glidwell（転職活動の選考スケジュール管理）</th><td>10日</td></tr><tr><th scope="row">One CRM（個人事業主・サロンの顧客台帳）</th><td>2週間</td></tr><tr><th scope="row">YANE（住所から物件の災害リスクを調べる）</th><td>2週間</td></tr><tr><th scope="row">Pre Interview（AI と声で模擬面接・サーバーあり）</th><td>3週間</td></tr><tr><th scope="row">KATACHI（筋トレ・体重・体型写真の記録）</th><td>1か月</td></tr></table>
-      <ul class="fit why-list">
-        <li><strong>話した相手が、そのまま作る</strong>営業や管理者をはさまないので、伝言と待ち時間がありません。</li>
-        <li><strong>課金・同期・審査は、通した手順を使う</strong>10本で確かめた作り方と、審査で却下された11回の記録をそのまま使います。</li>
-        <li><strong>作るものを、着手前に決めきる</strong>範囲と金額を固定してから始めるので、途中で止まりません。</li>
-        <li><strong>毎週、実機で確認できる</strong>TestFlight で途中から触れるので、最後にまとめて直すことがありません。</li>
-      </ul>
-      <div class="btn-row mid-cta">
-        <a class="btn btn-primary" href="#contact">相談する（無料）</a>
-      </div>
-    </div>
+  <section class="lp-sec" id="faq" aria-labelledby="h-faq">
+    <div class="lp-head"><h2 class="lp-h2" id="h-faq">よくある質問</h2></div>
+    <div class="lp-faq"><details><summary>開発期間はどのくらいですか？</summary><p>お支払いを確認して着手した日から、App Store への公開まで約1か月が目安です。1週目に設計、2〜3週目に開発と仕上げ、4週目に審査への申請と公開、という流れです。納期はお見積りのときに日付でお示しします。</p></details><details><summary>1か月より長くかかるのは、どんなときですか？</summary><p>機能が多いとき、サーバーや外部の仕組みとつなぐとき、途中で作るものが変わったときです。この場合は、お見積りの段階で納期をお示しします。Apple の審査で却下が続いたときも、公開日は後ろにずれます。</p></details><details><summary>個人に依頼して大丈夫ですか？</summary><p>規模によります。小さなアプリを一人で通すのは得意ですが、Android の同時開発、大人数の基幹の仕組み、24時間の監視には向きません。合わないときは、ご相談の段階でそうお伝えします。実物は App Store で「Pohoda」と検索するとご覧いただけます。</p></details><details><summary>作りかけのアプリも相談できますか？</summary><p>はい。今の状況をうかがい、必要な作業と金額をお見積りします。審査対応だけのご依頼はお受けしていません。</p></details><details><summary>Apple のアカウントは誰の名義になりますか？</summary><p>お客様の名義で登録していただきます。登録費用もお客様のご負担です。審査への提出もお客様のアカウントで行い、こちらはいただいた権限の範囲で作業します。アカウントがお客様のものなので、公開後のアプリもお客様の手元で管理できます。</p></details><details><summary>審査に落ちたらどうなりますか？</summary><p>審査は Apple が行うため、合格と時期は保証できません。却下されたときは、契約の範囲内で修正して再申請します。自社アプリで受けた却下と直し方は<a href="/journal/app-store-reject-jirei.html">実例の記事</a>にまとめています。</p></details><details><summary>公開後に不具合が見つかったら？</summary><p>検収の合格から3か月以内に、仕様どおりに動かない点が見つかれば無償で直します。その後の OS 更新への対応や修正は、保守（月3万円から）でお受けします。</p></details><details><summary>途中で仕様を変えられますか？</summary><p>変えられます。書面で変更内容をいただき、金額と納期への影響をお示しして、合意できたら変更します。</p></details><details><summary>契約書はありますか？</summary><p>業務委託契約書を、電子契約で取り交わします。作るもの・金額・納期・権利の扱いを決めてから着手します。</p></details><details><summary>支払いはいつですか？</summary><p>着手前に、全額を前払いでお願いしています。カード（Stripe のお支払いページ）か、請求書払い（銀行振込）をお選びいただけます。</p></details><details><summary>作ったアプリの権利は？</summary><p>検収の完了後、ソースコードを含む著作権をお客様にお渡しします。</p></details><details><summary>インボイス（適格請求書）は出せますか？</summary><p>出せません。Pohoda はインボイス制度の登録をしていない、消費税の免税事業者です。金額は総額で、消費税を別に上乗せすることはありません。</p></details><details><summary>開発に AI を使いますか？</summary><p>使います。お預かりした情報は、学習に使われない設定のサービスでのみ扱います。</p></details></div>
   </section>
 
-  <section id="scope">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>お受けしていないもの</h2>
-      </div>
-      <ul class="chips">
-        <li>Android アプリ</li>
-        <li>ゲーム</li>
-        <li>常駐・長期の時間契約</li>
-        <li>大規模なシステム</li>
-      </ul>
-    </div>
+  <section class="lp-final" id="contact" aria-labelledby="h-final">
+    <h2 id="h-final">まずはメールでご相談ください</h2>
+    <p>作りたいもののイメージだけでも大丈夫です。2営業日以内にお返事します。ご相談とお見積りは無料で、その場でご契約を決めていただく必要はありません。</p>
+    <p>メールには、作りたいもの（ひとことで大丈夫です）、公開したい時期、ご予算の目安を、分かる範囲でお書きください。</p>
+    <div class="lp-actions"><a class="lp-btn lp-btn-main" href="mailto:info@pohoda.jp?subject=%E9%96%8B%E7%99%BA%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87&amp;body=%E4%BD%9C%E3%82%8A%E3%81%9F%E3%81%84%E3%82%82%E3%81%AE%EF%BC%9A%0A%E5%AF%BE%E8%B1%A1%EF%BC%88iPhone%E3%83%BBiPad%E3%83%BBMac%E3%83%BBWeb%EF%BC%89%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E6%99%82%E6%9C%9F%EF%BC%9A%0A%E3%81%94%E4%BA%88%E7%AE%97%E3%81%AE%E7%9B%AE%E5%AE%89%EF%BC%9A%0A%E4%BC%9A%E7%A4%BE%E5%90%8D%E3%83%BB%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A">メールで相談する</a></div>
+    <p class="lp-assure">info@pohoda.jp</p>
   </section>
 
-  <section id="faq">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>よくある質問</h2>
-      </div>
-      <div class="faq">
-        <details><summary>開発期間はどのくらいですか？</summary><p>お支払いを確認して着手した日から、App Store への公開まで約1か月が目安です。1週目に設計、2〜3週目に開発と仕上げ、4週目に審査への申請と公開、という流れです。納期はお見積りのときに日付でお示しします。</p></details>
-        <details><summary>1か月より長くかかるのは、どんなときですか？</summary><p>機能が多いとき、サーバーや外部の仕組みとつなぐとき、途中で作るものが変わったときです。この場合は、お見積りの段階で納期をお示しします。Apple の審査で却下が続いたときも、公開日は後ろにずれます。</p></details>
-        <details><summary>個人に依頼して大丈夫ですか？</summary><p>規模によります。小さなアプリを一人で通すのは得意ですが、Android の同時開発、大人数の基幹の仕組み、24時間の監視には向きません。合わないときは、ご相談の段階でそうお伝えします。実物は App Store で「Pohoda」と検索するとご覧いただけます。</p></details>
-        <details><summary>作りかけのアプリも相談できますか？</summary><p>はい。今の状況をうかがい、必要な作業と金額をお見積りします。審査対応だけのご依頼はお受けしていません。</p></details>
-        <details><summary>Apple のアカウントは誰の名義になりますか？</summary><p>お客様の名義で登録していただきます。登録費用もお客様のご負担です。審査への提出もお客様のアカウントで行い、こちらはいただいた権限の範囲で作業します。アカウントがお客様のものなので、公開後のアプリもお客様の手元で管理できます。</p></details>
-        <details><summary>審査に落ちたらどうなりますか？</summary><p>審査は Apple が行うため、合格と時期は保証できません。却下されたときは、契約の範囲内で修正して再申請します。自社アプリで受けた却下と直し方は<a href="/journal/app-store-reject-jirei.html">実例の記事</a>にまとめています。</p></details>
-        <details><summary>公開後に不具合が見つかったら？</summary><p>検収の合格から3か月以内に、仕様どおりに動かない点が見つかれば無償で直します。その後の OS 更新への対応や修正は、保守（月3万円から）でお受けします。</p></details>
-        <details><summary>途中で仕様を変えられますか？</summary><p>変えられます。書面で変更内容をいただき、金額と納期への影響をお示しして、合意できたら変更します。</p></details>
-        <details><summary>契約書はありますか？</summary><p>業務委託契約書を、電子契約で取り交わします。作るもの・金額・納期・権利の扱いを決めてから着手します。</p></details>
-        <details><summary>支払いはいつですか？</summary><p>着手前に、全額を前払いでお願いしています。カード（Stripe のお支払いページ）か、請求書払い（銀行振込）をお選びいただけます。</p></details>
-        <details><summary>作ったアプリの権利は？</summary><p>検収の完了後、ソースコードを含む著作権をお客様にお渡しします。</p></details>
-        <details><summary>インボイス（適格請求書）は出せますか？</summary><p>出せません。Pohoda はインボイス制度の登録をしていない、消費税の免税事業者です。金額は総額で、消費税を別に上乗せすることはありません。</p></details>
-        <details><summary>開発に AI を使いますか？</summary><p>使います。お預かりした情報は、学習に使われない設定のサービスでのみ扱います。</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section id="read">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>頼む前に読むもの</h2>
-      </div>
-      <ul class="reads">
-        <li><a href="/journal/app-kaihatsu-kojin-irai.html"><strong>アプリ開発を個人に依頼するには</strong>開発会社との違いと、頼む前の確認</a></li>
-        <li><a href="/journal/iphone-app-kaihatsu-hiyou.html"><strong>iPhoneアプリの開発費用</strong>相場と、費用が増える機能</a></li>
-        <li><a href="/journal/app-kaihatsu-kikan.html"><strong>アプリ開発の期間</strong>相場と、1か月で公開するスケジュール</a></li>
-        <li><a href="/journal/app-shiyousho-template.html"><strong>アプリ開発の仕様書の書き方</strong>印刷して埋めるテンプレートつき</a></li>
-        <li><a href="/journal/app-store-reject-jirei.html"><strong>App Store のリジェクト理由と直し方</strong>自社アプリで受けた11回の実例</a></li>
-        <li><a href="/journal/app-hoshu-hiyou.html"><strong>アプリの保守費用</strong>公開後に実際に起きたこと</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="contact" class="cta-band">
-    <div class="wrap">
-      <div class="cta-inner">
-        <div>
-          <h2>まずはメールでご相談ください</h2>
-          <p>作りたいもののイメージだけでも大丈夫です。2営業日以内にお返事します。ご相談とお見積りは無料で、その場でご契約を決めていただく必要はありません。</p>
-          <p class="cta-lead">メールには、分かる範囲で次の3つをお書きください。</p>
-          <ul class="cta-list">
-            <li>作りたいもの（ひとことで大丈夫です）</li>
-            <li>公開したい時期</li>
-            <li>ご予算の目安</li>
-          </ul>
-        </div>
-        <div class="cta-actions">
-          <a class="btn btn-primary" href="mailto:info@pohoda.jp?subject=%E9%96%8B%E7%99%BA%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87&amp;body=%E4%BD%9C%E3%82%8A%E3%81%9F%E3%81%84%E3%82%82%E3%81%AE%EF%BC%9A%0A%E5%AF%BE%E8%B1%A1%EF%BC%88iPhone%E3%83%BBiPad%E3%83%BBMac%E3%83%BBWeb%EF%BC%89%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E6%99%82%E6%9C%9F%EF%BC%9A%0A%E3%81%94%E4%BA%88%E7%AE%97%E3%81%AE%E7%9B%AE%E5%AE%89%EF%BC%9A%0A%E4%BC%9A%E7%A4%BE%E5%90%8D%E3%83%BB%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A">メールで相談する</a>
-          <small>info@pohoda.jp</small>
-        </div>
-      </div>
-    </div>
+  <section class="lp-sec" id="read" aria-labelledby="h-reads">
+    <div class="lp-head"><h2 class="lp-h2" id="h-reads">頼む前に読むもの</h2></div>
+    <ul class="lp-reads"><li><a href="/journal/app-kaihatsu-kojin-irai.html"><span>アプリ開発を個人に依頼するには</span><span>開発会社との違いと、頼む前の確認</span></a></li><li><a href="/journal/iphone-app-kaihatsu-hiyou.html"><span>iPhoneアプリの開発費用</span><span>相場と、費用が増える機能</span></a></li><li><a href="/journal/app-kaihatsu-kikan.html"><span>アプリ開発の期間</span><span>相場と、1か月で公開するスケジュール</span></a></li><li><a href="/journal/app-shiyousho-template.html"><span>アプリ開発の仕様書の書き方</span><span>印刷して埋めるテンプレートつき</span></a></li><li><a href="/journal/app-store-reject-jirei.html"><span>App Store のリジェクト理由と直し方</span><span>自社アプリで受けた11回の実例</span></a></li><li><a href="/journal/app-hoshu-hiyou.html"><span>アプリの保守費用</span><span>公開後に実際に起きたこと</span></a></li></ul>
   </section>
 </main>
 
@@ -385,11 +120,9 @@
       <div class="footer-col">
         <h4>アプリ</h4>
         <a href="/katachi.html">KATACHI</a>
-        <a href="/katachi-plus.html">KATACHI +</a>
         <a href="/keep-in-touch.html">Keep In Touch</a>
         <a href="/glidwell.html">Glidwell</a>
         <a href="/graph.html">Graph</a>
-        <a href="/one-crm.html">One CRM</a>
         <a href="/utility.html">Utility</a>
         <a href="/costs.html">Costs</a>
         <a href="/dayglyph.html">Dayglyph</a>
@@ -404,20 +137,30 @@
         <a href="/drivescape.html">DriveScape</a>
       </div>
       <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">iPhone アプリ開発</a>
+      </div>
+      <div class="footer-col">
         <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
         <a href="/news.html">お知らせ</a>
         <a href="/journal/">読みもの</a>
-        <a href="/request.html">要望箱</a>
-        <a href="/business.html">法人向けサービス</a>
-        <a href="/development.html">アプリ開発のご相談</a>
-        <a href="/legal/support.html">サポート</a>
+        <a href="/operator.html">運営者情報</a>
         <a href="/legal/privacy.html">プライバシーポリシー</a>
         <a href="/legal/terms.html">利用規約</a>
         <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
       </div>
       <div class="footer-col">
         <h4>お問い合わせ</h4>
-        <a href="mailto:pohoda.inc@gmail.com">pohoda.inc@gmail.com</a>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
         <a href="/about.html" lang="en">About Pohoda (English)</a>
         <a href="/en/" lang="en">Apps in English</a>
         <a href="/en/development.html" lang="en">App development (English)</a>

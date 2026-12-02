@@ -477,7 +477,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/one-crm.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-one-crm.png</image:loc></image:image>
     <image:image><image:loc>https://pohoda.jp/assets/screens/onecrm-home-light.png</image:loc></image:image>
@@ -501,7 +501,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/katachi-plus.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-katachi-plus.png</image:loc></image:image>
     <image:image><image:loc>https://pohoda.jp/assets/screens/katachi-plus-karte.png</image:loc></image:image>
@@ -527,19 +527,19 @@
   </url>
   <url>
     <loc>https://pohoda.jp/business.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-default.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://pohoda.jp/development.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-default.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://pohoda.jp/pre-interview-business.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-pre-interview.png</image:loc></image:image>
   </url>
@@ -757,22 +757,22 @@
   </url>
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/business/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/local/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/pc/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -983,5 +983,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-costs.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/legal/yane-business-terms.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>

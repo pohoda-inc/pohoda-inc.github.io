@@ -2,7 +2,7 @@
 """法人向け SaaS の LP（one-crm.html・katachi-plus.html、のちに one-inventory.html）を作る。
 
 型は assets/saas.css。中身は下の PRODUCTS に書き、ページはここから作り直す（手で直さない）。
-ヘッダーとフッターは、今あるページのものをそのまま使う（サイト共通の部品の変更に追従するため）。
+フッターは、今あるページのものをそのまま使う（tools/sync_chrome.py がそろえるため）。
 
   python3 tools/saas_lp.py            # 全部
   python3 tools/saas_lp.py one-crm    # 1本だけ
@@ -14,7 +14,7 @@ import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-MAIL = 'pohoda.inc@gmail.com'
+MAIL = 'info@pohoda.jp'  # 法人・お仕事の窓口（アプリの問い合わせは pohoda.inc@gmail.com）
 
 
 def yen(n):
@@ -242,7 +242,6 @@ def render(p):
     mail = f'mailto:{MAIL}?subject={p["name"].replace(" ", "%20").replace("+", "%2B")}%20%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B'
 
     old = (ROOT / f'{p["slug"]}.html').read_text()
-    header = old[old.index('<header class="site-header">'):old.index('</header>') + 9]
     footer = old[old.index('<footer class="site-footer">'):].replace('<script defer src="/carousel.js"></script>\n', '')
 
     pro_word = p['pro_name']
@@ -257,7 +256,7 @@ def render(p):
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p['faq']]},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"},
-            {"@type": "ListItem", "position": 2, "name": "法人の方へ", "item": "https://pohoda.jp/business.html"},
+            {"@type": "ListItem", "position": 2, "name": "法人向けサービス", "item": "https://pohoda.jp/business.html"},
             {"@type": "ListItem", "position": 3, "name": p['name'], "item": url}]},
     ]
     ldhtml = ''.join('<script type="application/ld+json">\n%s\n</script>\n' % json.dumps(x, ensure_ascii=False) for x in ld)
@@ -289,7 +288,7 @@ def render(p):
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="./styles.css?v=24">
-<link rel="stylesheet" href="./assets/saas.css?v=2">
+<link rel="stylesheet" href="./assets/saas.css?v=4">
 {ldhtml}</head>'''
 
     solve = ''.join(f'<div><span class="was">{w}</span><h3>{h}</h3><p>{t}</p></div>' for w, h, t in p['solve'])
@@ -312,18 +311,18 @@ def render(p):
     body = f'''
 <body class="saas">
 
-{header}
-
-<nav class="lp-bar" aria-label="{p["name"]} のページ内">
-  <div class="lp">
-    <b><img src="./assets/{p["icon"]}" alt="" width="22" height="22">{p["name"]}</b>
+<header class="lp-top"><div class="lp">
+  <a class="m" href="/" aria-label="Pohoda トップ"><img src="./assets/brand/pohoda-mark.svg" alt="" width="30" height="30"></a>
+  <a class="up" href="/business.html">法人向けサービス</a>
+  <nav aria-label="{p["name"]} のページ内">
+    <a class="me" href="#top"><img src="./assets/{p["icon"]}" alt="" width="22" height="22">{p["name"]}</a>
     <a href="#features">機能</a><a href="#pricing">料金</a><a href="#compare">比較</a><a href="#security">安全性</a><a href="#faq">よくある質問</a><a href="{pdf}">資料</a>
-    <a class="lp-btn lp-btn-main" href="{app}">無料ではじめる</a>
-  </div>
-</nav>
+  </nav>
+  <a class="lp-btn lp-btn-main" href="{app}">無料ではじめる</a>
+</div></header>
 
 <main class="lp">
-  <section class="lp-hero">
+  <section class="lp-hero" id="top">
     <p class="lp-kind">{p["kind"]}</p>
     <h1>{p["h1"]}</h1>
     <p class="lp-lead">{p["lead"]}</p>
