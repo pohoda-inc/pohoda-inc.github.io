@@ -27,7 +27,7 @@
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="./styles.css?v=29">
+<link rel="stylesheet" href="./styles.css?v=31">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,98 +64,6 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pohoda（ポホダ）とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "体づくり・数字の記録・人とのつながり・転職活動・面接練習・住まい選び・顧客管理・固定費・一日の記録・メール・自己理解までを支える iOS アプリと Web サービスをつくる個人事業です（屋号：Pohoda／提供者：杉本 啓輔）。"}}, {"@type": "Question", "name": "どんなアプリ・サービスがありますか？", "acceptedAnswer": {"@type": "Answer", "text": "App Store で公開中の iPhone・Apple Watch のアプリは12本あります。体づくり記録の KATACHI、パーソナルトレーナー向け顧客カルテの KATACHI +、数字記録の Graph、誕生日と人間関係の Keep In Touch、転職選考管理の Glidwell、顧客・案件管理の One CRM、メモ・ToDo・体重をまとめた Utility、固定費の家計簿の Costs、Apple Watch で今日の調子の目安を見る Dayglyph、一日の会話を録って夜に報告にまとめる DayDay、物件比較とハザードマップの YANE、AI面接練習の Pre Interview です。Web・PC 向けは、Thunderbird のメール検索と返信の下書きをする AI Mail Auto、YANE の Web 版（不動産会社向けの YANE for Business を含む）、自己理解の Insight、絶景ドライブの DriveScape があります。"}}, {"@type": "Question", "name": "データは収集されますか？", "acceptedAnswer": {"@type": "Answer", "text": "アプリの記録は原則あなたの端末の中に保存され、必要のないデータは集めません。行動を追跡する仕組みは入れていません。AI を使う機能（Pre Interview の面接練習など）は、処理のために内容を AI の事業者へ送信します。送信する情報と保存の期間は、各アプリのプライバシーポリシーで説明しています。一部の無料 Web サービスは広告・送客で運営します。"}}, {"@type": "Question", "name": "「Pohoda」の意味は？", "acceptedAnswer": {"@type": "Answer", "text": "チェコ語で「心地よい安らぎ」を表す言葉です。長く使える道具づくりを、屋号にしました。"}}]}
 </script>
-<style>
-/* トップページ専用（共通 styles.css は変更しない） */
-.home h1, .home h2, .home .btn { font-weight: 500; }
-.home .t-ic { display: block; border-radius: 22.5%; box-shadow: 0 0 0 1px rgba(28,24,20,.07), 0 14px 22px -14px rgba(28,24,20,.4); }
-.home a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 8px; }
-
-/* 最初の画面: 散らばったアイコンが整列し、下で2つの入口に分かれる */
-.marketing.home > .t-hero { padding: 72px 0 0; overflow: hidden; background: linear-gradient(180deg, var(--studio-top), var(--studio-mid) 60%, var(--studio-floor)); }
-.t-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); align-items: center; gap: 56px 64px; }
-.t-copy h1 { font-size: clamp(38px, 5.8vw, 72px); line-height: 1.2; letter-spacing: -.01em; margin: 0; }
-.t-copy .lead { margin-top: 26px; max-width: 26em; line-height: 2; word-break: auto-phrase; }
-.t-board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
-.t-board img { width: 100%; height: auto; animation: t-tidy 1.1s cubic-bezier(.2,.8,.2,1) .25s backwards; }
-@keyframes t-tidy { from { transform: translate(var(--x), var(--y)) rotate(var(--r)); } }
-@keyframes t-tidy-s { from { transform: translate(calc(var(--x) * .3), calc(var(--y) * .3)) rotate(var(--r)); } }
-.t-doors { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; border-radius: 22px 22px 0 0; overflow: hidden; }
-.t-doors a { padding: 34px 40px 38px; background: #fff; color: var(--ink); transition: background .18s ease; }
-.t-doors a:hover { text-decoration: none; background: #fbfaf8; }
-.t-doors a + a { border-left: 1px solid var(--line-2); }
-.t-doors a:focus-visible { outline-offset: -6px; }
-.t-door { display: block; font-size: clamp(22px, 2.6vw, 30px); font-weight: 500; line-height: 1.4; }
-.t-door-sub { display: block; margin-top: 6px; font-size: 14.5px; line-height: 1.8; color: var(--ink-2); word-break: auto-phrase; }
-
-/* アプリと Web サービス */
-.marketing.home > .t-sec { padding: 88px 0 96px; scroll-margin-top: 62px; background: #fff; }
-.t-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; flex-wrap: wrap; margin-bottom: 20px; }
-.t-head h2 { font-size: clamp(28px, 4vw, 40px); margin: 0; }
-.t-head p { font-size: 14px; color: var(--ink-2); }
-.t-head.sub { margin-top: 72px; }
-.t-apps, .t-bizs { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
-.t-app { display: flex; align-items: center; gap: 16px; padding: 22px 0; border-top: 1px solid var(--line-2); }
-.t-main { color: inherit; }
-.t-main:hover { text-decoration: none; }
-.t-main:hover .t-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }
-.t-app .t-main { display: flex; align-items: center; gap: 22px; flex: 1; min-width: 0; }
-.t-app .t-ic { width: 88px; height: 88px; flex: none; }
-.t-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-.t-name { font-size: 21px; font-weight: 500; line-height: 1.35; }
-.t-line { font-size: 14.5px; line-height: 1.65; color: var(--ink-2); word-break: auto-phrase; }
-.t-dev { font-size: 12.5px; color: #7d7569; }
-.t-get { flex: none; font-size: 13.5px; font-weight: 500; line-height: 1.6; padding: 9px 20px; border-radius: 999px; color: var(--ink); background: #efede8; }
-.t-get:hover { text-decoration: none; color: #fff; background: var(--ink); }
-
-/* 節が1つ増えたぶん、下の節の白と紙色の順を入れ替える */
-.marketing.home > section:nth-of-type(n+4) { background: #fff; }
-.marketing.home > section:nth-of-type(2n+5) { background: var(--paper); }
-
-/* 法人向け: 明るい紙色の地で、アプリの節（白）と分ける */
-.marketing.home > .t-paper { background: #f1efea; }
-.t-biz { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 28px; align-items: start; padding: 36px 0 38px; border-top: 1px solid #d5d0c6; }
-.t-biz .t-ic { width: 96px; height: 96px; }
-.t-biz .t-main { display: block; }
-.t-who { display: block; font-size: 13.5px; line-height: 1.6; color: var(--ink-2); }
-.t-biz .t-name { display: block; font-size: 25px; margin: 2px 0 8px; }
-.t-biz .t-line { font-size: 15px; color: #4a443c; }
-.t-fee { margin-top: 14px; font-size: 25px; font-weight: 500; line-height: 1.4; font-variant-numeric: tabular-nums; }
-.t-fee small { margin-left: 8px; font-size: 13.5px; font-weight: 400; color: var(--ink-2); }
-.t-fee small.m { margin: 0 6px 0 0; }
-.t-ways { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 12px; font-size: 13.5px; line-height: 1.9; color: var(--ink-2); }
-.t-ways span { flex-basis: 100%; }
-.t-ways a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
-.t-paper .btn-row { margin-top: 0; padding-top: 40px; border-top: 1px solid #d5d0c6; }
-.t-paper .btn-ghost { border-color: #b9b3a8; }
-
-@media (max-width: 960px) {
-  .t-apps, .t-bizs { grid-template-columns: 1fr; }
-}
-@media (max-width: 860px) {
-  .marketing.home > .t-hero { padding-top: 48px; }
-  .t-hero .wrap { grid-template-columns: 1fr; gap: 36px; }
-  .t-copy .lead { margin-top: 18px; }
-  .t-board { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 16px; }
-  .t-board img { animation-name: t-tidy-s; } /* 上の文字に重ならないよう、散らばりを小さく */
-  .marketing.home > .t-sec { padding: 64px 0 72px; }
-}
-@media (max-width: 600px) {
-  .t-board { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-  .t-doors a { padding: 22px 18px 26px; }
-  .t-door { font-size: 20px; }
-  .t-door-sub { font-size: 12.5px; line-height: 1.7; }
-  .t-app { gap: 12px; padding: 18px 0; }
-  .t-app .t-main { gap: 16px; }
-  .t-app .t-ic { width: 68px; height: 68px; }
-  .t-name { font-size: 18px; }
-  .t-line { font-size: 13.5px; }
-  .t-get { padding: 7px 15px; font-size: 13px; }
-  .t-biz { grid-template-columns: 68px minmax(0, 1fr); gap: 18px; padding: 28px 0 30px; }
-  .t-biz .t-ic { width: 68px; height: 68px; }
-  .t-biz .t-name, .t-fee { font-size: 22px; }
-}
-@media (prefers-reduced-motion: reduce) { .t-board img { animation: none; } }
-</style>
 </head>
 <body>
 
