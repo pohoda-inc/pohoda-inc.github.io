@@ -190,3 +190,59 @@ body.saas .footer-col h4 { font-weight: 500; letter-spacing: 0; text-transform: 
 
 /* サイト共通ヘッダーの申込みボタンは、製品のナビと重なるので隠す */
 .saas .site-header .nav-cta { display: none; }
+
+/* ここから 2026-12: AI Mail Auto の4ページ（個人・会社・for PC・社内サーバー）で足した部品 */
+.saas .lp-hero h1 .lp-kind { display: block; font-size: 15px; line-height: 1.6; letter-spacing: 0; color: var(--ink-2); font-weight: 400; margin: 0 0 18px; }
+.saas .lp-bar a[aria-current] { color: var(--ink) !important; }
+.saas .lp-stage .card { position: absolute; right: -2%; bottom: 0; width: 38%; height: auto; border-radius: 14px; border: 1px solid var(--line-2); background: #fff; box-shadow: 0 30px 70px -24px rgba(28, 27, 25, .4); }
+.saas .lp-cap { margin: 14px 0 0; font-size: 12.5px; line-height: 1.7; color: var(--muted); }
+.saas .lp-row figure { margin: 0; }
+.saas .lp-row.flip > .lp-text { order: 2; }
+.saas .lp-row .nb { border: 0; box-shadow: none; }
+/* 形と料金のカード（4つ） */
+.saas .lp-forms { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.saas .lp-form { display: flex; flex-direction: column; padding: 24px 22px; border-radius: 16px; background: var(--card); border: 1px solid var(--line-2); }
+.saas .lp-form.on { border-color: var(--ink); }
+.saas .lp-form h3 { font-size: 16px; line-height: 1.5; color: var(--ink); margin: 0 0 4px; }
+.saas .lp-form .who { font-size: 13px; line-height: 1.7; color: var(--ink-2); margin: 0 0 18px; min-height: 3.4em; }
+.saas .lp-form .yen { font-size: 28px; line-height: 1.2; letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.saas .lp-form .yen small { font-size: 13px; letter-spacing: 0; color: var(--muted); margin-left: 4px; }
+.saas .lp-form .per { font-size: 12.5px; line-height: 1.7; color: var(--muted); margin: 4px 0 16px; }
+.saas .lp-form ul { list-style: none; margin: 0 0 20px; padding: 16px 0 0; border-top: 1px solid var(--line); }
+.saas .lp-form li { position: relative; padding: 0 0 0 16px; margin: 0 0 7px; font-size: 13.5px; line-height: 1.7; }
+.saas .lp-form li::before { content: ""; position: absolute; left: 1px; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--yes); }
+.saas .lp-form .lp-btn { margin-top: auto; height: auto; min-height: 42px; padding: 9px 12px; font-size: 14px; white-space: normal; text-align: center; }
+/* くわしい説明（開いて読む） */
+.saas .lp-faq.wide { max-width: none; }
+.saas .lp-faq ul, .saas .lp-faq ol { margin: 0 0 20px; padding: 0 0 0 1.2em; font-size: 14.5px; line-height: 1.9; }
+.saas .lp-faq li { margin: 0 0 8px; }
+.saas .lp-list { margin: 0; padding: 0; list-style: none; max-width: 52em; }
+.saas .lp-list li { position: relative; padding: 0 0 0 20px; margin: 0 0 10px; font-size: 14.5px; line-height: 1.85; }
+.saas .lp-list li::before { content: ""; position: absolute; left: 2px; top: .7em; width: 7px; height: 7px; border: 1px solid var(--muted); border-radius: 50%; }
+.saas .lp-time { display: block; font-size: 13px; color: var(--muted); margin: 0 0 6px; }
+.saas .lp-box { padding: 32px; border-radius: 16px; background: var(--card); border: 1px solid var(--line-2); }
+.saas .lp-box .lp-list { margin: 0 0 24px; }
+.saas .lp-sectable th { width: 20%; color: var(--ink); }
+.saas .lp-flowsvg { display: block; width: 100%; height: auto; margin: 0 0 24px; }
+.saas .lp-three p a, .saas .lp-kinds p a { white-space: normal; }
+.saas [id] { scroll-margin-top: 80px; }
+@media (max-width: 1000px) { .saas .lp-forms { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 860px) {
+  .saas .lp-stage .card { position: static; display: block; width: 100% !important; margin: 14px 0 0; }
+  .saas .lp-row.flip > .lp-text { order: 0; }
+  .saas .lp-box { padding: 24px 20px; }
+  .saas .lp-flow-x { overflow-x: auto; } .saas .lp-flow-x svg { min-width: 680px; }
+}
+@media (max-width: 560px) { .saas .lp-forms { grid-template-columns: 1fr; } .saas .lp-form .who { min-height: 0; } }
+/* 日本語の見出しと短い文を、語の途中で折らない（対応するブラウザだけ） */
+.saas h1, .saas h2, .saas h3, .saas .lp-lead, .saas .lp-head p, .saas .lp-final p { word-break: auto-phrase; text-wrap: pretty; }
+/* 社内サーバー・for PC（図が中心の .ol のページ）を同じ地の色にそろえる */
+.saas .ol .ol-s.alt { background: var(--surface); }
+.saas .ol .btn { border-radius: 10px; }
+.saas .ol-cmp { margin-top: 28px; }
+.saas .ol { color: var(--ink); }
+.saas .ol .lp-final { margin-top: 72px; } .saas .ol .lp-final h2, .saas .ol .lp-final p { margin-left: auto; margin-right: auto; text-align: center; }
+.saas .ol .lp-final .lp-actions { justify-content: center; }
+.saas .lp-forms-t tbody th { width: 15%; white-space: nowrap; } .saas .lp-forms-t thead th { color: var(--ink); }
+.saas .lp-forms-t { min-width: 760px; }
+.saas .ol-cmp .lp-scroll { margin: 0; padding: 0; }

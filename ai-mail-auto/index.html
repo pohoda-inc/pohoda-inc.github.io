@@ -10,24 +10,25 @@
 <link rel="canonical" href="https://pohoda.jp/ai-mail-auto/">
 <link rel="alternate" hreflang="ja" href="https://pohoda.jp/ai-mail-auto/">
 <link rel="alternate" hreflang="x-default" href="https://pohoda.jp/ai-mail-auto/">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#fbfaf8">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pohoda">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="Thunderbird の AI アドオン｜AI Mail Auto for Thunderbird（日本語の本文検索・返信の下書き）">
 <meta property="og:description" content="Thunderbird のアドオン。件名しか引っかからない検索を、日本語の本文まで部分一致で探せる検索（無料）に。返信が必要なメールには AI が下書きを作ります。API キー不要・月 ¥1,000・14日間お試し。自動送信はしません。">
 <meta property="og:url" content="https://pohoda.jp/ai-mail-auto/">
-<meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=3">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-ai-mail-auto.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Thunderbird の AI アドオン｜AI Mail Auto for Thunderbird（日本語の本文検索・返信の下書き）">
 <meta name="twitter:description" content="Thunderbird のアドオン。件名しか引っかからない検索を、日本語の本文まで部分一致で探せる検索（無料）に。返信が必要なメールには AI が下書きを作ります。API キー不要・月 ¥1,000・14日間お試し。自動送信はしません。">
-<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=3">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-ai-mail-auto.png">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/styles.css?v=29">
+<link rel="stylesheet" href="/assets/saas.css?v=3">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "AI Mail Auto for Thunderbird", "alternateName": "Thunderbird の AI アドオン AI Mail Auto for Thunderbird", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows, macOS, Linux (Thunderbird 128+)", "url": "https://pohoda.jp/ai-mail-auto/", "description": "Thunderbird のアドオン。日本語のメールを本文まで部分一致で探せる検索（無料）と、返信が必要なメールへの AI の下書き・自動の分類・修正からの学習。自動送信はしません。", "inLanguage": "ja", "softwareRequirements": "Thunderbird 128 以降", "offers": {"@type": "Offer", "price": "1000", "priceCurrency": "JPY", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "1000", "priceCurrency": "JPY", "billingDuration": "P1M", "unitCode": "MON", "valueAddedTaxIncluded": true}, "availability": "https://schema.org/InStock", "url": "https://pohoda.jp/ai-mail-auto/#trial"}, "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}}
 </script>
@@ -41,7 +42,7 @@
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "AI Mail Auto for Thunderbird", "item": "https://pohoda.jp/ai-mail-auto/"}]}
 </script>
 </head>
-<body>
+<body class="saas">
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
@@ -57,217 +58,152 @@
   </div>
 </header>
 
-<main class="marketing aima">
-  <section class="aima-hero">
-    <div class="wrap">
-      <div class="aima-copy">
-        <p class="aima-kind">Thunderbird のアドオン ・ 日本語のメール検索と AI の下書き</p>
-        <h1>件名しか引っかからない検索と、<wbr>返信を書く手間を、<wbr>なくす。</h1>
-        <p class="lead">Thunderbird で AI を使いたい人向けのアドオンです。Thunderbird をそのまま使いながら、日本語のメールを本文まで部分一致で探せて、返信が必要なメールには AI が下書きを用意します。送るのは、あなたです。<a href="/ai-mail-auto/articles/thunderbird-ai/">Thunderbird で AI を使う方法の比較</a>も書いています。</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="#trial">14日間ためす</a>
-          <a class="btn btn-ghost" href="https://mail-ai.pohoda.jp/download?from=product" data-from-url>検索だけ使う（無料）</a>
-        </div>
-        <p class="aima-note">メールを社外に出せない会社は、AI が社内で動く <a href="/ai-mail-auto/local/">社内サーバー</a> と <a href="/ai-mail-auto/pc/">パソコン</a> の形もあります（<a href="#ways">3つを比べる</a>）。</p>
-        <dl class="cat-spec"><div><dt>対応</dt><dd>Thunderbird 128 以降（Windows・Mac・Linux）</dd></div><div><dt>料金</dt><dd>検索は無料。AI は月 ¥1,000（税込）</dd></div><div><dt>API キー</dt><dd>不要</dd></div></dl>
-      </div>
-      <figure class="aima-fig">
-        <img src="/assets/ai-mail-auto/fig-search.jpg" alt="AI Mail Auto の検索。「12月」と入れると、件名に無くても本文に「12月」があるメールが、該当箇所に印がついて並ぶ" width="1200" height="1040" fetchpriority="high">
-        <figcaption>件名に無い語でも、本文から見つかります（無料）。</figcaption>
-      </figure>
+<nav class="lp-bar" aria-label="AI Mail Auto のページ">
+  <div class="lp">
+    <b>AI Mail Auto</b>
+    <a href="/ai-mail-auto/" aria-current="page">個人で使う</a><a href="/ai-mail-auto/business/">会社で使う</a><a href="/ai-mail-auto/pc/">for PC</a><a href="/ai-mail-auto/local/">社内サーバー</a><a href="/ai-mail-auto/guide/">使い方</a><a href="/ai-mail-auto/articles/">記事</a>
+    <a class="lp-btn lp-btn-main" href="#trial">14日間ためす</a>
+  </div>
+</nav>
+
+<main class="lp">
+  <section class="lp-hero">
+    <h1><span class="lp-kind">Thunderbird の AI アドオン</span>メールの返信は、<br>直して送るだけに。</h1>
+    <p class="lp-lead">いまの Thunderbird に入れるだけ。返信が必要なメールに、AI が下書きを用意しておきます。日本語のメールを本文まで探せる検索と、宛先の間違いを送る前に止める確認は、無料で使えます。</p>
+    <div class="lp-actions">
+      <a class="lp-btn lp-btn-main" href="#trial">14日間ためす</a>
+      <a class="lp-btn lp-btn-sub" href="https://mail-ai.pohoda.jp/download?from=product" data-from-url>検索だけ使う（無料）</a>
+    </div>
+    <p class="lp-assure">AI は月 ¥1,000（税込）・API キー不要・自動では送りません</p>
+    <figure class="lp-stage">
+      <img class="mac" src="/assets/ai-mail-auto/hero-draft.png" alt="Thunderbird の返信の画面。届いた見積もり依頼のメールに対して、納期と見積書の送付日を答える返信の下書きが入っている" width="1280" height="660" fetchpriority="high">
+      <img class="card" src="/assets/ai-mail-auto/card-search.png" alt="AI Mail Auto の検索。「12月」と入れると、本文に「12月」があるメールが並ぶ" width="780" height="430" style="width:46%">
+      <figcaption class="lp-cap">Thunderbird の実際の画面です。名前と会社はすべて架空です。</figcaption>
+    </figure>
+  </section>
+
+  <section class="lp-sec" aria-labelledby="h-solve">
+    <div class="lp-head"><h2 class="lp-h2" id="h-solve">1人で回している仕事ほど、メールに時間を取られる</h2></div>
+    <div class="lp-three">
+      <div><span class="was">「返信を書いているだけで、午前が終わる」</span><h3>返信の下書きが、できている</h3><p>自分宛てで返信が必要なメールに、AI が下書きを作って「下書き」フォルダーに入れます。メルマガや自動配信には作りません。</p></div>
+      <div><span class="was">「あのメール、件名が思い出せない」</span><h3>本文の言葉で見つかる（無料）</h3><p>Thunderbird の検索で出てこない日本語のメールも、本文・差出人・添付ファイル名から部分一致で探せます。</p></div>
+      <div><span class="was">「別の会社の人に送りそうになった」</span><h3>送る前に、止めてくれる（無料）</h3><p>宛名と宛先の食い違いや、一緒にやり取りしたことのない会社どうしに気づくと、送る前に理由を見せます。</p></div>
     </div>
   </section>
 
-  <section class="app-answer" aria-labelledby="answer-aima">
-    <div class="wrap">
-      <p class="jr-answer" id="answer-aima"><strong>AI Mail Auto for Thunderbird とは？</strong><br>Thunderbird に入れるアドオンです。手元のメールに日本語向けの索引を作り、本文・件名・差出人・宛先を部分一致で探せるようにします（無料）。さらに、自分宛てで返信が必要なメールには AI が下書きを作って「下書き」フォルダーに入れ、直した内容から書き方を学びます（月 ¥1,000・14日間お試し）。自動送信はしません。</p>
-      <p class="app-answer-meta"><b>向いている人</b></p>
-      <ul class="app-answer-who"><li>会社や自宅で Thunderbird を使っていて、検索が件名しか引っかからない・遅い人</li><li>返信の文面を毎日たくさん書いていて、下書きだけ先に用意してほしい人</li><li>ChatGPT などの API キーや契約を、自分では用意したくない人</li></ul>
-      <p class="app-answer-meta"><b>向いていない人</b></p>
-      <ul class="app-answer-who"><li>Thunderbird を使っていない人（アドオンです）</li><li>メールを自動で送ってほしい人（送信は必ず本人です）</li><li>iPhone の中で使いたい人（PC の Thunderbird 専用です）</li></ul>
+  <section class="lp-sec" id="screens" aria-labelledby="h-feats">
+    <div class="lp-head"><h2 class="lp-h2" id="h-feats">できること</h2><p>いつもの Thunderbird のまま使えます。メールソフトの乗り換えはありません。</p></div>
+    <div class="lp-row">
+      <div class="lp-text"><h3>届いたメールに、返信の下書き</h3><p>届いたメールを読んで、返信の文を用意しておきます。直した内容から、あなたの書き方を学びます。</p><ul><li>自分が To に入っていて、返信が必要なメールだけ</li><li>一言メモを添えて、ボタンで作ることもできる</li><li>宛名・日付・曜日は、コードでも確かめる</li></ul></div>
+      <figure><img class="nb" src="/assets/ai-mail-auto/fig-draft.jpg" alt="「下書き」フォルダーに、AI が作った返信の下書きが入っている" width="1760" height="1000" loading="lazy"></figure>
+    </div>
+    <div class="lp-row flip">
+      <div class="lp-text"><h3>日本語のメールを、本文まで検索（無料）</h3><p>アドオンが日本語向けの索引を自分の PC の中に作ります。全部の語を含むメールを、日付の新しい順に出します。</p><ul><li>本文・件名・差出人・宛先・添付ファイル名が対象</li><li>「先月の大阪の見積もり」のような言い方で探す AI 検索も</li><li>POP のままでも使える</li></ul></div>
+      <figure><img class="nb" src="/assets/ai-mail-auto/fig-search.jpg" alt="「12月」で検索すると、件名に無くても本文に「12月」があるメールが、該当箇所に印がついて並ぶ" width="1200" height="1040" loading="lazy"></figure>
+    </div>
+    <div class="lp-row">
+      <div class="lp-text"><h3>宛先の間違いを、送る前に（無料）</h3><p>PC の中だけで動き、AI は使わず、メールを外に送りません。食い違いがあるときに止めて、理由を見せます。</p><ul><li>宛名と宛先の苗字・会社名の食い違い</li><li>いつもと違う送信元、同じ苗字の社外の人</li><li>「社外秘」などの語と社外の宛先、多すぎる社外の宛先</li><li>社外の宛先があるメールは、送る前に宛先の一覧も見せる（切れる）</li></ul></div>
+      <figure><img class="nb" src="/assets/ai-mail-auto/fig-send-check.jpg" alt="送る前の確認。一緒にやり取りした記録のない2社が同じメールに入っていることを知らせている" width="1760" height="1000" loading="lazy"></figure>
+    </div>
+    <h3 class="lp-h2" id="features" style="font-size:22px">機能のくわしい説明</h3>
+    <div class="lp-faq wide">
+<details><summary>日本語を本文まで探せる検索（無料）</summary><p>Thunderbird の索引に頼らず、アドオンが日本語向けの索引を持ちます。本文・件名・差出人・宛先・添付ファイル名を部分一致で探し、全部の語を含むメールを日付の新しい順に出します。最初の索引は新しいメールから作るので、直近のメールはすぐ探せます。索引はあなたの PC の中だけです。</p></details>
+<details><summary>送る前の確認（無料）</summary><p>送る前に、たとえば、宛名と宛先の苗字の食い違い、本文の会社名と宛先の食い違い、いつもと違う送信元のアカウント、同じ苗字の社外の人、社内だけのやり取りに入った社外の人、「社外秘」などの語と社外の宛先、一緒に出てこなかった会社どうし、多すぎる社外の宛先（Bcc を提案）を確かめます。過去のメールの記録がまだないときは、何も言わずに送ります。社外の宛先が1つでもあるメールでは、送る前に、社外を会社ごと（名前・アドレス・To/Cc/Bcc の別）、社内を名前、添付ファイルを名前で並べた一覧を見せ、「このまま送る」か「戻って直す」を選べます。社内だけのメールでは出ません。会社ごとに「この会社には今後出さない」を選ぶと、いつもの取引先は一覧から外れ、食い違いの警告は引き続き出ます。この一覧は初期はオンで、セットアップと設定で切れます。問題がなさそうなら何も出さずに送り、おかしいときだけ止めて理由を見せます。送る前の確認は PC の中だけで動き、AI は使わず、メールの内容を外へ送りません（AI の機能は別で、使うと本文の一部を Anthropic へ送ります）。ライセンスは要りません。社外の宛先ごとに確認する設定もあります（初期は切）。すべての間違いは見つけられません。添付忘れの通知と後で送信は、Thunderbird 本体にあります。</p></details>
+<details><summary>返信が必要なメールに、自動の下書き</summary><p>自分が To に入っていて、AI が「要返信」と判断したメールに、下書きを作って「下書き」フォルダーに入れます。作成ウィンドウは開きません。メルマガや自動配信には作りません。Cc でも、本文で名指しされて依頼されていれば対象です。宛名と署名、日付と曜日はコードで確かめます。</p></details>
+<details><summary>ボタン一つの下書き・新しいメールの下書き</summary><p>メールを開いて一言メモを添えると、返信の画面に AI の文が入った状態で開きます。新しいメールは、依頼フォーマット（宛先・件名の形・必須項目・決まり）を登録しておくと、足りない項目を「確認したいこと」として出します。</p></details>
+<details><summary>直した内容から、書き方を学ぶ</summary><p>AI の下書きと実際に送った文を比べ、直していればルールにします。全体のルール・相手ごとのルール・今回だけ、に分けて設定画面に一覧で出るので、あとから直したり消したりできます。</p></details>
+<details><summary>「こんなメールなかったっけ？」で探す</summary><p>「先月の大阪出張の見積もり」「値段の相談をしてきた人」のような言い方で探せます。見積／見積もり／お見積りのような表記ゆれも含めて探し、近いものを理由つきで最大5件選びます。</p></details>
+<details><summary>自由文で振り分け・分類</summary><p>「◯◯社のメールはこのフォルダーに」「社内のメールには下書き不要」のように書くだけ。AI が決まった形のルールに直し、保存の前に中身を見せて確かめます。新着を6種類（要返信・確認のみ・取引・請求・お知らせ・宣伝）に分けてタグで色分けもできます。</p></details>
+<details><summary>AI を使わない整理</summary><p>送り主ごとの通数と、最後のやり取り、自分が返信した割合。直近30日の返信漏れの一覧。通数の多い送り主への振り分けの提案。どれも手元の索引とヘッダーだけで計算し、AI にメールを送りません。</p></details>
+<details><summary>複数の PC で、同じ設定</summary><p>振り分けのルール・依頼フォーマット・学習したルールなどを、ライセンスごとにそろえます。中身はライセンスキーから作った鍵で PC の中で暗号化してから送るので、Pohoda のサーバーでは読めません。POP のまま Thunderbird どうしでメールの整理をそろえる機能もあります。</p></details>
     </div>
   </section>
 
-  <hr class="divider">
-
-  <section id="ways">
-    <div class="wrap">
-      <div class="section-label">使い方は3つ</div>
-      <h2 class="ways-h">メールを社外に出せない会社は、<wbr>AI が社内で動く形を選べます</h2>
-      <p class="aima-note" style="margin-top:8px">どれも Thunderbird で使い、送るのは本人です。違うのは、AI が動く場所です。</p>
-      <ul class="ways"><li><a href="/ai-mail-auto/" aria-current="page"><span class="wi"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 18.5h9.8a3.9 3.9 0 0 0 .5-7.8 5.6 5.6 0 0 0-10.8 1.1A3.4 3.4 0 0 0 7.5 18.5z"/></svg></span><span class="wn">AI Mail Auto for Thunderbird</span><span class="wh">クラウドの AI で、1人から</span><span class="wd">Thunderbird にアドオンを入れるだけで使えます。AI を使うときだけ、本文の一部を Anthropic（米国）へ送ります。</span><span class="wp">1人 月 ¥1,000（税込）・14日間お試し</span></a></li><li><a href="/ai-mail-auto/local/"><span class="wi"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="7" rx="1.5"/><rect x="4" y="13" width="16" height="7" rx="1.5"/><path d="M7.5 7.5h.01M7.5 16.5h.01M12 7.5h4.5M12 16.5h4.5"/></svg></span><span class="wn">AI Mail Auto 社内サーバー</span><span class="wh">社内に置く Mac の中で AI が動く</span><span class="wd">メールの中身を社外に出しません。使う人が多い会社（〜200人）向け。当方で設定してお返しします。</span><span class="wp">ライセンス 20万円〜＋設定 10万円（税抜・買い切り）</span></a></li><li><a href="/ai-mail-auto/pc/"><span class="wi"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M2.5 19h19"/></svg></span><span class="wn">AI Mail Auto for PC</span><span class="wh">社員のパソコンの中で AI が動く</span><span class="wd">メールの中身を社外に出しません。数人の会社・部署向け。メモリ32GBのパソコン（Windows・Mac）で、買う前に動作チェックできます。</span><span class="wp">1人3万円（税抜・買い切り）・7日間お試しあり</span></a></li></ul>
+  <section class="lp-sec" id="ways" aria-labelledby="h-price">
+    <span id="price"></span>
+    <div class="lp-head"><h2 class="lp-h2" id="h-price">料金と、4つの使い方</h2><p>どれも Thunderbird で使い、送るのは本人です。1人で使うか、会社で使うか、メールを外に出せるかで選びます。</p></div>
+    <div class="lp-forms">
+      <div class="lp-form on"><h3>個人で使う</h3><p class="who">個人事業主・フリーランス・1人で使う方</p><div class="yen">¥1,000<small>/ 月</small></div><p class="per">税込・14日間お試し</p><ul><li>検索と「送る前の確認」は無料</li><li>API キーの用意も、AI の利用料の別払いもなし</li><li>PC は3台まで</li></ul><a class="lp-btn lp-btn-main" href="#trial">14日間ためす</a></div>
+      <div class="lp-form"><h3>会社で使う</h3><p class="who">2人以上で使う会社・事務所</p><div class="yen">¥1,000<small>/ 人・月</small></div><p class="per">税込・2人から・14日間お試し</p><ul><li>請求書払い（銀行振込）も選べる</li><li>管理画面で人数と決まりを管理</li><li>社員は自分で入れるだけ</li></ul><a class="lp-btn lp-btn-sub" href="/ai-mail-auto/business/">会社向けを見る</a></div>
+      <div class="lp-form"><h3>for PC</h3><p class="who">メールを外に出せない、1人〜数人の事務所・部署</p><div class="yen">3万円<small>/ 人</small></div><p class="per">税抜・買い切り・7日間お試し（カード不要）</p><ul><li>AI はパソコンの中で動く</li><li>メモリ32GB のパソコン</li><li>無料の動作チェックつき</li></ul><a class="lp-btn lp-btn-sub" href="/ai-mail-auto/pc/">for PC を見る</a></div>
+      <div class="lp-form"><h3>社内サーバー</h3><p class="who">メールを外に出せない、人数の多い会社</p><div class="yen">20万円<small>〜</small></div><p class="per">税抜・買い切り・ほかに設定10万円と Mac の代金</p><ul><li>AI は社内の Mac の中で動く</li><li>〜200人（試算）</li><li>当方で設定してお返し</li></ul><a class="lp-btn lp-btn-sub" href="/ai-mail-auto/local/">社内サーバーを見る</a></div>
     </div>
+    <div class="lp-faq wide" style="margin-top:28px"><details><summary>個人の料金の条件（お試し・解約・使える台数・AI の上限）</summary><ul><li>検索と「送る前の確認」は無料です。ライセンスがなくても、ずっと使えます。</li><li>AI の機能（分類・下書き・学習・依頼フォーマット・AI 検索・自由文の設定）は、ライセンスが要ります。</li><li>API キーの用意や、AI の利用料の別払いはありません。1つのライセンスで使える PC は、直近30日で3台までです。</li><li>AI の使いすぎを防ぐため、ライセンスごとに月の上限があります。上限に達した月は、AI だけ止まり、検索は使えます。</li><li>解約は、購入後に案内する Stripe のカスタマーポータルから。キーを忘れたときは、登録したメールアドレスから新しいキーを再発行できます（古いキーは使えなくなり、設定の同期は最初からやり直しになります）。</li></ul><p>条件の詳細は<a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>と<a href="/legal/terms.html">利用規約</a>をご覧ください。</p></details></div>
   </section>
 
-  <hr class="divider">
-
-  <section id="screens">
-    <div class="wrap">
-      <div class="section-label">使うとこうなる</div>
-      <div class="aima-uses">
-        <div class="aima-use">
-          <h3>返信が必要なメールに、<wbr><span class="nw">下書きができています</span></h3>
-          <p>自分宛てで返信が必要なメールに、AI が下書きを作って「下書き」フォルダーに入れます。メルマガや自動配信には作りません。直して、送るのはあなたです。</p>
-          <figure class="aima-fig"><picture><source media="(max-width: 700px)" srcset="/assets/ai-mail-auto/fig-draft-sp.jpg" width="880" height="880"><img src="/assets/ai-mail-auto/fig-draft.jpg" alt="「下書き」フォルダーに、AI が作った返信の下書き。宛名から納期・見積書の送付日まで書かれている" width="1760" height="1000" loading="lazy"></picture></figure>
-        </div>
-        <div class="aima-use">
-          <h3>送る前に、<wbr><span class="nw">宛先の間違いで</span><wbr><span class="nw">止めます（無料）</span></h3>
-          <p>宛名と宛先の食い違いや、これまで一緒にやり取りしたことのない会社どうしが同じメールに入っているときだけ、送る前に止めて理由を見せます。問題がなければ、何も出さずに送ります。</p>
-          <figure class="aima-fig"><picture><source media="(max-width: 700px)" srcset="/assets/ai-mail-auto/fig-send-check-sp.jpg" width="880" height="880"><img src="/assets/ai-mail-auto/fig-send-check.jpg" alt="送る前の確認。一緒にやり取りした記録のない2社が同じメールに入っていると知らせ、「戻って直す」か「このまま送る」を選べる" width="1760" height="1000" loading="lazy"></picture></figure>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <hr class="divider">
-
-  <section id="features">
-    <div class="wrap">
-      <div class="section-label">できること</div>
-      <div class="features">
-        <div class="feature"><h3><span class="dot"></span>日本語を本文まで探せる検索（無料）</h3><p>Thunderbird の索引に頼らず、アドオンが日本語向けの索引を持ちます。本文・件名・差出人・宛先・添付ファイル名を部分一致で探し、全部の語を含むメールを日付の新しい順に出します。最初の索引は新しいメールから作るので、直近のメールはすぐ探せます。索引はあなたの PC の中だけです。</p></div>
-        <div class="feature"><h3><span class="dot"></span>送る前の確認（無料）</h3><p>送る前に、たとえば、宛名と宛先の苗字の食い違い、本文の会社名と宛先の食い違い、いつもと違う送信元のアカウント、同じ苗字の社外の人、社内だけのやり取りに入った社外の人、「社外秘」などの語と社外の宛先、一緒に出てこなかった会社どうし、多すぎる社外の宛先（Bcc を提案）を確かめます。過去のメールの記録がまだないときは、何も言わずに送ります。社外の宛先が1つでもあるメールでは、送る前に、社外を会社ごと（名前・アドレス・To/Cc/Bcc の別）、社内を名前、添付ファイルを名前で並べた一覧を見せ、「このまま送る」か「戻って直す」を選べます。社内だけのメールでは出ません。会社ごとに「この会社には今後出さない」を選ぶと、いつもの取引先は一覧から外れ、食い違いの警告は引き続き出ます。この一覧は初期はオンで、セットアップと設定で切れます。問題がなさそうなら何も出さずに送り、おかしいときだけ止めて理由を見せます。送る前の確認は PC の中だけで動き、AI は使わず、メールの内容を外へ送りません（AI の機能は別で、使うと本文の一部を Anthropic へ送ります）。ライセンスは要りません。社外の宛先ごとに確認する設定もあります（初期は切）。すべての間違いは見つけられません。添付忘れの通知と後で送信は、Thunderbird 本体にあります。</p></div>
-        <div class="feature"><h3><span class="dot"></span>返信が必要なメールに、自動の下書き</h3><p>自分が To に入っていて、AI が「要返信」と判断したメールに、下書きを作って「下書き」フォルダーに入れます。作成ウィンドウは開きません。メルマガや自動配信には作りません。Cc でも、本文で名指しされて依頼されていれば対象です。宛名と署名、日付と曜日はコードで確かめます。</p></div>
-        <div class="feature"><h3><span class="dot"></span>ボタン一つの下書き・新しいメールの下書き</h3><p>メールを開いて一言メモを添えると、返信の画面に AI の文が入った状態で開きます。新しいメールは、依頼フォーマット（宛先・件名の形・必須項目・決まり）を登録しておくと、足りない項目を「確認したいこと」として出します。</p></div>
-        <div class="feature"><h3><span class="dot"></span>直した内容から、書き方を学ぶ</h3><p>AI の下書きと実際に送った文を比べ、直していればルールにします。全体のルール・相手ごとのルール・今回だけ、に分けて設定画面に一覧で出るので、あとから直したり消したりできます。</p></div>
-        <div class="feature"><h3><span class="dot"></span>「こんなメールなかったっけ？」で探す</h3><p>「先月の大阪出張の見積もり」「値段の相談をしてきた人」のような言い方で探せます。見積／見積もり／お見積りのような表記ゆれも含めて探し、近いものを理由つきで最大5件選びます。</p></div>
-        <div class="feature"><h3><span class="dot"></span>自由文で振り分け・分類</h3><p>「◯◯社のメールはこのフォルダーに」「社内のメールには下書き不要」のように書くだけ。AI が決まった形のルールに直し、保存の前に中身を見せて確かめます。新着を6種類（要返信・確認のみ・取引・請求・お知らせ・宣伝）に分けてタグで色分けもできます。</p></div>
-        <div class="feature"><h3><span class="dot"></span>AI を使わない整理</h3><p>送り主ごとの通数と、最後のやり取り、自分が返信した割合。直近30日の返信漏れの一覧。通数の多い送り主への振り分けの提案。どれも手元の索引とヘッダーだけで計算し、AI にメールを送りません。</p></div>
-        <div class="feature"><h3><span class="dot"></span>複数の PC で、同じ設定</h3><p>振り分けのルール・依頼フォーマット・学習したルールなどを、ライセンスごとにそろえます。中身はライセンスキーから作った鍵で PC の中で暗号化してから送るので、Pohoda のサーバーでは読めません。POP のまま Thunderbird どうしでメールの整理をそろえる機能もあります。</p></div>
-      </div>
-    </div>
-  </section>
-
-  <hr class="divider">
-
-  <section id="limits">
-    <div class="wrap">
-      <div class="section-label">できないこと・しないこと</div>
-      <ul class="aima-list">
-        <li>メールの自動送信はしません。AI が作るのは下書きまでで、送るのは必ず本人です。</li>
-        <li>メールの削除はしません。メールを動かしたときは記録し、設定画面と初回の案内から「元に戻す」で戻せます（直近20回分）。</li>
-        <li>入れただけでは何も変えません。分類のタグ・自動の下書き・振り分けは、初回の案内を終えるまで止まっています。</li>
-        <li>元からある Thunderbird のフィルターを上書きしません。フィルターが先に動かしたメールは、動かしません。</li>
-        <li>PC の Thunderbird だけで動きます。iPhone のアプリや Thunderbird for iOS では動きません。</li>
-        <li>AI の文には間違いが入ることがあります。宛名・日付・曜日・金額・URL は、送る前にご自分で確かめてください（宛名・曜日・日付はコードでも検査しますが、保証はしません）。</li>
-      </ul>
-    </div>
-  </section>
-
-  <hr class="divider">
-
-  <section id="price">
-    <div class="wrap">
-      <div class="section-label">料金</div>
-      <div class="aima-price">
-        <div class="aima-price-main"><p class="aima-yen">¥1,000<span> / 月（税込）</span></p><p>14日間お試し（カード登録あり）。お試しの期間内に解約すれば請求はありません。</p></div>
-        <ul class="aima-list">
-          <li>検索と「送る前の確認」は無料です。ライセンスがなくても、ずっと使えます。</li>
-          <li>AI の機能（分類・下書き・学習・依頼フォーマット・AI 検索・自由文の設定）は、ライセンスが要ります。</li>
-          <li>API キーの用意や、AI の利用料の別払いはありません。1つのライセンスで使える PC は、直近30日で3台までです。</li>
-          <li>AI の使いすぎを防ぐため、ライセンスごとに月の上限があります。上限に達した月は、AI だけ止まり、検索は使えます。</li>
-          <li>解約は、購入後に案内する Stripe のカスタマーポータルから。キーを忘れたときは、登録したメールアドレスから新しいキーを再発行できます（古いキーは使えなくなり、設定の同期は最初からやり直しになります）。</li>
-        </ul>
-      </div>
-      <p class="aima-note">条件の詳細は<a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>と<a href="/legal/terms.html">利用規約</a>をご覧ください。</p>
-    </div>
-  </section>
-
-  <hr class="divider">
-
-  <section id="data">
-    <div class="wrap">
-      <div class="section-label">データの扱い</div>
-      <ul class="aima-list">
-        <li>検索の索引は、あなたの PC の中（Thunderbird のプロファイル内）にだけ作ります。設定画面の「索引を消す」で消せます。</li>
-        <li>Pohoda のサーバーには、メールの本文・件名・宛先・差出人・AI の出力を、データベースにもログにも残しません（Cloudflare の基盤が記録する通信ログを除く）。Pohoda は、あなたのメールを AI で処理するための「委託先」として、目的以外には使いません。残すのは、メールアドレス・ライセンスの状態・端末の識別子・AI の回数と費用の合計・暗号化された設定（こちらでは読めず、解約から30日で消えます）と、送っていただいたご意見・インタビューの応募（1年で消えます）だけです。</li>
-        <li>AI の機能を使うときだけ、メール本文の先頭・件名・差出人・宛先などを、処理のために米国の Anthropic, PBC（Claude API）へ送ります。これは、個人情報保護法でいう「外国にある第三者への提供」にあたります。Anthropic は、送られた内容を学習に使いません。保持は原則30日以内で、規約違反の疑いがあるものは、もっと長く保持されることがあります。同社の規約には、データ処理の契約（標準契約条項つき）が組み込まれています。</li>
-        <li>初回の案内で、送るもの・送り先の国・保持期間・プライバシーポリシーへのリンクを表示し、<strong>同意のチェックをもらうまで AI の機能は動きません</strong>。取り消すと AI が止まります。検索などの手元の機能は、同意なしで使えます。</li>
-        <li>このサービスで使う外部の事業者は、決済の Stripe（米国）、サーバーの Cloudflare（米国）、AI の Anthropic（米国）です。このページでは、アクセスの集計に Cloudflare Web Analytics を使っています。</li>
-        <li>メールに書かれた指示に AI が従わないよう対策していますが、完全に防げるとは限りません。AI は下書き・タグ・ルールの案を返すだけで、メールの送信・削除はしません。</li>
-      </ul>
-      <p class="aima-note">詳しくは<a href="/legal/privacy.html">プライバシーポリシー</a>の「AI Mail Auto for Thunderbird」の項をご覧ください（開示・訂正・削除のご請求の窓口も載せています）。会社のメールに使う場合は、外部の AI にメールの一部を送ってよいかを、会社の規則に照らして判断するのは、利用する方（会社）です。</p>
-    </div>
-  </section>
-
-  <hr class="divider">
-
-  <section id="compare">
-    <div class="wrap">
-      <div class="section-label">ThunderAI との違い</div>
-      <p class="aima-note" style="margin-top:0">Thunderbird には、無料のオープンソースのアドオン「ThunderAI」もあります（<a href="https://addons.thunderbird.net/ja/thunderbird/addon/thunderai/">addons.thunderbird.net に掲載</a>・Thunderbird 140 以降）。目的が少し違うので、向いている人で選んでください。</p>
-      <table class="aima-table">
-        <thead><tr><th></th><th>ThunderAI</th><th>AI Mail Auto</th></tr></thead>
+  <section class="lp-sec" id="compare" aria-labelledby="h-compare">
+    <div class="lp-head"><h2 class="lp-h2" id="h-compare">ほかの方法との違い</h2><p>Thunderbird には、無料のオープンソースのアドオン「ThunderAI」もあります（<a href="https://addons.thunderbird.net/ja/thunderbird/addon/thunderai/">addons.thunderbird.net に掲載</a>・Thunderbird 140 以降）。目的が少し違うので、向いている人で選んでください。</p></div>
+    <div class="lp-scroll">
+      <table class="lp-table lp-compare">
+        <thead><tr><th scope="col"></th><th scope="col">AI Mail Auto</th><th scope="col">ThunderAI</th><th scope="col">ChatGPT などに貼り付ける</th></tr></thead>
         <tbody>
-          <tr><th>料金</th><td>無料（オープンソース）。AI の利用料は、自分の契約に応じて別</td><td>検索は無料。AI は月 ¥1,000（税込）</td></tr>
-          <tr><th>AI の用意</th><td>自分の ChatGPT アカウントか API キーを用意する。Gemini・Claude・Ollama（自分の PC の AI）なども選べる</td><td>不要（Pohoda の中継サーバー経由・Claude）</td></tr>
-          <tr><th>得意なこと</th><td>返信の下書き（ワンクリック・指示つき）。API をつなげば、自動のタグ付け・迷惑メールの判定・要約・翻訳も。ChatGPT は Web の画面経由なら API キーなしでも使える、と ThunderAI のページにあります。Thunderbird 140 以降。</td><td>日本語の全文検索、To 宛て・Cc 名指しの自動の下書き、修正からの学習、依頼フォーマット、自由文の設定、POP のままの同期</td></tr>
-          <tr><th>向いている人</th><td>API キーを自分で用意できる人、使う AI を選びたい人、ローカルの AI で完結させたい人</td><td>API キーを用意したくない人、日本語の検索を直したい人、日本語の画面とサポートがほしい人</td></tr>
+          <tr><th scope="row">料金</th><td>検索と送る前の確認は無料。AI は月 ¥1,000（税込）</td><td>無料（オープンソース）。AI の利用料は、自分の契約に応じて別</td><td>使う AI の契約による</td></tr>
+          <tr><th scope="row">AI の用意</th><td><span class="yes"></span>不要（Pohoda の中継サーバー経由・Claude）</td><td>自分の ChatGPT アカウントか API キーを用意する。Gemini・Claude・Ollama（自分の PC の AI）なども選べる</td><td>自分のアカウントを用意する</td></tr>
+          <tr><th scope="row">返信の下書き</th><td><span class="yes"></span>返信が必要なメールに自動で。ボタンでも</td><td><span class="yes"></span>ワンクリック・指示つきで</td><td>メールを1通ずつ貼り付けて頼む</td></tr>
+          <tr><th scope="row">日本語の本文検索</th><td><span class="yes"></span>部分一致（無料）</td><td><span class="no"></span>目的が違う</td><td><span class="no"></span>ない</td></tr>
+          <tr><th scope="row">そのほかの得意なこと</th><td>修正からの学習、依頼フォーマット、自由文の設定、POP のままの同期、日本語の画面とサポート</td><td>API をつなげば、自動のタグ付け・迷惑メールの判定・要約・翻訳も。ChatGPT は Web の画面経由なら API キーなしでも使える、と ThunderAI のページにあります。Thunderbird 140 以降</td><td>メール以外の相談もできる</td></tr>
+          <tr><th scope="row">向いている人</th><td>API キーを用意したくない人、日本語の検索を直したい人</td><td>API キーを自分で用意できる人、使う AI を選びたい人、ローカルの AI で完結させたい人</td><td>たまに長い返信を書く人</td></tr>
         </tbody>
       </table>
-      <p class="aima-note">ThunderAI の機能・対応は更新されます。最新の内容は、<a href="https://addons.thunderbird.net/ja/thunderbird/addon/thunderai/">ThunderAI のページ</a>でご確認ください。両方を入れて使い分けることもできます。</p>
+    </div>
+    <p class="lp-note">ThunderAI の機能・対応は更新されます。最新の内容は、<a href="https://addons.thunderbird.net/ja/thunderbird/addon/thunderai/">ThunderAI のページ</a>でご確認ください。両方を入れて使い分けることもできます。 くわしくは<a href="/ai-mail-auto/articles/thunderbird-ai/">Thunderbird で AI を使う方法の比較</a>へ。</p>
+  </section>
+
+  <section class="lp-sec" aria-labelledby="h-who">
+    <div class="lp-head"><h2 class="lp-h2" id="h-who">AI Mail Auto for Thunderbird とは？</h2><p id="answer-aima">Thunderbird に入れるアドオンです。手元のメールに日本語向けの索引を作り、本文・件名・差出人・宛先を部分一致で探せるようにします（無料）。さらに、自分宛てで返信が必要なメールには AI が下書きを作って「下書き」フォルダーに入れ、直した内容から書き方を学びます（月 ¥1,000・14日間お試し）。自動送信はしません。</p></div>
+    <div class="lp-kinds">
+      <div><h3>向いている人</h3><ul class="lp-list"><li>会社や自宅で Thunderbird を使っていて、検索が件名しか引っかからない・遅い人</li><li>返信の文面を毎日たくさん書いていて、下書きだけ先に用意してほしい人</li><li>ChatGPT などの API キーや契約を、自分では用意したくない人</li></ul></div>
+      <div><h3>向いていない人</h3><ul class="lp-list"><li>Thunderbird を使っていない人（アドオンです）</li><li>メールを自動で送ってほしい人（送信は必ず本人です）</li><li>iPhone の中で使いたい人（PC の Thunderbird 専用です）</li></ul></div>
     </div>
   </section>
 
-  <hr class="divider">
+  <section class="lp-sec" id="data" aria-labelledby="h-data">
+    <div class="lp-head"><h2 class="lp-h2" id="h-data">メールの扱い</h2><p>何が、いつ、どこへ送られるかを先にお伝えします。会社のメールに使う場合は、外部の AI に送ってよいかを会社の規則に照らして判断してください。</p></div>
+    <div class="lp-where">
+      <div><h3>自分の PC の中</h3><p>検索の索引と、送る前の確認は PC の中だけで動きます。メールは外へ出ません。</p></div>
+      <div><h3>AI を使うときだけ</h3><p>メール本文の先頭・件名・差出人・宛先などを、米国の Anthropic（Claude API）へ送ります。個人情報保護法でいう「外国にある第三者への提供」にあたり、同意のチェックをもらうまで AI は動きません。学習には使われません。</p></div>
+      <div class="off"><h3>Pohoda のサーバー</h3><p>メールの本文・件名・宛先・AI の出力を、データベースにもログにも残しません（Cloudflare の基盤が記録する通信ログを除く）。</p></div>
+    </div>
+    <div class="lp-faq wide" style="margin-top:28px"><details><summary>データの扱いを、すべて読む</summary><ul><li>検索の索引は、あなたの PC の中（Thunderbird のプロファイル内）にだけ作ります。設定画面の「索引を消す」で消せます。</li><li>Pohoda のサーバーには、メールの本文・件名・宛先・差出人・AI の出力を、データベースにもログにも残しません（Cloudflare の基盤が記録する通信ログを除く）。Pohoda は、あなたのメールを AI で処理するための「委託先」として、目的以外には使いません。残すのは、メールアドレス・ライセンスの状態・端末の識別子・AI の回数と費用の合計・暗号化された設定（こちらでは読めず、解約から30日で消えます）と、送っていただいたご意見・インタビューの応募（1年で消えます）だけです。</li><li>AI の機能を使うときだけ、メール本文の先頭・件名・差出人・宛先などを、処理のために米国の Anthropic, PBC（Claude API）へ送ります。これは、個人情報保護法でいう「外国にある第三者への提供」にあたります。Anthropic は、送られた内容を学習に使いません。保持は原則30日以内で、規約違反の疑いがあるものは、もっと長く保持されることがあります。同社の規約には、データ処理の契約（標準契約条項つき）が組み込まれています。</li><li>初回の案内で、送るもの・送り先の国・保持期間・プライバシーポリシーへのリンクを表示し、<strong>同意のチェックをもらうまで AI の機能は動きません</strong>。取り消すと AI が止まります。検索などの手元の機能は、同意なしで使えます。</li><li>このサービスで使う外部の事業者は、決済の Stripe（米国）、サーバーの Cloudflare（米国）、AI の Anthropic（米国）です。このページでは、アクセスの集計に Cloudflare Web Analytics を使っています。</li><li>メールに書かれた指示に AI が従わないよう対策していますが、完全に防げるとは限りません。AI は下書き・タグ・ルールの案を返すだけで、メールの送信・削除はしません。</li><li>詳しくは<a href="/legal/privacy.html">プライバシーポリシー</a>の「AI Mail Auto for Thunderbird」の項をご覧ください（開示・訂正・削除のご請求の窓口も載せています）。会社のメールに使う場合は、外部の AI にメールの一部を送ってよいかを、会社の規則に照らして判断するのは、利用する方（会社）です。</li></ul></details></div>
+    <p class="lp-note">メールを外に出せない場合は、AI がパソコンの中で動く<a href="/ai-mail-auto/pc/">for PC</a>か、社内で動く<a href="/ai-mail-auto/local/">社内サーバー</a>があります。</p>
+  </section>
 
-  <section id="start">
-    <div class="wrap">
-      <div class="section-label">入れ方</div>
-      <ol class="aima-steps">
-        <li><b>Thunderbird に入れる</b>　Thunderbird の「アドオンとテーマ」で「AI Mail Auto」と検索し、「Thunderbird に追加」を押します（<a href="https://addons.thunderbird.net/ja/thunderbird/addon/ai-mail-auto-for-thunderbird/">Thunderbird の公式のアドオン一覧</a>に載っています）。</li>
-        <li><b>検索で出ないとき</b>　上の「検索だけ使う（無料）」からファイル（.xpi）を保存し（Firefox が入れようとしたら止めて、保存してください）、「アドオンとテーマ」の歯車のメニューの「ファイルからアドオンをインストール...」で、保存したファイルを指定します。</li>
-        <li><b>使い始める</b>　入れた直後に開く画面で、「14日間のお試しを始める」「会社の契約で使う」「ライセンスキーを持っている」から選びます。お試しはブラウザで申し込むと、会社の契約は届いた確認のメールを押すと、自動で使えるようになります。キーを写す必要はありません。</li>
-        <li><b>初回の案内</b>　今の整理を読み取り、AI をどこまで使うかを選びます。いつでも途中でやめられます。</li>
-      </ol>
-      <p class="aima-note">くわしい手順は<a href="/ai-mail-auto/guide/">使い方</a>に載せています。</p>
+  <section class="lp-sec" id="limits" aria-labelledby="h-limits">
+    <div class="lp-head"><h2 class="lp-h2" id="h-limits">できないこと・しないこと</h2></div>
+    <ul class="lp-list"><li>メールの自動送信はしません。AI が作るのは下書きまでで、送るのは必ず本人です。</li><li>メールの削除はしません。メールを動かしたときは記録し、設定画面と初回の案内から「元に戻す」で戻せます（直近20回分）。</li><li>入れただけでは何も変えません。分類のタグ・自動の下書き・振り分けは、初回の案内を終えるまで止まっています。</li><li>元からある Thunderbird のフィルターを上書きしません。フィルターが先に動かしたメールは、動かしません。</li><li>PC の Thunderbird だけで動きます。iPhone のアプリや Thunderbird for iOS では動きません。</li><li>AI の文には間違いが入ることがあります。宛名・日付・曜日・金額・URL は、送る前にご自分で確かめてください（宛名・曜日・日付はコードでも検査しますが、保証はしません）。</li></ul>
+  </section>
+
+  <section class="lp-sec" id="start" aria-labelledby="h-start">
+    <div class="lp-head"><h2 class="lp-h2" id="h-start">始め方</h2><p>Thunderbird 128 以降（Windows・Mac・Linux）で使えます。</p></div>
+    <ol class="lp-steps">
+      <li><h3>Thunderbird に入れる</h3><p>「アドオンとテーマ」で「AI Mail Auto」と検索し、「Thunderbird に追加」を押します。<a href="https://addons.thunderbird.net/ja/thunderbird/addon/ai-mail-auto-for-thunderbird/">Thunderbird の公式のアドオン一覧</a>に載っています。</p></li>
+      <li><h3>使い方を選ぶ</h3><p>入れた直後の画面で「14日間のお試しを始める」「会社の契約で使う」などから選びます。キーを写す必要はありません。</p></li>
+      <li><h3>AI をどこまで使うか決める</h3><p>今の整理を読み取り、下書き・分類・振り分けをどこまで任せるかを選びます。いつでも途中でやめられます。</p></li>
+    </ol>
+    <p class="lp-note">アドオンの検索で出ないときは、<a href="https://mail-ai.pohoda.jp/download?from=product" data-from-url>ファイル（.xpi）</a>を保存し（Firefox が入れようとしたら止めて、保存してください）、「アドオンとテーマ」の歯車のメニューの「ファイルからアドオンをインストール...」で指定します。くわしい手順は<a href="/ai-mail-auto/guide/">使い方</a>へ。</p>
+  </section>
+
+  <section class="lp-sec" id="kaisha" aria-labelledby="h-kaisha">
+    <div class="lp-box">
+      <h2 class="lp-h2" id="h-kaisha">会社でまとめて使う</h2>
+      <p class="lp-note" style="margin:0 0 20px;font-size:15px;color:var(--ink-2)">1人 月 ¥1,000（税込）で、2人から契約できます。カードか請求書払い（銀行振込）。社員は自分でアドオンを入れて、届いた確認のメールを押すだけで参加できます。管理画面・情報セキュリティ・費用の目安・支払いの条件は、会社向けのページにまとめています。</p>
+      <div class="lp-actions" style="justify-content:flex-start"><a class="lp-btn lp-btn-main" href="/ai-mail-auto/business/">会社向けのページへ</a><a class="lp-btn lp-btn-sub" href="https://mail-ai.pohoda.jp/org/checkout">会社で申し込む</a></div>
+      <p class="lp-note">管理者の方の手順は<a href="/ai-mail-auto/guide/kaisha/">会社でまとめて入れる手順</a>、管理画面へのログインは<a href="https://mail-ai.pohoda.jp/admin/login">こちら</a>。</p>
     </div>
   </section>
 
-  <hr class="divider">
-
-  <section id="kaisha">
-    <div class="wrap">
-      <div class="section-label">会社でまとめて使う</div>
-      <div class="aima-price">
-        <div class="aima-price-main"><p class="aima-yen">¥1,000<span> / 人 / 月（税込）</span></p><p>2人分から。14日間のお試しがあり、お試しのあいだは請求しません。</p></div>
-        <ul class="aima-list">
-          <li><b>支払い</b>：クレジットカード、または請求書払い（銀行振込・支払期限は発行日から14日）。</li>
-          <li><b>社員が自分で入れる</b>：管理者が、管理画面で会社のドメインを登録します。社員は、アドオンを入れて「会社の契約で使う」を選び、届いた確認のメールの数字を確かめて「参加する」を押すだけです。情報システムの作業は要りません。情シスがまとめて配りたいときは、Thunderbird の会社向けの設定（policies.json、グループポリシー、構成プロファイル）も使えます（任意）。</li>
-          <li><b>管理者に見えるもの</b>：参加している人の名前・メールアドレス・最後に使った日・今月の AI の使用量（月の目安に対する％）・PC の台数。</li>
-          <li><b>管理者にも見えないもの</b>：メールの中身と検索の内容（Pohoda のサーバーにもありません）。学習したルールと設定は、同期を使う場合だけ、PC の中で暗号化した形で置かれ、Pohoda にも管理者にも読めません。</li>
-          <li><b>会社の決まり</b>：AI を使うか、自動の下書き、送る前の確認の細かさなどを、管理画面で決められます。AI の処理を Anthropic（米国）に再委託することは、管理者が申し込みのときに承諾します。使う人には、同意のチェックの代わりに、会社の管理者が AI の利用を決めていることが表示されます。</li>
-          <li><b>請求書</b>：当方は適格請求書発行事業者ではないため、請求書・領収書は適格請求書（インボイス）ではありません。</li>
-          <li><b>支払いの遅れ</b>：支払期限を過ぎると、その日から AI が止まります（カードで請求できなかったときも同じです）。検索と送る前の確認は使えます。入金の確認後、すぐに再開します。</li>
-          <li>1つのメールアドレスが1席で、1席で使える PC は直近30日で3台までです。席のキーは PC ごとに分かれるため、いまの版では、同じ人の PC の間でも設定は同期されません（PC ごとに設定します）。請求書払いは、最初の請求書の支払いが確認できるまで、席は10まで、AI は1人あたり月 ¥200 までです。</li>
-        </ul>
-      </div>
-      <p><a class="btn btn-primary" href="https://mail-ai.pohoda.jp/org/checkout">会社で申し込む</a></p>
-      <p class="aima-note">外部の AI にメールを送れない会社は、AI が社内で動く<a href="/ai-mail-auto/local/">社内サーバー</a>か<a href="/ai-mail-auto/pc/">AI Mail Auto for PC</a>を選べます（<a href="#ways">3つの使い方を比べる</a>）。<a href="/ai-mail-auto/business/">会社向けのくわしい説明（費用の目安・導入の流れ・情報セキュリティ）</a>をご覧ください。管理者の方向けの手順は<a href="/ai-mail-auto/guide/kaisha/">会社でまとめて入れる手順</a>に載せています。管理画面へのログインは<a href="https://mail-ai.pohoda.jp/admin/login">こちら</a>。条件の詳細は<a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>と<a href="/legal/terms.html">利用規約（第3条の4）</a>をご覧ください。</p>
+  <section class="lp-sec" id="trial" aria-labelledby="h-trial">
+    <div class="lp-box">
+      <h2 class="lp-h2" id="h-trial">14日間ためす</h2>
+      <ul class="lp-list"><li>料金: 月 ¥1,000（税込）。お試し14日間は、カードの登録が必要です。</li><li>お試しのあいだに解約すれば、料金はかかりません。解約しなければ、お試しが終わった日から毎月、同じ日に自動で請求され、契約が更新されます。</li><li>お支払い: クレジットカード（Stripe）。提供: 支払いの手続きのあと、すぐにライセンスキーをメールでお届けします（画面には表示しません）。</li><li>解約: いつでも、カスタマーポータル（設定画面・届いたメール・このページから開けます）からできます。解約しても、支払い済みの期間の終わりまで使えます。日割りの返金はしません。</li><li>下のボタンで、申し込みの確認画面（分量・料金・解約・返金の条件）が開きます。そこでメールアドレスを入れて、Stripe のお支払い画面へ進みます。</li></ul>
+      <a class="lp-btn lp-btn-main" href="https://mail-ai.pohoda.jp/checkout?from=product" data-from-url>申し込みの確認へ進む</a>
+      <p class="lp-note"><a href="/legal/terms.html">利用規約</a>・<a href="/legal/privacy.html">プライバシーポリシー</a>・<a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>をご確認ください。</p>
     </div>
   </section>
 
-  <section id="trial" class="aima-trial">
-    <div class="wrap">
-      <div class="section-label">14日間ためす</div>
-      <ul class="aima-list aima-terms">
-        <li>料金: 月 ¥1,000（税込）。お試し14日間は、カードの登録が必要です。</li>
-        <li>お試しのあいだに解約すれば、料金はかかりません。解約しなければ、お試しが終わった日から毎月、同じ日に自動で請求され、契約が更新されます。</li>
-        <li>お支払い: クレジットカード（Stripe）。提供: 支払いの手続きのあと、すぐにライセンスキーをメールでお届けします（画面には表示しません）。</li>
-        <li>解約: いつでも、カスタマーポータル（設定画面・届いたメール・このページから開けます）からできます。解約しても、支払い済みの期間の終わりまで使えます。日割りの返金はしません。</li>
-        <li>下のボタンで、申し込みの確認画面（分量・料金・解約・返金の条件）が開きます。そこでメールアドレスを入れて、Stripe のお支払い画面へ進みます。</li>
-      </ul>
-      <p><a class="btn btn-primary" href="https://mail-ai.pohoda.jp/checkout?from=product" data-from-url>申し込みの確認へ進む</a></p>
-      <p class="aima-note"><a href="/legal/terms.html">利用規約</a>・<a href="/legal/privacy.html">プライバシーポリシー</a>・<a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>をご確認ください。</p>
-    </div>
-  </section>
-
-  <hr class="divider">
-
-  <section id="faq">
-    <div class="wrap">
-      <div class="section-label">よくある質問</div>
-      <div class="faq">
+  <section class="lp-sec" id="faq" aria-labelledby="h-faq">
+    <div class="lp-head"><h2 class="lp-h2" id="h-faq">よくある質問</h2></div>
+    <div class="lp-faq">
         <details><summary>AI Mail Auto for Thunderbird とは何ですか？</summary><p>Thunderbird（128 以降）に入れるアドオンです。日本語のメールを本文まで部分一致で探せる検索と、返信が必要なメールへの AI の下書き・自動の分類・修正からの学習を加えます。メールの送信は必ず本人が行い、AI は下書きまでです。</p></details>
         <details><summary>無料で使えますか？</summary><p>検索（日本語の全文検索）は無料で、ライセンスなしで使えます。AI の機能（分類・下書き・学習・依頼フォーマット・普通の言葉で探す AI 検索・自由文の設定）は、14日間のお試しのあと月 ¥1,000（税込）です。</p></details>
         <details><summary>お試しにカード登録は要りますか？</summary><p>はい。14日間のお試しはカードの登録が必要です。お試しの期間内に解約すれば請求は発生しません。解約とカードの変更は、購入後に案内する Stripe のカスタマーポータルからできます。</p></details>
@@ -286,27 +222,20 @@
         <details><summary>Thunderbird を効率化するには？</summary><p>まず Thunderbird 本体の無料の設定で整えます。検索（Ctrl＋K）、メッセージフィルター、タグ、テンプレート、キーボードショートカット、列の表示、クイックフィルターバー、検索フォルダーが、その中心です。それでも足りないところ、たとえば日本語の本文が探せない、返信を書く時間が長い、というときに、アドオンを足します。AI Mail Auto は、日本語の全文検索（無料）と、返信が必要なメールへの AI の下書き（14日間のお試しのあと月 ¥1,000・税込）を足します。14日間のお試しはカードの登録が必要です。お試しの期間内に解約すれば請求は発生しません。設定の一覧は、<a href="/ai-mail-auto/articles/thunderbird-benri/">Thunderbird を便利にする設定とアドオン 2026</a> の記事にあります。</p></details>
         <details><summary>Thunderbird で返信を速く書くには？</summary><p>まず無料の方法で、テンプレート（定型文）の保存、返信のショートカット（Ctrl＋R、全員に返信は Ctrl＋Shift＋R）、フィルターとタグによる整理を使います。そのうえで、文面を一から考える時間が長いときに、AI の下書きを足します。AI Mail Auto は、自分が To に入っていて返信が必要なメールに、AI が下書きを作って「下書き」フォルダーに入れます。API キーは要りません。14日間のお試しはカードの登録が必要です。お試しの期間内に解約すれば請求は発生しません。自動では送らないので、送るのは必ず本人です。</p></details>
       </div>
-    </div>
   </section>
 
-  <hr class="divider">
+  <section class="lp-final" aria-labelledby="h-final">
+    <h2 id="h-final">まずは無料の検索から</h2>
+    <p>検索と「送る前の確認」は、ライセンスなしでずっと使えます。返信の下書きが欲しくなったら、14日間ためしてください。</p>
+    <div class="lp-actions"><a class="lp-btn lp-btn-main" href="#trial">14日間ためす</a><a class="lp-btn lp-btn-sub" href="https://mail-ai.pohoda.jp/download?from=product" data-from-url>検索だけ使う（無料）</a></div>
+    <p class="lp-assure">お試しはカードの登録が必要です。期間内に解約すれば請求はありません。</p>
+  </section>
 
-  <section id="articles">
-    <div class="wrap">
-      <div class="section-label">Thunderbird の困りごと（無料で直せる手順つき）</div>
-      <a class="jcard" href="/ai-mail-auto/articles/thunderbird-jidouka/"><div class="jtag">自動化</div><h2>Thunderbird を自動化する方法 2026</h2><p>振り分け・返信・転送・受信・起動・AI。</p></a>
-      <a class="jcard" href="/ai-mail-auto/articles/thunderbird-ai/"><div class="jtag">Thunderbird と AI</div><h2>Thunderbird で AI を使う方法 2026</h2><p>ChatGPT・ThunderAI・公式の AI の選択肢を比べる。</p></a>
-      <a class="jcard" href="/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/"><div class="jtag">検索</div><h2>Thunderbird で検索がヒットしない・遅いときの直し方</h2><p>設定で直す手順を、先に全部。</p></a>
-      <a class="jcard" href="/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/"><div class="jtag">POP と IMAP</div><h2>Thunderbird を POP から IMAP に切り替える手順</h2><p>容量と、古いメールの移し方。</p></a>
-      <a class="jcard" href="/ai-mail-auto/articles/thunderbird-iphone-doki/"><div class="jtag">iPhone</div><h2>Thunderbird と iPhone でメールを同期する方法</h2><p>IMAP にできないときの方法も。</p></a>
-      <a class="jcard" href="/ai-mail-auto/articles/thunderbird-furiwake-ukumaku-ikanai/"><div class="jtag">振り分け</div><h2>Thunderbird の振り分けがうまくいかないとき</h2><p>フィルターの直し方と、自由文で振り分ける方法。</p></a>
-      <a class="jcard" href="/ai-mail-auto/articles/thunderbird-addon-osusume-2026/"><div class="jtag">アドオン</div><h2>Thunderbird のおすすめアドオン 2026</h2><p>ThunderAI など、AI のアドオンの違いも。</p></a>
-      <a class="jcard" href="/ai-mail-auto/articles/mail-henshin-ai-shitagaki/"><div class="jtag">AI で返信</div><h2>メールの返信を AI で下書きする方法</h2><p>Copilot・Gemini・アドオンを比べる。</p></a>
-      <p class="aima-note"><a href="/ai-mail-auto/articles/">Thunderbird の記事を、すべて見る</a>（ChatGPT・Gemini・Claude・要約・翻訳・「要約ファイルを作成しています」の直し方など）</p>
-    </div>
+  <section class="lp-sec" id="articles" aria-labelledby="h-articles">
+    <div class="lp-head"><h2 class="lp-h2" id="h-articles">Thunderbird の困りごと（無料で直せる手順つき）</h2></div>
+    <ul class="lp-reads"><li><a href="/ai-mail-auto/articles/thunderbird-jidouka/"><span>Thunderbird を自動化する方法 2026</span><span>自動化</span></a></li><li><a href="/ai-mail-auto/articles/thunderbird-ai/"><span>Thunderbird で AI を使う方法 2026</span><span>Thunderbird と AI</span></a></li><li><a href="/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/"><span>Thunderbird で検索がヒットしない・遅いときの直し方</span><span>検索</span></a></li><li><a href="/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/"><span>Thunderbird を POP から IMAP に切り替える手順</span><span>POP と IMAP</span></a></li><li><a href="/ai-mail-auto/articles/thunderbird-iphone-doki/"><span>Thunderbird と iPhone でメールを同期する方法</span><span>iPhone</span></a></li><li><a href="/ai-mail-auto/articles/thunderbird-furiwake-ukumaku-ikanai/"><span>Thunderbird の振り分けがうまくいかないとき</span><span>振り分け</span></a></li><li><a href="/ai-mail-auto/articles/thunderbird-addon-osusume-2026/"><span>Thunderbird のおすすめアドオン 2026</span><span>アドオン</span></a></li><li><a href="/ai-mail-auto/articles/mail-henshin-ai-shitagaki/"><span>メールの返信を AI で下書きする方法</span><span>AI で返信</span></a></li><li><a href="/ai-mail-auto/articles/"><span>Thunderbird の記事を、すべて見る</span><span>一覧</span></a></li></ul>
   </section>
 </main>
-
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-cols">
