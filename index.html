@@ -64,6 +64,98 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pohoda（ポホダ）とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "体づくり・数字の記録・人とのつながり・転職活動・面接練習・住まい選び・顧客管理・固定費・一日の記録・メール・自己理解までを支える iOS アプリと Web サービスをつくる個人事業です（屋号：Pohoda／提供者：杉本 啓輔）。"}}, {"@type": "Question", "name": "どんなアプリ・サービスがありますか？", "acceptedAnswer": {"@type": "Answer", "text": "App Store で公開中の iPhone・Apple Watch のアプリは12本あります。体づくり記録の KATACHI、パーソナルトレーナー向け顧客カルテの KATACHI +、数字記録の Graph、誕生日と人間関係の Keep In Touch、転職選考管理の Glidwell、顧客・案件管理の One CRM、メモ・ToDo・体重をまとめた Utility、固定費の家計簿の Costs、Apple Watch で今日の調子の目安を見る Dayglyph、一日の会話を録って夜に報告にまとめる DayDay、物件比較とハザードマップの YANE、AI面接練習の Pre Interview です。Web・PC 向けは、Thunderbird のメール検索と返信の下書きをする AI Mail Auto、YANE の Web 版（不動産会社向けの YANE for Business を含む）、自己理解の Insight、絶景ドライブの DriveScape があります。"}}, {"@type": "Question", "name": "データは収集されますか？", "acceptedAnswer": {"@type": "Answer", "text": "アプリの記録は原則あなたの端末の中に保存され、必要のないデータは集めません。行動を追跡する仕組みは入れていません。AI を使う機能（Pre Interview の面接練習など）は、処理のために内容を AI の事業者へ送信します。送信する情報と保存の期間は、各アプリのプライバシーポリシーで説明しています。一部の無料 Web サービスは広告・送客で運営します。"}}, {"@type": "Question", "name": "「Pohoda」の意味は？", "acceptedAnswer": {"@type": "Answer", "text": "チェコ語で「心地よい安らぎ」を表す言葉です。長く使える道具づくりを、屋号にしました。"}}]}
 </script>
+<style>
+/* トップページ専用（共通 styles.css は変更しない） */
+.home h1, .home h2, .home .btn { font-weight: 500; }
+.home .t-ic { display: block; border-radius: 22.5%; box-shadow: 0 0 0 1px rgba(28,24,20,.07), 0 14px 22px -14px rgba(28,24,20,.4); }
+.home a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 8px; }
+
+/* 最初の画面: 散らばったアイコンが整列し、下で2つの入口に分かれる */
+.marketing.home > .t-hero { padding: 72px 0 0; overflow: hidden; background: linear-gradient(180deg, var(--studio-top), var(--studio-mid) 60%, var(--studio-floor)); }
+.t-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); align-items: center; gap: 56px 64px; }
+.t-copy h1 { font-size: clamp(38px, 5.8vw, 72px); line-height: 1.2; letter-spacing: -.01em; margin: 0; }
+.t-copy .lead { margin-top: 26px; max-width: 26em; line-height: 2; word-break: auto-phrase; }
+.t-board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.t-board img { width: 100%; height: auto; animation: t-tidy 1.1s cubic-bezier(.2,.8,.2,1) .25s backwards; }
+@keyframes t-tidy { from { transform: translate(var(--x), var(--y)) rotate(var(--r)); } }
+@keyframes t-tidy-s { from { transform: translate(calc(var(--x) * .3), calc(var(--y) * .3)) rotate(var(--r)); } }
+.t-doors { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; border-radius: 22px 22px 0 0; overflow: hidden; }
+.t-doors a { padding: 34px 40px 38px; background: #fff; color: var(--ink); transition: background .18s ease; }
+.t-doors a:hover { text-decoration: none; background: #fbfaf8; }
+.t-doors a + a { border-left: 1px solid var(--line-2); }
+.t-doors a:focus-visible { outline-offset: -6px; }
+.t-door { display: block; font-size: clamp(22px, 2.6vw, 30px); font-weight: 500; line-height: 1.4; }
+.t-door-sub { display: block; margin-top: 6px; font-size: 14.5px; line-height: 1.8; color: var(--ink-2); word-break: auto-phrase; }
+
+/* アプリと Web サービス */
+.marketing.home > .t-sec { padding: 88px 0 96px; scroll-margin-top: 62px; background: #fff; }
+.t-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; flex-wrap: wrap; margin-bottom: 20px; }
+.t-head h2 { font-size: clamp(28px, 4vw, 40px); margin: 0; }
+.t-head p { font-size: 14px; color: var(--ink-2); }
+.t-head.sub { margin-top: 72px; }
+.t-apps, .t-bizs { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
+.t-app { display: flex; align-items: center; gap: 16px; padding: 22px 0; border-top: 1px solid var(--line-2); }
+.t-main { color: inherit; }
+.t-main:hover { text-decoration: none; }
+.t-main:hover .t-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+.t-app .t-main { display: flex; align-items: center; gap: 22px; flex: 1; min-width: 0; }
+.t-app .t-ic { width: 88px; height: 88px; flex: none; }
+.t-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.t-name { font-size: 21px; font-weight: 500; line-height: 1.35; }
+.t-line { font-size: 14.5px; line-height: 1.65; color: var(--ink-2); word-break: auto-phrase; }
+.t-dev { font-size: 12.5px; color: #7d7569; }
+.t-get { flex: none; font-size: 13.5px; font-weight: 500; line-height: 1.6; padding: 9px 20px; border-radius: 999px; color: var(--ink); background: #efede8; }
+.t-get:hover { text-decoration: none; color: #fff; background: var(--ink); }
+
+/* 節が1つ増えたぶん、下の節の白と紙色の順を入れ替える */
+.marketing.home > section:nth-of-type(n+4) { background: #fff; }
+.marketing.home > section:nth-of-type(2n+5) { background: var(--paper); }
+
+/* 法人向け: 明るい紙色の地で、アプリの節（白）と分ける */
+.marketing.home > .t-paper { background: #f1efea; }
+.t-biz { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 28px; align-items: start; padding: 36px 0 38px; border-top: 1px solid #d5d0c6; }
+.t-biz .t-ic { width: 96px; height: 96px; }
+.t-biz .t-main { display: block; }
+.t-who { display: block; font-size: 13.5px; line-height: 1.6; color: var(--ink-2); }
+.t-biz .t-name { display: block; font-size: 25px; margin: 2px 0 8px; }
+.t-biz .t-line { font-size: 15px; color: #4a443c; }
+.t-fee { margin-top: 14px; font-size: 25px; font-weight: 500; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.t-fee small { margin-left: 8px; font-size: 13.5px; font-weight: 400; color: var(--ink-2); }
+.t-fee small.m { margin: 0 6px 0 0; }
+.t-ways { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 12px; font-size: 13.5px; line-height: 1.9; color: var(--ink-2); }
+.t-ways span { flex-basis: 100%; }
+.t-ways a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+.t-paper .btn-row { margin-top: 0; padding-top: 40px; border-top: 1px solid #d5d0c6; }
+.t-paper .btn-ghost { border-color: #b9b3a8; }
+
+@media (max-width: 960px) {
+  .t-apps, .t-bizs { grid-template-columns: 1fr; }
+}
+@media (max-width: 860px) {
+  .marketing.home > .t-hero { padding-top: 48px; }
+  .t-hero .wrap { grid-template-columns: 1fr; gap: 36px; }
+  .t-copy .lead { margin-top: 18px; }
+  .t-board { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 16px; }
+  .t-board img { animation-name: t-tidy-s; } /* 上の文字に重ならないよう、散らばりを小さく */
+  .marketing.home > .t-sec { padding: 64px 0 72px; }
+}
+@media (max-width: 600px) {
+  .t-board { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .t-doors a { padding: 22px 18px 26px; }
+  .t-door { font-size: 20px; }
+  .t-door-sub { font-size: 12.5px; line-height: 1.7; }
+  .t-app { gap: 12px; padding: 18px 0; }
+  .t-app .t-main { gap: 16px; }
+  .t-app .t-ic { width: 68px; height: 68px; }
+  .t-name { font-size: 18px; }
+  .t-line { font-size: 13.5px; }
+  .t-get { padding: 7px 15px; font-size: 13px; }
+  .t-biz { grid-template-columns: 68px minmax(0, 1fr); gap: 18px; padding: 28px 0 30px; }
+  .t-biz .t-ic { width: 68px; height: 68px; }
+  .t-biz .t-name, .t-fee { font-size: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .t-board img { animation: none; } }
+</style>
 </head>
 <body>
 
@@ -83,170 +175,141 @@
 </header>
 
 <main class="marketing home">
-  <section class="cat-hero">
+  <section class="t-hero">
     <div class="wrap">
-      <div class="cat-copy">
+      <div class="t-copy">
         <h1>整った世界を<br>アプリで作る</h1>
-        <p class="lead">体づくり、数字の記録、人とのつながり、転職活動。暮らしの一部を受け持つ道具を、ひとつずつ作っています。</p>
-        <div class="btn-row"><a class="btn btn-primary" href="#apps">アプリを見る</a><a class="btn btn-ghost" href="./business.html">法人向けサービス</a></div>
+        <p class="lead">暮らしの記録に使うアプリと、<wbr>会社の仕事に使うサービスを作っています。</p>
       </div>
-      <figure class="cat-stage">
-        <span class="cat-phone p2"><img src="./assets/home/graph.jpg" alt="Graph のホーム画面" width="500" height="1086" fetchpriority="high"></span>
-        <span class="cat-phone p1"><img src="./assets/home/katachi.jpg" alt="KATACHI のホーム画面" width="500" height="1086" fetchpriority="high"></span>
-        <figcaption>KATACHI と Graph のホーム画面</figcaption>
-      </figure>
+      <div class="t-board" role="img" aria-label="Pohoda のアプリとサービスのアイコン"><img class="t-ic" src="./assets/katachi-icon.png" alt="" width="128" height="128" style="--x:-46%;--y:-30%;--r:-14deg"><img class="t-ic" src="./assets/graph-icon.png" alt="" width="128" height="128" style="--x:20%;--y:-52%;--r:9deg"><img class="t-ic" src="./assets/keep-in-touch-icon.png" alt="" width="128" height="128" style="--x:-18%;--y:-38%;--r:-6deg"><img class="t-ic" src="./assets/onecrm-icon.png" alt="" width="128" height="128" style="--x:54%;--y:-24%;--r:16deg"><img class="t-ic" src="./assets/yane-icon.png" alt="" width="128" height="128" style="--x:-60%;--y:14%;--r:11deg"><img class="t-ic" src="./assets/glidwell-icon.png" alt="" width="128" height="128" style="--x:26%;--y:22%;--r:-18deg"><img class="t-ic" src="./assets/ai-mail-auto-icon.svg" alt="" width="128" height="128" style="--x:-30%;--y:-14%;--r:13deg"><img class="t-ic" src="./assets/costs-icon.png" alt="" width="128" height="128" style="--x:48%;--y:30%;--r:-9deg"><img class="t-ic" src="./assets/dayday-icon.png" alt="" width="128" height="128" style="--x:-40%;--y:36%;--r:-12deg"><img class="t-ic" src="./assets/pre-interview-icon.png" alt="" width="128" height="128" style="--x:16%;--y:-28%;--r:20deg"><img class="t-ic" src="./assets/utility-icon.png" alt="" width="128" height="128" style="--x:34%;--y:18%;--r:-10deg"><img class="t-ic" src="./assets/drivescape-icon.png" alt="" width="128" height="128" style="--x:62%;--y:-16%;--r:8deg"><img class="t-ic" src="./assets/insight-icon.png" alt="" width="128" height="128" style="--x:-52%;--y:44%;--r:17deg"><img class="t-ic" src="./assets/katachi-plus-icon.png" alt="" width="128" height="128" style="--x:-12%;--y:58%;--r:-8deg"><img class="t-ic" src="./assets/dayglyph-icon.png" alt="" width="128" height="128" style="--x:30%;--y:40%;--r:12deg"><img class="t-ic" src="./assets/brand/pohoda-tile.svg" alt="" width="128" height="128" style="--x:44%;--y:56%;--r:-16deg"></div>
+      <nav class="t-doors" aria-label="使う人で選ぶ">
+        <a href="#apps"><span class="t-door">自分で使う</span><span class="t-door-sub">体づくり、人とのつながり、固定費、転職活動のアプリと Web サービス</span></a>
+        <a href="#business"><span class="t-door">会社で使う</span><span class="t-door-sub">アプリ開発、メールの AI、物件レポート、面接練習、顧客管理</span></a>
+      </nav>
     </div>
   </section>
 
-  <section class="cat" id="apps">
+  <section class="t-sec" id="apps">
     <div class="wrap">
-      <div class="cat-head"><h2>アプリ</h2><p>iPhone・iPad・Mac・Apple Watch のアプリ</p></div>
-      <ul class="cat-list">
-        <li class="cat-item">
-          <a class="cat-main" href="./katachi.html">
-            <span class="cat-thumb"><img src="./assets/home/katachi.jpg" alt="KATACHI の画面" width="500" height="1086" loading="lazy" decoding="async"></span>
-            <span class="cat-text"><span class="cat-name">KATACHI</span><span class="cat-line">筋トレ・体重・体型写真をひとつに記録</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>体づくり</dd></div><div><dt>使える端末</dt><dd>iPhone</dd></div><div><dt>記録の置き場所</dt><dd>この端末の中</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/katachi-pohoda/id6784926716?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="KATACHI をApp Store で入手">入手</a>
+      <div class="t-head"><h2>アプリ</h2><p>記録は原則、あなたの端末の中に保存します</p></div>
+      <ul class="t-apps">
+        <li class="t-app">
+          <a class="t-main" href="./katachi.html"><img class="t-ic" src="./assets/katachi-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">KATACHI</span><span class="t-line">筋トレ・体重・体型写真をひとつに記録</span><span class="t-dev">iPhone</span></span></a>
+          <a class="t-get" href="https://apps.apple.com/jp/app/katachi-pohoda/id6784926716?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="KATACHI を App Store で入手">入手</a>
         </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./katachi-plus.html">
-            <span class="cat-thumb"><img src="./assets/home/katachi-plus.jpg" alt="KATACHI + の画面" width="500" height="1086" loading="lazy" decoding="async"></span>
-            <span class="cat-text"><span class="cat-name">KATACHI +</span><span class="cat-line">パーソナルトレーナーの顧客カルテを、店舗で共有</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>トレーナーの顧客管理</dd></div><div><dt>使える端末</dt><dd>iPhone・iPad・Mac</dd></div><div><dt>記録の置き場所</dt><dd>端末と自分の iCloud</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/id6815231799?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="KATACHI + をApp Store で入手">入手</a>
+        <li class="t-app">
+          <a class="t-main" href="./keep-in-touch.html"><img class="t-ic" src="./assets/keep-in-touch-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">Keep In Touch</span><span class="t-line">大切な人への連絡を、忘れないうちに</span><span class="t-dev">iPhone</span></span></a>
+          <a class="t-get" href="https://apps.apple.com/jp/app/keep-in-touch-pohoda/id6776073636?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Keep In Touch を App Store で入手">入手</a>
         </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./keep-in-touch.html">
-            <span class="cat-thumb"><img src="./assets/home/keep-in-touch.jpg" alt="Keep In Touch の画面" width="500" height="1086" loading="lazy" decoding="async"></span>
-            <span class="cat-text"><span class="cat-name">Keep In Touch</span><span class="cat-line">大切な人への連絡を、忘れないうちに</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>人とのつながり</dd></div><div><dt>使える端末</dt><dd>iPhone</dd></div><div><dt>記録の置き場所</dt><dd>この端末の中</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/keep-in-touch-pohoda/id6776073636?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Keep In Touch をApp Store で入手">入手</a>
+        <li class="t-app">
+          <a class="t-main" href="./graph.html"><img class="t-ic" src="./assets/graph-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">Graph</span><span class="t-line">あらゆる数字を2タップで記録・グラフ化</span><span class="t-dev">iPhone</span></span></a>
+          <a class="t-get" href="https://apps.apple.com/jp/app/graph/id6785250301?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Graph を App Store で入手">入手</a>
         </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./glidwell.html">
-            <span class="cat-thumb"><img src="./assets/home/glidwell.jpg" alt="Glidwell の画面" width="500" height="1086" loading="lazy" decoding="async"></span>
-            <span class="cat-text"><span class="cat-name">Glidwell</span><span class="cat-line">転職活動の選考を、ひと目で管理</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>転職活動</dd></div><div><dt>使える端末</dt><dd>iPhone</dd></div><div><dt>記録の置き場所</dt><dd>この端末の中</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/glidwell/id6785211683?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Glidwell をApp Store で入手">入手</a>
+        <li class="t-app">
+          <a class="t-main" href="./costs.html"><img class="t-ic" src="./assets/costs-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">Costs</span><span class="t-line">毎月の固定費を、ひと目でゆるく把握</span><span class="t-dev">iPhone</span></span></a>
+          <a class="t-get" href="https://apps.apple.com/jp/app/id6826817393?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Costs を App Store で入手">入手</a>
         </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./graph.html">
-            <span class="cat-thumb"><img src="./assets/home/graph.jpg" alt="Graph の画面" width="500" height="1086" loading="lazy" decoding="async"></span>
-            <span class="cat-text"><span class="cat-name">Graph</span><span class="cat-line">あらゆる数字を2タップで記録・グラフ化</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>数字の記録</dd></div><div><dt>使える端末</dt><dd>iPhone</dd></div><div><dt>記録の置き場所</dt><dd>この端末の中</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/graph/id6785250301?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Graph をApp Store で入手">入手</a>
+        <li class="t-app">
+          <a class="t-main" href="./glidwell.html"><img class="t-ic" src="./assets/glidwell-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">Glidwell</span><span class="t-line">転職活動の選考を、ひと目で管理</span><span class="t-dev">iPhone</span></span></a>
+          <a class="t-get" href="https://apps.apple.com/jp/app/glidwell/id6785211683?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Glidwell を App Store で入手">入手</a>
         </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./one-crm.html">
-            <span class="cat-thumb"><img src="./assets/home/one-crm.jpg" alt="One CRM の画面" width="500" height="1086" loading="lazy" decoding="async"></span>
-            <span class="cat-text"><span class="cat-name">One CRM</span><span class="cat-line">顧客・商談・案件を、スマホひとつで</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>顧客・案件の管理</dd></div><div><dt>使える端末</dt><dd>iPhone・iPad・Mac</dd></div><div><dt>記録の置き場所</dt><dd>端末と自分の iCloud</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/id6813791048?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="One CRM をApp Store で入手">入手</a>
+        <li class="t-app">
+          <a class="t-main" href="./pre-interview.html"><img class="t-ic" src="./assets/pre-interview-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">Pre Interview</span><span class="t-line">AIの面接官と、声で模擬面接</span><span class="t-dev">iPhone</span></span></a>
+          <a class="t-get" href="https://apps.apple.com/jp/app/id6818479447?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Pre Interview を App Store で入手">入手</a>
         </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./utility.html">
-            <span class="cat-thumb"><img src="./assets/home/utility.jpg" alt="Utility の画面" width="500" height="1086" loading="lazy" decoding="async"></span>
-            <span class="cat-text"><span class="cat-name">Utility</span><span class="cat-line">メモ・ToDo・カレンダー・体重をひとつに</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>毎日のメモと予定</dd></div><div><dt>使える端末</dt><dd>iPhone・iPad・Mac</dd></div><div><dt>記録の置き場所</dt><dd>端末と自分の iCloud</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/id6815232764?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Utility をApp Store で入手">入手</a>
+        <li class="t-app">
+          <a class="t-main" href="./utility.html"><img class="t-ic" src="./assets/utility-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">Utility</span><span class="t-line">メモ・ToDo・カレンダー・体重をひとつに</span><span class="t-dev">iPhone・iPad・Mac</span></span></a>
+          <a class="t-get" href="https://apps.apple.com/jp/app/id6815232764?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Utility を App Store で入手">入手</a>
         </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./costs.html">
-            <span class="cat-thumb"><img src="./assets/home/costs.jpg" alt="Costs の画面" width="500" height="1086" loading="lazy" decoding="async"></span>
-            <span class="cat-text"><span class="cat-name">Costs</span><span class="cat-line">毎月の固定費を、ひと目でゆるく把握</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>固定費の把握</dd></div><div><dt>使える端末</dt><dd>iPhone</dd></div><div><dt>記録の置き場所</dt><dd>この端末の中</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/id6826817393?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Costs をApp Store で入手">入手</a>
+        <li class="t-app">
+          <a class="t-main" href="./yane.html"><img class="t-ic" src="./assets/yane-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">YANE</span><span class="t-line">物件の災害リスクと相場を、住所から比較</span><span class="t-dev">iPhone</span></span></a>
+          <a class="t-get" href="https://apps.apple.com/jp/app/id6817768169?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="YANE を App Store で入手">入手</a>
         </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./dayglyph.html">
-            <span class="cat-thumb pic"><picture><source media="(max-width: 860px)" srcset="./assets/home/m-dayglyph.jpg" width="184" height="300"><img src="./assets/home/t-dayglyph.jpg" alt="Dayglyph の Apple Watch の画面。今日の調子は「良好」、睡眠は長め・HRV は高め・安静時心拍は低め" width="336" height="296" loading="lazy" decoding="async"></picture></span>
-            <span class="cat-text"><span class="cat-name">Dayglyph</span><span class="cat-line">今日の調子を、文字盤の印ひとつで</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>毎朝の体調の目安</dd></div><div><dt>使える端末</dt><dd>Apple Watch</dd></div><div><dt>記録の置き場所</dt><dd>Apple Watch の中</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/id6835417382?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Dayglyph をApp Store で入手">入手</a>
+        <li class="t-app">
+          <a class="t-main" href="./dayday.html"><img class="t-ic" src="./assets/dayday-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">DayDay</span><span class="t-line">一日を録って、夜には報告に</span><span class="t-dev">iPhone・Apple Watch</span></span></a>
+          <a class="t-get" href="https://apps.apple.com/jp/app/id6836320041?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="DayDay を App Store で入手">入手</a>
         </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./dayday.html">
-            <span class="cat-thumb pic"><picture><source media="(max-width: 860px)" srcset="./assets/home/m-dayday.jpg" width="184" height="300"><img src="./assets/home/t-dayday.jpg" alt="DayDay。Apple Watch で一日を録音し、iPhone に時間ごとの一日のまとめができる" width="336" height="296" loading="lazy" decoding="async"></picture></span>
-            <span class="cat-text"><span class="cat-name">DayDay</span><span class="cat-line">一日を録って、夜には報告に</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>会話・一日の記録</dd></div><div><dt>使える端末</dt><dd>iPhone・Apple Watch</dd></div><div><dt>記録の置き場所</dt><dd>iPhone と Apple Watch の中</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/id6836320041?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="DayDay をApp Store で入手">入手</a>
-        </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./yane.html">
-            <span class="cat-thumb"><img src="./assets/home/yane-app.jpg" alt="YANE の画面" width="500" height="1086" loading="lazy" decoding="async"></span>
-            <span class="cat-text"><span class="cat-name">YANE</span><span class="cat-line">物件の災害リスクと相場を、住所から比較</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>住まい選び</dd></div><div><dt>使える端末</dt><dd>iPhone</dd></div><div><dt>記録の置き場所</dt><dd>この端末の中</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/id6817768169?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="YANE をApp Store で入手">入手</a>
-        </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./pre-interview.html">
-            <span class="cat-thumb"><img src="./assets/home/pre-interview.jpg" alt="Pre Interview の画面" width="500" height="1086" loading="lazy" decoding="async"></span>
-            <span class="cat-text"><span class="cat-name">Pre Interview</span><span class="cat-line">AIの面接官と、声で模擬面接</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>面接の練習</dd></div><div><dt>使える端末</dt><dd>iPhone</dd></div><div><dt>記録の置き場所</dt><dd>講評はこの端末の中</dd></div></dl>
-          <a class="cat-get" href="https://apps.apple.com/jp/app/id6818479447?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Pre Interview をApp Store で入手">入手</a>
-        </li>
-        <li class="cat-note"><a href="./pre-interview-business.html"><b>Pre Interview を法人・エージェントで使う</b><span>求職者に配れる10セット分のコード</span></a></li>
-      </ul>
-      <div class="cat-head sub"><h2>Web サービス</h2><p>ブラウザで使えます</p></div>
-      <ul class="cat-list">
-        <li class="cat-item">
-          <a class="cat-main" href="./ai-mail-auto/">
-            <span class="cat-thumb pic"><picture><source media="(max-width: 860px)" srcset="./assets/home/m-aimail.jpg" width="184" height="300"><img src="./assets/home/t-aimail.jpg" alt="AI Mail Auto。「12月」で探すと、本文に「12月」があるメールも見つかる" width="336" height="296" loading="lazy" decoding="async"></picture></span>
-            <span class="cat-text"><span class="cat-name">AI Mail Auto</span><span class="cat-line">Thunderbird で、日本語の本文検索と返信の下書き</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>メールの検索・返信</dd></div><div><dt>使える端末</dt><dd>PC の Thunderbird 128 以降</dd></div><div><dt>記録の置き場所</dt><dd>索引はこの PC の中</dd></div></dl>
-          <a class="cat-get" href="./ai-mail-auto/" aria-label="AI Mail Auto の紹介を見る">見る</a>
-        </li>
-        <li class="cat-note"><a href="./ai-mail-auto/#ways"><b>メールを社外に出さずに AI を使う</b><span>社内サーバー（20万円〜）・パソコン（1人3万円）で AI が動く形も</span></a></li>
-        <li class="cat-item">
-          <a class="cat-main" href="./yane.html">
-            <span class="cat-thumb pic"><picture><source media="(max-width: 860px)" srcset="./assets/home/m-yane.jpg" width="184" height="300"><img src="./assets/home/t-yane.jpg" alt="YANE の Web 版。住所から調べた水害・地震・土地・相場の結果" width="336" height="296" loading="lazy" decoding="async"></picture></span>
-            <span class="cat-text"><span class="cat-name">YANE</span><span class="cat-line">物件の災害リスクと相場を、住所から比較</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>住まい選び</dd></div><div><dt>使える端末</dt><dd>ブラウザ・iPhone</dd></div><div><dt>記録の置き場所</dt><dd>物件はブラウザの中</dd></div></dl>
-          <a class="cat-get" href="https://yane.pohoda.jp/" aria-label="YANE を開く">開く</a>
-        </li>
-        <li class="cat-note"><a href="https://yane.pohoda.jp/business/"><b>YANE を不動産会社で使う</b><span>会社名とロゴ入りの物件説明レポート・5人まで</span></a></li>
-        <li class="cat-item">
-          <a class="cat-main" href="./insight.html">
-            <span class="cat-thumb pic"><picture><source media="(max-width: 860px)" srcset="./assets/home/m-insight.jpg" width="184" height="300"><img src="./assets/home/t-insight.jpg" alt="Insight のレポートの例。上司向けの取扱説明書" width="336" height="296" loading="lazy" decoding="async"></picture></span>
-            <span class="cat-text"><span class="cat-name">Insight</span><span class="cat-line">性格・価値観を整理する自己理解レポート</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>自己理解</dd></div><div><dt>使える端末</dt><dd>ブラウザ</dd></div><div><dt>記録の置き場所</dt><dd>回答はブラウザの中</dd></div></dl>
-          <a class="cat-get" href="https://insight.pohoda.jp/" aria-label="Insight を開く">開く</a>
-        </li>
-        <li class="cat-item">
-          <a class="cat-main" href="./drivescape.html">
-            <span class="cat-thumb pic"><picture><source media="(max-width: 860px)" srcset="./assets/home/m-drivescape.jpg" width="184" height="300"><img src="./assets/home/t-drivescape.jpg" alt="DriveScape の道の画面。奥多摩周遊道路（写真 © Hanasakijiii / CC BY-SA 3.0）" width="336" height="296" loading="lazy" decoding="async"></picture></span>
-            <span class="cat-text"><span class="cat-name">DriveScape</span><span class="cat-line">全国の絶景ドライブを、地図から</span></span>
-          </a>
-          <dl class="cat-spec"><div><dt>使う場面</dt><dd>週末のドライブ</dd></div><div><dt>使える端末</dt><dd>ブラウザ</dd></div><div><dt>記録の置き場所</dt><dd>保存はブラウザの中</dd></div></dl>
-          <a class="cat-get" href="https://drivescape.pohoda.jp/" aria-label="DriveScape を開く">開く</a>
+        <li class="t-app">
+          <a class="t-main" href="./dayglyph.html"><img class="t-ic" src="./assets/dayglyph-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">Dayglyph</span><span class="t-line">今日の調子を、文字盤の印ひとつで</span><span class="t-dev">Apple Watch</span></span></a>
+          <a class="t-get" href="https://apps.apple.com/jp/app/id6835417382?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="Dayglyph を App Store で入手">入手</a>
         </li>
       </ul>
-      <div class="cat-head sub" id="business"><h2>法人向けサービス</h2><p>会社・事業者の方へ</p></div>
-      <ul class="cat-list">
-        <li class="cat-note"><a href="./business.html#development"><b>iPhone アプリ開発</b><span>企画から App Store 公開まで約1か月・50万円から</span></a></li>
-        <li class="cat-note"><a href="./business.html#ai-mail-auto"><b><svg class="cn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 18.5h9.8a3.9 3.9 0 0 0 .5-7.8 5.6 5.6 0 0 0-10.8 1.1A3.4 3.4 0 0 0 7.5 18.5z"/></svg>AI Mail Auto</b><span>Thunderbird のメール検索と返信の下書き・1人 月 ¥1,000</span></a></li>
-        <li class="cat-note"><a href="./ai-mail-auto/local/"><b><svg class="cn-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="7" rx="1.5"/><rect x="4" y="13" width="16" height="7" rx="1.5"/><path d="M7.5 7.5h.01M7.5 16.5h.01M12 7.5h4.5M12 16.5h4.5"/></svg>AI Mail Auto 社内サーバー</b><span>社内の Mac で AI が動き、メールを社外に出さない・20万円〜</span></a></li>
-        <li class="cat-note"><a href="./ai-mail-auto/pc/"><b><svg class="cn-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M2.5 19h19"/></svg>AI Mail Auto for PC</b><span>社員のパソコンで AI が動き、メールを社外に出さない・1人3万円</span></a></li>
-        <li class="cat-note"><a href="./business.html#yane"><b>YANE for Business</b><span>不動産会社向けの物件レポート・月 ¥4,980（5人まで）</span></a></li>
-        <li class="cat-note"><a href="./business.html#pre-interview"><b>Pre Interview</b><span>求職者に配れる AI 模擬面接・10セット ¥12,000</span></a></li>
-        <li class="cat-note"><a href="./business.html"><b>法人向けサービスをまとめて見る</b><span>料金・お試し・請求書払いについて →</span></a></li>
+      <div class="t-head sub"><h2>Web サービス</h2><p>ブラウザや PC で使えます</p></div>
+      <ul class="t-apps">
+        <li class="t-app">
+          <a class="t-main" href="./ai-mail-auto/"><img class="t-ic" src="./assets/ai-mail-auto-icon.svg" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">AI Mail Auto</span><span class="t-line">Thunderbird で、日本語の本文検索と返信の下書き</span><span class="t-dev">PC の Thunderbird 128 以降</span></span></a>
+          <a class="t-get" href="./ai-mail-auto/" aria-label="AI Mail Auto の紹介を見る">見る</a>
+        </li>
+        <li class="t-app">
+          <a class="t-main" href="./yane.html"><img class="t-ic" src="./assets/yane-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">YANE</span><span class="t-line">物件の災害リスクと相場を、住所から比較</span><span class="t-dev">ブラウザ</span></span></a>
+          <a class="t-get" href="https://yane.pohoda.jp/" aria-label="YANE を開く">開く</a>
+        </li>
+        <li class="t-app">
+          <a class="t-main" href="./insight.html"><img class="t-ic" src="./assets/insight-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">Insight</span><span class="t-line">性格・価値観を整理する自己理解レポート</span><span class="t-dev">ブラウザ</span></span></a>
+          <a class="t-get" href="https://insight.pohoda.jp/" aria-label="Insight を開く">開く</a>
+        </li>
+        <li class="t-app">
+          <a class="t-main" href="./drivescape.html"><img class="t-ic" src="./assets/drivescape-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><span class="t-text"><span class="t-name">DriveScape</span><span class="t-line">全国の絶景ドライブを、地図から</span><span class="t-dev">ブラウザ</span></span></a>
+          <a class="t-get" href="https://drivescape.pohoda.jp/" aria-label="DriveScape を開く">開く</a>
+        </li>
       </ul>
+    </div>
+  </section>
+
+  <section class="t-sec t-paper" id="business">
+    <div class="wrap">
+      <div class="t-head"><h2>法人向けサービス</h2><p>少人数から始められます。料金は税込です（税抜と書いたものを除く）</p></div>
+      <ul class="t-bizs">
+        <li class="t-biz">
+          <img class="t-ic" src="./assets/brand/pohoda-tile.svg" alt="" width="96" height="96" loading="lazy" decoding="async">
+          <div>
+            <a class="t-main" href="./business.html#development"><span class="t-who">自社のアプリを持ちたい会社に</span><span class="t-name">iPhone アプリ開発</span></a>
+            <p class="t-line">企画から App Store 公開まで、<span style="white-space:nowrap">約1か月で</span>作ります。</p>
+            <p class="t-fee">50万円<small>から</small></p>
+          </div>
+        </li>
+        <li class="t-biz">
+          <img class="t-ic" src="./assets/ai-mail-auto-icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async">
+          <div>
+            <a class="t-main" href="./business.html#ai-mail-auto"><span class="t-who">Thunderbird でメールを使う会社に</span><span class="t-name">AI Mail Auto</span></a>
+            <p class="t-line">メールを本文まで探せて、返信の下書きは AI が用意します。</p>
+            <p class="t-fee"><small class="m">月</small>¥1,000<small>/ 人</small></p><p class="t-ways"><span>メールを社外に出さずに使う</span><a href="./ai-mail-auto/local/">社内サーバー 20万円〜（税抜）</a><a href="./ai-mail-auto/pc/">社員のパソコン 1人3万円（税抜）</a></p>
+          </div>
+        </li>
+        <li class="t-biz">
+          <img class="t-ic" src="./assets/yane-icon.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+          <div>
+            <a class="t-main" href="https://yane.pohoda.jp/business/"><span class="t-who">不動産会社に</span><span class="t-name">YANE for Business</span></a>
+            <p class="t-line">お客様に渡せる、会社名とロゴ入りの物件レポートを作れます。</p>
+            <p class="t-fee"><small class="m">月</small>¥4,980<small>/ 5人まで</small></p>
+          </div>
+        </li>
+        <li class="t-biz">
+          <img class="t-ic" src="./assets/pre-interview-icon.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+          <div>
+            <a class="t-main" href="./pre-interview-business.html"><span class="t-who">人材紹介・キャリア支援・就活塾に</span><span class="t-name">Pre Interview</span></a>
+            <p class="t-line">コードを配ると、求職者が AI の面接官と声で練習できます。</p>
+            <p class="t-fee">¥12,000<small>/ 10セット</small></p>
+          </div>
+        </li>
+        <li class="t-biz">
+          <img class="t-ic" src="./assets/onecrm-icon.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+          <div>
+            <a class="t-main" href="./one-crm.html"><span class="t-who">少人数で営業する会社・個人事業に</span><span class="t-name">One CRM</span></a>
+            <p class="t-line">顧客・商談・案件をひとつの台帳に。チームで共有できます。</p>
+            <p class="t-fee">¥980<small>/ 人・買い切り</small></p><p class="t-ways"><a href="https://apps.apple.com/jp/app/id6813791048?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="One CRM を App Store で入手">App Store で入手</a></p>
+          </div>
+        </li>
+        <li class="t-biz">
+          <img class="t-ic" src="./assets/katachi-plus-icon.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+          <div>
+            <a class="t-main" href="./katachi-plus.html"><span class="t-who">パーソナルトレーナー・小さなジムに</span><span class="t-name">KATACHI +</span></a>
+            <p class="t-line">顧客カルテと予約台帳を、店舗のみんなで使えます。</p>
+            <p class="t-fee">¥980<small>/ 人・買い切り</small></p><p class="t-ways"><a href="https://apps.apple.com/jp/app/id6815231799?pt=128987033&amp;ct=pj-top&amp;mt=8" aria-label="KATACHI + を App Store で入手">App Store で入手</a></p>
+          </div>
+        </li>
+      </ul>
+      <div class="btn-row"><a class="btn btn-primary" href="./business.html">料金・お試し・請求書払いを見る</a><a class="btn btn-ghost" href="./business.html#contact">メールで問い合わせる</a></div>
     </div>
   </section>
 
