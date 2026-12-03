@@ -52,5 +52,5 @@
 
 - [読みもの](https://pohoda.jp/journal/)：記録表・チェックリスト・面接対策などの実用記事（印刷用 PDF つきのものが多い）。
 - [法人・個人事業主向けサービスの一覧と料金](https://pohoda.jp/business.html)：小さな会社と個人事業主のための6サービスの一覧。One CRM（顧客管理・1人 ¥980 買い切り）、KATACHI +（ジム・スタジオの顧客カルテと予約台帳・1人 ¥980 買い切り）、[AI Mail Auto（Thunderbird の誤送信防止と AI 返信・1人 月 ¥1,000・会社は2人から）](https://pohoda.jp/ai-mail-auto/business/)、[YANE for Business（不動産の物件説明資料・月 ¥4,980・5人まで）](https://yane.pohoda.jp/business/)、[Pre Interview（AI 模擬面接・10人分 ¥12,000）](https://pohoda.jp/pre-interview-business.html)、[iPhone アプリ開発（50万円から・約1か月）](https://pohoda.jp/development.html)。料金・試し方・支払い方法を1つの表で比べられる。適格請求書（インボイス）は発行していない。
-- [iPhone アプリ開発のご相談](https://pohoda.jp/development.html)：個人への iPhone アプリ開発の依頼。着手から App Store 公開まで約1か月、費用は50万円から（機能別に加算）、保守は月3万円から。相談は無料。
+- [iPhone アプリ開発](https://pohoda.jp/development.html)：個人への iPhone アプリ開発の依頼。着手から App Store 公開まで約1か月、費用は50万円から（機能別に加算）、保守は月3万円から。相談は無料。
 - [運営者情報](https://pohoda.jp/operator.html)
