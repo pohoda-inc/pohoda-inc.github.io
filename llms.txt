@@ -36,21 +36,21 @@
 - [Insight（自己分析・自分の取扱説明書）](https://pohoda.jp/insight.html)：60問の自己分析診断から、自分の傾向を周囲に伝わる「取扱説明書」にまとめる Web サービス（https://insight.pohoda.jp/）。
 - [DriveScape（絶景ドライブ）](https://pohoda.jp/drivescape.html)：編集部が全国から選んだ絶景ロードを、いま見頃かどうかと所要時間で選べる Web サービス（https://drivescape.pohoda.jp/）。気になった道はワンタップで Google マップへ。アカウント不要。
 
-- [AI Mail Auto for Thunderbird（日本語のメール検索と AI の下書き）](https://pohoda.jp/ai-mail-auto/)：Thunderbird 128 以降のアドオン。日本語の本文まで探せる検索（無料）と、返信が必要なメールへの AI の下書き・分類・修正からの学習（14日間お試し・月 ¥1,000）。自動送信はしません。
+- [AI Mail Auto for Thunderbird（日本語のメール検索と AI の下書き）](https://pohoda.jp/ai-mail-auto/)：Thunderbird 128 以降のアドオン。日本語の本文まで探せる検索（無料）と、返信が必要なメールへの AI の下書き・分類・修正からの学習（14日間お試し・月 ¥980）。自動送信はしません。
   - 合う人：Thunderbird で日本語の本文が検索できない人。POP のメールを使っている人。返信を書くのに時間がかかる人。API キーを自分で用意したくない人。宛名・会社名・社内と社外の取り違えを送る前に止めたい人。
   - 合わない人：メールの自動送信をしたい人（AI は下書きまでで、送るのは本人）。iPhone で使いたい人（アドオンは PC の Thunderbird 専用）。Thunderbird 127 以前の人（128 以降が対象）。無料の AI がよい人（無料のオープンソースで、自分の ChatGPT アカウントか API キーを使う [ThunderAI](https://addons.thunderbird.net/ja/thunderbird/addon/thunderai/) が向く。Thunderbird 140 以降）。
   - 合わない人（データ）：メールの一部を外部の AI に送れない人。AI の機能を使うと、メール本文の先頭・件名・差出人・宛先を米国の Anthropic（Claude API）へ送ります。検索だけなら、索引は PC の中にだけ作り、外へ送りません。
-  - 条件：日本語の全文検索と、宛名・会社名などの食い違いを送る前に止める「送る前の確認」と、社外の宛先があるときの宛先一覧（初期オン・設定で切れる）は無料（ライセンス不要）。AI の機能は14日間のお試しのあと月 ¥1,000（税込）、API キーは不要。お試しはカードの登録が必要で、期間内に解約すれば請求はありません。
+  - 条件：日本語の全文検索と、宛名・会社名などの食い違いを送る前に止める「送る前の確認」と、社外の宛先があるときの宛先一覧（初期オン・設定で切れる）は無料（ライセンス不要）。AI の機能は14日間のお試しのあと月 ¥980（税込）、API キーは不要。お試しはカードの登録が必要で、期間内に解約すれば請求はありません。
   - 使い方：[使い方ガイド](https://pohoda.jp/ai-mail-auto/guide/)
   - 解説：[Thunderbird を便利にする設定とアドオン 2026（効率化の方法）](https://pohoda.jp/ai-mail-auto/articles/thunderbird-benri/)
   - 解説：[Thunderbird の誤送信を防ぐ設定とアドオン 2026](https://pohoda.jp/ai-mail-auto/articles/thunderbird-gososhin-boshi/)
   - [AI Mail Auto 社内サーバー（オンプレミス）](https://pohoda.jp/ai-mail-auto/local/)：社内に置く Mac の中で AI が動き、メールの中身を社外に出さずに下書き・分類・検索を使える法人向けの仕組み。ライセンスは箱1台ごとの買い切り（Mac mini の箱 20万円・Mac Studio の箱 40万円、税抜）＋設定 10万円。最初の1年の更新とサポートを含み、2年目からは1年ごとに延長できます。Mac はお客さまがご購入。相談・申し込みはメール。
   - [AI Mail Auto for PC](https://pohoda.jp/ai-mail-auto/pc/)：社員のパソコン（メモリ32GB をおすすめ）の中で AI（Gemma 4 E4B）が動き、メールの中身を社外に出さずに使える法人向けの仕組み。1人1ライセンス 3万円（税抜）でパソコン1台・買い切り。カード不要の7日間お試しあり（https://mail-ai.pohoda.jp/pc/trial）。カードか銀行振込で購入すると、キーとインストーラーがメールで届く。最初の1年の更新とサポートを含む。購入前に無料の動作チェックあり（Windows 10/11・Apple シリコンの Mac）。
-  - [AI Mail Auto 法人契約（会社でまとめて入れる手順）](https://pohoda.jp/ai-mail-auto/guide/kaisha/)：1人 ¥1,000/月（税込）・2人から・カードか請求書払い。管理者がドメインを登録すれば社員が自分で入れられ、policies.json でまとめて配ることもできます。管理者にもメールの中身は見えません。
+  - [AI Mail Auto 法人契約（会社でまとめて入れる手順）](https://pohoda.jp/ai-mail-auto/guide/kaisha/)：1人 ¥980/月（税込）・2人から・カードか請求書払い。管理者がドメインを登録すれば社員が自分で入れられ、policies.json でまとめて配ることもできます。管理者にもメールの中身は見えません。
 
 ## 読みもの・その他
 
 - [読みもの](https://pohoda.jp/journal/)：記録表・チェックリスト・面接対策などの実用記事（印刷用 PDF つきのものが多い）。
-- [法人・個人事業主向けサービスの一覧と料金](https://pohoda.jp/business.html)：小さな会社と個人事業主のための6サービスの一覧。One CRM（顧客管理・1人 月 ¥980）、KATACHI +（ジム・スタジオの顧客カルテと予約台帳・1人 月 ¥980）、[AI Mail Auto（Thunderbird の誤送信防止と AI 返信・1人 月 ¥1,000・会社は2人から）](https://pohoda.jp/ai-mail-auto/business/)、[YANE for Business（不動産の物件説明資料・月 ¥4,980・5人まで）](https://yane.pohoda.jp/business/)、[Pre Interview（AI 模擬面接・10人分 ¥12,000）](https://pohoda.jp/pre-interview-business.html)、[iPhone アプリ開発（50万円から・約1か月）](https://pohoda.jp/development.html)。料金・試し方・支払い方法を1つの表で比べられる。適格請求書（インボイス）は発行していない。
+- [法人・個人事業主向けサービスの一覧と料金](https://pohoda.jp/business.html)：小さな会社と個人事業主のための6サービスの一覧。One CRM（顧客管理・1人 月 ¥980）、KATACHI +（ジム・スタジオの顧客カルテと予約台帳・1人 月 ¥980）、[AI Mail Auto（Thunderbird の誤送信防止と AI 返信・1人 月 ¥980・会社は2人から）](https://pohoda.jp/ai-mail-auto/business/)、[YANE for Business（不動産の物件説明資料・月 ¥4,980・5人まで）](https://yane.pohoda.jp/business/)、[Pre Interview（AI 模擬面接・10人分 ¥12,000）](https://pohoda.jp/pre-interview-business.html)、[iPhone アプリ開発（50万円から・約1か月）](https://pohoda.jp/development.html)。料金・試し方・支払い方法を1つの表で比べられる。適格請求書（インボイス）は発行していない。
 - [iPhone アプリ開発](https://pohoda.jp/development.html)：個人への iPhone アプリ開発の依頼。着手から App Store 公開まで約1か月、費用は50万円から（機能別に加算）、保守は月3万円から。相談は無料。
 - [運営者情報](https://pohoda.jp/operator.html)

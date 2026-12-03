@@ -33,7 +33,7 @@ SHEET = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><title>AI
 <table class="forms"><thead><tr><th></th><th>クラウド</th><th>for PC</th><th>社内サーバー</th></tr></thead><tbody>
 <tr><th>AI が動く場所</th><td>クラウド（Anthropic の Claude・米国）</td><td>使う人のパソコンの中</td><td>社内に置く Mac の中</td></tr>
 <tr><th>メールの中身</th><td>AI を使うときだけ、本文の先頭などを送る</td><td>パソコンの外へ出さない</td><td>会社の外へ出さない</td></tr>
-<tr><th>料金</th><td>1人 月1,000円（税込）・会社は2人から</td><td>1人3万円（税抜・買い切り）</td><td>ライセンス20万円〜＋設定10万円（税抜・買い切り）。Mac の代金は別</td></tr>
+<tr><th>料金</th><td>1人 月980円（税込）・会社は2人から</td><td>1人3万円（税抜・買い切り）</td><td>ライセンス20万円〜＋設定10万円（税抜・買い切り）。Mac の代金は別</td></tr>
 <tr><th>用意するもの</th><td>Thunderbird だけ</td><td>メモリ32GB のパソコン</td><td>Mac mini か Mac Studio</td></tr>
 <tr><th>買う前に試す</th><td>14日間お試し（請求なし）</td><td>7日間お試し（カード不要）・無料の動作チェック</td><td>メールでご相談</td></tr>
 </tbody></table>
