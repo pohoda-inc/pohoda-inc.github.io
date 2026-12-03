@@ -215,6 +215,7 @@ KATACHI_PLUS = dict(
         ('trainer-kokyaku-kanri-app-erabikata.html', 'パーソナルトレーナーの顧客管理アプリの選び方と比較（2026）', '選び方'),
         ('personal-training-karte-template.html', 'パーソナルトレーニングのカルテ（テンプレート・印刷用・無料）', 'テンプレート'),
         ('personal-gym-counseling-sheet.html', 'パーソナルトレーニングのカウンセリングシート（パーソナルジム用）', 'テンプレート'),
+        ('kaisuken-kanrihyo-template.html', '回数券の管理表（エクセル・印刷用・無料）', 'テンプレート'),
     ],
 )
 
