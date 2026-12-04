@@ -348,7 +348,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/mogi-mensetsu-yarikata-shiensha.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-pre-interview.png</image:loc></image:image>
@@ -1001,5 +1001,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-katachi-plus.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/tanaoroshi-hyo-kojin-jigyonushi.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://pohoda.jp/assets/og/og-default.png</image:loc></image:image>
   </url>
 </urlset>
