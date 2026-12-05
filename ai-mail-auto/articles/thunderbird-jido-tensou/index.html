@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Thunderbird の自動転送の設定｜サーバー側とフィルターの方法・注意</title>
-<meta name="description" content="Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、動かないときの確認、会社のメールでの注意を説明します。">
+<meta name="description" content="Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、手で転送するときの形式（本文に含める・添付）の設定、動かないときの確認、会社のメールでの注意を説明します。">
 <meta name="author" content="杉本 啓輔">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/">
@@ -15,27 +15,27 @@
 <meta property="og:site_name" content="Pohoda">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="Thunderbird の自動転送の設定｜サーバー側とフィルターの方法・注意">
-<meta property="og:description" content="Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、動かないときの確認、会社のメールでの注意を説明します。">
+<meta property="og:description" content="Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、手で転送するときの形式（本文に含める・添付）の設定、動かないときの確認、会社のメールでの注意を説明します。">
 <meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/">
 <meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Thunderbird の自動転送の設定｜サーバー側とフィルターの方法・注意">
-<meta name="twitter:description" content="Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、動かないときの確認、会社のメールでの注意を説明します。">
+<meta name="twitter:description" content="Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、手で転送するときの形式（本文に含める・添付）の設定、動かないときの確認、会社のメールでの注意を説明します。">
 <meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/styles.css?v=25">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird の自動転送の設定", "description": "Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、動かないときの確認、会社のメールでの注意を説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/", "datePublished": "2026-11-22", "dateModified": "2026-11-22", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/"}
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird の自動転送の設定", "description": "Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、手で転送するときの形式（本文に含める・添付）の設定、動かないときの確認、会社のメールでの注意を説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/", "datePublished": "2026-11-22", "dateModified": "2026-12-06", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/"}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "AI Mail Auto for Thunderbird", "item": "https://pohoda.jp/ai-mail-auto/"}, {"@type": "ListItem", "position": 3, "name": "Thunderbird を自動化する方法 2026", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jidouka/"}, {"@type": "ListItem", "position": 4, "name": "Thunderbird の自動転送の設定", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/"}]}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird でメールを自動転送するには？", "acceptedAnswer": {"@type": "Answer", "text": "メールサービス側の転送の設定が確実です。Thunderbird のフィルターで「メッセージを転送する」の動作を使う方法もありますが、Thunderbird が起動して受信しているあいだしか動きません。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird でメールを自動転送するには？", "acceptedAnswer": {"@type": "Answer", "text": "メールサービス側の転送の設定が確実です。Thunderbird のフィルターで「メッセージを転送する」の動作を使う方法もありますが、Thunderbird が起動して受信しているあいだしか動きません。"}}, {"@type": "Question", "name": "Thunderbird で転送するとき、元のメールを本文に入れるか添付にするかは、どこで設定しますか？", "acceptedAnswer": {"@type": "Answer", "text": "「設定」の「編集」にある「転送元のメッセージを:」で、「メール本文に含める」か「ファイルとして添付」を選びます。はじめは「メール本文に含める」です。1通だけ変えるときは、「メッセージ」メニューの「形式を指定して転送」から選びます。"}}]}
 </script>
 </head>
 <body>
@@ -61,12 +61,12 @@
       <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">自動転送</span></div>
       <h1>Thunderbird の<wbr>自動転送の設定</h1>
       <p class="jr-lead">届いたメールを、別のアドレスへ自動で転送したい。方法は、メールサービス側の設定か、Thunderbird のフィルターです。違いと、注意点を書きます。</p>
-      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-11-22">2026年11月22日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-11-22">2026年11月22日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-06">2026年12月6日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
     </div>
   </header>
   <div class="jr-wrap jr-body">
 <aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>パソコンが止まっていても転送するなら、メールサービス側の転送の設定です。</li><li>Thunderbird のフィルターの転送は、Thunderbird が起動して受信しているあいだだけ動きます。</li><li>会社のメールを社外へ転送してよいかは、規則を先に確かめます。</li></ul></aside>
-<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">方法1　メールサービス側の転送（おすすめ）</a></li><li><a href="#s2">方法2　Thunderbird のフィルターで転送する</a></li><li><a href="#s3">動かないとき</a></li><li><a href="#s4">注意すること</a></li><li><a href="#s5">転送はできませんが</a></li></ol></nav>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">方法1　メールサービス側の転送（おすすめ）</a></li><li><a href="#s2">方法2　Thunderbird のフィルターで転送する</a></li><li><a href="#s6">手で転送するときの設定（本文に含める・添付）</a></li><li><a href="#s3">動かないとき</a></li><li><a href="#s4">注意すること</a></li><li><a href="#s5">転送はできませんが</a></li></ol></nav>
 
 <p>先に確かめること：会社・学校などのメールを、社外や個人のアドレスへ自動で転送してよいかは、規則で決まっています。禁止されていることが多く、情報漏えいや懲戒の原因になります。システム管理者に確認してから設定してください。</p>
 
@@ -82,6 +82,15 @@
 <li>有効にして、保存します。先に1通、試します。</li>
 </ol>
 <p>この方法は、Thunderbird が起動して、新着を受信しているあいだしか動きません。</p>
+
+<h2 id="s6">手で転送するときの設定（本文に含める・添付）</h2>
+<p>自動ではなく、1通ずつ「転送」ボタンで送るときの形式も、設定で変えられます。「設定」の「編集」にある「転送元のメッセージを:」で、次の2つから選びます。はじめは「メール本文に含める」です。</p>
+<table class="stack">
+<tr><th>メール本文に含める</th><td>元のメールの本文が、新しいメールの本文の下に入ります。上に自分の一言を書いて、そのまま送れます。相手が読みやすい形です。元のメールの添付ファイルも、一緒に付きます。</td></tr>
+<tr><th>ファイルとして添付</th><td>元のメールが、1つのファイル（.eml）として添付されます。ヘッダーを含めて元の形のまま渡せるので、迷惑メールや不審なメールを管理者に報告するときに向いています。</td></tr>
+</table>
+<p>1通だけ形式を変えたいときは、メールを選んで「メッセージ」メニューの「形式を指定して転送」から、「メッセージ本文」か「添付ファイル」を選びます。設定は変わりません。</p>
+<p>出典：Thunderbird の設定画面の表示（日本語版の文言）と、初期値（mail.forward_message_mode＝2、メール本文に含める）は、Thunderbird のソースコード（<a href="https://searchfox.org/comm-central/source/mail/app/profile/all-thunderbird.js" rel="noopener">all-thunderbird.js</a>）で確かめました。</p>
 
 <h2 id="s3">動かないとき</h2>
 <ul>
