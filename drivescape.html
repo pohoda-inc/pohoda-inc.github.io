@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="Pohoda">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="DriveScape｜走りたくなる道を、全国から。">
-<meta property="og:description" content="全国の絶景ドライブを地図から探す Web サービス。気になった道はワンタップで Google マップへ。">
+<meta property="og:description" content="全国の絶景ドライブを、都道府県ごと・地図から探す Web サービス。気になった道はワンタップで Google マップへ。">
 <meta property="og:url" content="https://pohoda.jp/drivescape.html">
 <meta property="og:image" content="https://pohoda.jp/assets/og/og-drivescape.png">
 <meta property="og:image:width" content="1200">
@@ -42,7 +42,7 @@
 }
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "DriveScape とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "編集部が全国から選んだ絶景ロードを、見頃と所要時間で探し、Google マップでナビする絶景ドライブの Web サービスです。"}}, {"@type": "Question", "name": "無料で使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "アカウント登録なしで無料で使えます。広告と提携先への送客によって運営しています。"}}, {"@type": "Question", "name": "ナビはどうなっていますか？", "acceptedAnswer": {"@type": "Answer", "text": "自前のナビは作らず、地点を Google マップに渡して案内します。地図表示も道案内も、ご利用に追加料金はかかりません。"}}, {"@type": "Question", "name": "スマホで使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。ホーム画面に追加すれば、全画面のアプリのように使えます（PWA）。"}}, {"@type": "Question", "name": "データはどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "保存した道やマイルートはお使いのブラウザの中に保存されます。投稿機能は現在お休み中です。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "DriveScape とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "編集部が全国から選んだ絶景ロードを、見頃と所要時間で探し、Google マップでナビする絶景ドライブの Web サービスです。"}}, {"@type": "Question", "name": "無料で使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "アカウント登録なしで無料で使えます。自治体・観光協会などとの協力と、宿やレンタカーの提携リンクで運営します。道の並び順や評価に、お金は関係しません。"}}, {"@type": "Question", "name": "都道府県ごとに探せますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。地方・都道府県ごとの一覧ページで、その地域の絶景ロードを地図と一覧で比べられます（道が3本以上ある地域）。"}}, {"@type": "Question", "name": "ナビはどうなっていますか？", "acceptedAnswer": {"@type": "Answer", "text": "自前のナビは作らず、地点を Google マップに渡して案内します。地図表示も道案内も、ご利用に追加料金はかかりません。"}}, {"@type": "Question", "name": "スマホで使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。ホーム画面に追加すれば、全画面のアプリのように使えます（PWA）。"}}, {"@type": "Question", "name": "データはどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "保存した道やマイルートはお使いのブラウザの中に保存されます。投稿機能は現在お休み中です。"}}]}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "DriveScape", "item": "https://pohoda.jp/drivescape.html"}]}
@@ -70,7 +70,7 @@
       <div class="cat-copy">
         <div class="app-id"><img class="app-icon" src="./assets/drivescape-icon.png" alt="DriveScape アイコン" width="44" height="44"><span>DriveScape</span></div>
         <h1>走りたくなる道を、<wbr>全国から。</h1>
-        <p class="lead">編集部が全国から選んだ、走ること自体が気持ちいい絶景ロード。いま見頃かどうかと所要時間で選んで、ナビはワンタップで Google マップへ。アカウント登録なしで、無料で使えます。</p>
+        <p class="lead">編集部が全国から選んだ、走ること自体が気持ちいい絶景ロード。都道府県ごとの一覧や地図から、いま見頃かどうかと所要時間で選んで、ナビはワンタップで Google マップへ。アカウント登録なしで、無料で使えます。</p>
         <div class="btn-row">
         <a class="btn btn-primary" href="https://drivescape.pohoda.jp/" target="_blank" rel="noopener">無料でひらく</a>
       </div>
@@ -108,6 +108,14 @@
           <p>「走ること自体が気持ちいい」絶景ロードを、編集部の目安の評価とともに地図で発見。目的地ではなく、途中を選べます。</p>
         </div>
         <div class="feature">
+          <h3><span class="dot"></span>都道府県ごとに比べる</h3>
+          <p>地方・都道府県ごとの一覧で、その地域の道の形を1枚の地図に並べて比べられます。無料の道や、いま見頃の道の数もひと目で。</p>
+        </div>
+        <div class="feature">
+          <h3><span class="dot"></span>道の形と行程が分かる</h3>
+          <p>道ごとのページでは、入口から出口までの線を地図に描き、寄り道できる場所を距離つきで並べます。料金・駐車場・冬の通行止めも。</p>
+        </div>
+        <div class="feature">
           <h3><span class="dot"></span>見頃と所要時間で選べる</h3>
           <p>全国の絶景ロードを、いま見頃かどうか・エリア・道の種類で絞り込み。距離・所要時間・通行料金も一目で分かります。</p>
         </div>
@@ -137,7 +145,7 @@
     <div class="wrap narrow">
       <div class="section-label">料金</div>
       <h2>まずは無料で、地図から。</h2>
-      <p class="lead" style="margin-bottom:34px;">アカウント登録なしで、全国の絶景ロードを探せます。DriveScape は、広告と提携先への送客によって運営する<strong style="color:var(--ink)">無料</strong>のサービスです。ナビは Google マップを使うため、地図表示も道案内も、ご利用に追加料金はかかりません。</p>
+      <p class="lead" style="margin-bottom:34px;">アカウント登録なしで、全国の絶景ロードを探せます。DriveScape は、自治体・観光協会などとの協力と、宿やレンタカーの提携リンクで運営する<strong style="color:var(--ink)">無料</strong>のサービスです。道の並び順や評価に、お金は関係しません。協力を受けた記事には「PR」と書きます（<a href="https://drivescape.pohoda.jp/editorial" target="_blank" rel="noopener">編集方針</a>）。ナビは Google マップを使うため、地図表示も道案内も、ご利用に追加料金はかかりません。</p>
       <div class="features">
         <div class="feature">
           <h3><span class="dot"></span>アカウント不要で試せる</h3>
@@ -165,7 +173,7 @@
     <div class="wrap narrow">
       <div class="section-label">プライバシー</div>
       <h2>記録は、まずあなたのブラウザの中に。</h2>
-      <p class="lead">保存した道やマイルートは、お使いのブラウザの中に保存されます。投稿機能は現在お休み中です（再開する際はプライバシーポリシーを更新のうえ告知します）。DriveScape は広告・送客で運営する無料サービスです。広告や提携先を導入する際に利用するサービスや、情報の取り扱いは、プライバシーポリシーに明記します。詳しくは DriveScape の <a href="https://drivescape.pohoda.jp/legal/privacy" target="_blank" rel="noopener">プライバシーポリシー</a> ・ <a href="https://drivescape.pohoda.jp/legal/terms" target="_blank" rel="noopener">利用規約</a> をご覧ください。</p>
+      <p class="lead">保存した道やマイルートは、お使いのブラウザの中に保存されます。投稿機能は現在お休み中です（再開する際はプライバシーポリシーを更新のうえ告知します）。DriveScape は協力先と提携リンクで運営する無料サービスです。提携先を導入する際に利用するサービスや、情報の取り扱いは、プライバシーポリシーに明記します。詳しくは DriveScape の <a href="https://drivescape.pohoda.jp/legal/privacy" target="_blank" rel="noopener">プライバシーポリシー</a> ・ <a href="https://drivescape.pohoda.jp/legal/terms" target="_blank" rel="noopener">利用規約</a> をご覧ください。</p>
     </div>
   </section>
 
@@ -176,7 +184,8 @@
       <div class="section-label">よくある質問</div>
       <div class="faq">
         <details><summary>DriveScape とは何ですか？</summary><p>編集部が全国から選んだ絶景ロードを、見頃と所要時間で探し、Google マップでナビする絶景ドライブの Web サービスです。</p></details>
-        <details><summary>無料で使えますか？</summary><p>アカウント登録なしで無料で使えます。広告と提携先への送客によって運営しています。</p></details>
+        <details><summary>無料で使えますか？</summary><p>アカウント登録なしで無料で使えます。自治体・観光協会などとの協力と、宿やレンタカーの提携リンクで運営します。道の並び順や評価に、お金は関係しません。</p></details>
+        <details><summary>都道府県ごとに探せますか？</summary><p>はい。地方・都道府県ごとの一覧ページで、その地域の絶景ロードを地図と一覧で比べられます（道が3本以上ある地域）。</p></details>
         <details><summary>ナビはどうなっていますか？</summary><p>自前のナビは作らず、地点を Google マップに渡して案内します。地図表示も道案内も、ご利用に追加料金はかかりません。</p></details>
         <details><summary>スマホで使えますか？</summary><p>はい。ホーム画面に追加すれば、全画面のアプリのように使えます（PWA）。</p></details>
         <details><summary>データはどこに保存されますか？</summary><p>保存した道やマイルートはお使いのブラウザの中に保存されます。投稿機能は現在お休み中です。</p></details>
