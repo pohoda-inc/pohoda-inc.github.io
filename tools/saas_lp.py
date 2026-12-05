@@ -225,7 +225,7 @@ KATACHI_PLUS = dict(
 
 ONE_INVENTORY = dict(
     slug='one-inventory', name='One Inventory',
-    app_id='0000000000',  # 公開前: App Store Connect でアプリを作ったら入れる（ここが仮のままだと App Store のリンクが開かない）
+    app_id='6843331276',
     ct='pj-one-inventory', icon='one-inventory-icon.png',
     title='小さなお店の在庫管理アプリ One Inventory｜棚卸し・発注・賞味期限',
     description='One Inventory は、入荷と使用を記録するだけで、今の数・足りないもの・期限の近いものが分かる小さなお店の在庫管理アプリ。棚卸しは数えて入れるだけ。iPhone・iPad・Mac で使え、スタッフと共有できます。品目20件まで無料、Pro は記録する人1人につき月額980円（税込）。データは自分の iCloud に保存。',
