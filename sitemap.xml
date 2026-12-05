@@ -1009,4 +1009,11 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-default.png</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://pohoda.jp/one-inventory.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://pohoda.jp/assets/screens/one-inventory-home.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pohoda.jp/assets/screens/one-inventory-analysis.jpg</image:loc></image:image>
+  </url>
 </urlset>

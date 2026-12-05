@@ -30,7 +30,7 @@ APPS = [("/katachi.html", "KATACHI"), ("/keep-in-touch.html", "Keep In Touch"), 
 WEB = [("/ai-mail-auto/", "AI Mail Auto"), ("/yane.html", "YANE"), ("/insight.html", "Insight"), ("/drivescape.html", "DriveScape")]
 # 法人向けは、トップの #business・business.html・ここの3か所で同じ顔ぶれにする。
 BIZ = [("/business.html", "サービスの一覧と料金"), ("/one-crm.html", "One CRM"), ("/katachi-plus.html", "KATACHI +"),
-       ("/ai-mail-auto/business/", "AI Mail Auto（会社で使う）"), ("https://yane.pohoda.jp/business/", "YANE for Business"),
+       ("/one-inventory.html", "One Inventory"), ("/ai-mail-auto/business/", "AI Mail Auto（会社で使う）"), ("https://yane.pohoda.jp/business/", "YANE for Business"),
        ("/pre-interview-business.html", "Pre Interview（法人・団体）"), ("/development.html", "iPhone アプリ開発")]
 JA_NAV = [("/#apps", "アプリ"), ("/business.html", "法人向けサービス"), ("/journal/", "読みもの"), ("/news.html", "お知らせ"),
           ("/#about", "Pohodaについて")]
