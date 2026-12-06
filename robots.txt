@@ -24,3 +24,4 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://pohoda.jp/sitemap.xml
+Sitemap: https://pohoda.jp/neage/sitemap.xml
