@@ -118,6 +118,10 @@ ONE_CRM = dict(
         ('kokyaku-daicho-template.html', '顧客台帳のテンプレート（印刷用・無料）', 'テンプレート'),
         ('salon-counseling-sheet-template.html', '美容室のカウンセリングシート・顧客カルテのテンプレート', 'テンプレート'),
     ],
+    pairs=[
+        ('./one-inventory.html', 'One Inventory　物を売る店なら、在庫も同じ iPhone・Mac で', '在庫管理'),
+        ('./neage/', 'ネアゲル　取引先に値上げをお願いする文書を無料で作れる', '値上げの文書'),
+    ],
 )
 
 KATACHI_PLUS = dict(
@@ -329,6 +333,10 @@ ONE_INVENTORY = dict(
     reads=[
         ('tanaoroshi-hyo-kojin-jigyonushi.html', '個人事業主の棚卸表の書き方（記入例つき・エクセル）', '棚卸し'),
     ],
+    pairs=[
+        ('./one-crm.html', 'One CRM　常連さん・取引先の記録と、次に連絡する日', '顧客管理'),
+        ('./neage/', 'ネアゲル　仕入れ値が上がったときの、取引先への値上げのお願い文書', '値上げの文書'),
+    ],
 )
 
 PRODUCTS = {p['slug']: p for p in (ONE_CRM, KATACHI_PLUS, ONE_INVENTORY)}
@@ -424,6 +432,13 @@ def render(p):
     faq = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in p['faq'])
     guide_note = f'    <p class="lp-note">画面ごとの手順は<a href="./{p["guide"]}">使い方ガイド</a>にあります。</p>\n' if p['guide'] else ''
     reads = ''.join(f'<li><a href="./journal/{h}"><span>{t}</span><span>{tag}</span></a></li>' for h, t, tag in p['reads'])
+    pairs = ''.join(f'<li><a href="{h}"><span>{t}</span><span>{tag}</span></a></li>' for h, t, tag in p.get('pairs', []))
+    pairs = f'''
+  <section class="lp-sec" aria-labelledby="h-pairs">
+    <div class="lp-head"><h2 class="lp-h2" id="h-pairs">一緒に使われる製品</h2></div>
+    <ul class="lp-reads">{pairs}</ul>
+  </section>
+''' if pairs else ''
 
     body = f'''
 <body class="saas">
@@ -532,7 +547,7 @@ def render(p):
     </div>
     <p class="lp-assure">{p["final_foot"]}</p>
   </section>
-
+{pairs}
   <section class="lp-sec" aria-labelledby="h-reads">
     <div class="lp-head"><h2 class="lp-h2" id="h-reads">読みもの</h2></div>
     <ul class="lp-reads">{reads}</ul>
