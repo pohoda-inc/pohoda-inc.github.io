@@ -30,6 +30,9 @@
   - 比較：[Apple Watch で体調を見るアプリの選び方と比較（2026）](https://pohoda.jp/journal/applewatch-taichou-app-erabikata.html)
 - [DayDay（音声日記・一日の報告）](https://pohoda.jp/dayday.html)：自分が参加する会話や独り言を Apple Watch・iPhone で録音し、日本語の文字起こしを iPhone の中で行って、一日の報告（一日のまとめと、時間ごとの話）にまとめる音声日記アプリ。音声は Pohoda のサーバーに送らない。
   - 比較：[Apple Watch で録音するアプリの選び方と比較（2026）](https://pohoda.jp/journal/rokuon-lifelog-app-erabikata.html)
+  - 解説：[Apple Watchで録音して文字起こし・要約する方法【2026】](https://pohoda.jp/journal/apple-watch-rokuon-mojiokoshi-youyaku.html)
+  - 解説：[Apple Watchの録音がiPhoneに同期されない](https://pohoda.jp/journal/apple-watch-rokuon-iphone-doki.html)
+  - 解説：[iPhoneのボイスメモで文字起こしする方法｜日本語対応](https://pohoda.jp/journal/voice-memo-mojiokoshi-iphone.html)
 - [Pre Interview（AI 面接練習）](https://pohoda.jp/pre-interview.html)：AI の面接官と声で模擬面接をする iPhone アプリ。転職・新卒就活・英語面接・小学校受験の保護者面接に対応。無料の練習（一問一答で5問・約7分、iPhone 15 Pro 以降・iOS 27 以上）から始められ、有料の本番形式（15分）は講評とやり直しのレッスンつき。
   - 比較：[面接練習アプリの選び方と比較（2026）](https://pohoda.jp/journal/mensetsu-renshu-app-erabikata.html)
 
