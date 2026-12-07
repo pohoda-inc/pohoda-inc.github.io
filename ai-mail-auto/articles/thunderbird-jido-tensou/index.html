@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Thunderbird の自動転送の設定｜サーバー側とフィルターの方法・注意</title>
-<meta name="description" content="Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、手で転送するときの形式（本文に含める・添付）の設定、動かないときの確認、会社のメールでの注意を説明します。">
+<title>Thunderbird の自動転送の設定｜Gmail・スマホへ・全部転送・解除のしかた</title>
+<meta name="description" content="Thunderbird でメールを自動転送する設定。サーバー側とフィルターの方法、Gmail・スマホへ転送するときの選び方、届いたメールを全部転送する手順、転送をやめる・解除する方法、動かないときの確認を説明します。">
 <meta name="author" content="杉本 啓輔">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/">
@@ -14,28 +14,28 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pohoda">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:title" content="Thunderbird の自動転送の設定｜サーバー側とフィルターの方法・注意">
-<meta property="og:description" content="Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、手で転送するときの形式（本文に含める・添付）の設定、動かないときの確認、会社のメールでの注意を説明します。">
+<meta property="og:title" content="Thunderbird の自動転送の設定｜Gmail・スマホへ・全部転送・解除のしかた">
+<meta property="og:description" content="Thunderbird でメールを自動転送する設定。サーバー側とフィルターの方法、Gmail・スマホへ転送するときの選び方、届いたメールを全部転送する手順、転送をやめる・解除する方法、動かないときの確認を説明します。">
 <meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/">
 <meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Thunderbird の自動転送の設定｜サーバー側とフィルターの方法・注意">
-<meta name="twitter:description" content="Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、手で転送するときの形式（本文に含める・添付）の設定、動かないときの確認、会社のメールでの注意を説明します。">
+<meta name="twitter:title" content="Thunderbird の自動転送の設定｜Gmail・スマホへ・全部転送・解除のしかた">
+<meta name="twitter:description" content="Thunderbird でメールを自動転送する設定。サーバー側とフィルターの方法、Gmail・スマホへ転送するときの選び方、届いたメールを全部転送する手順、転送をやめる・解除する方法、動かないときの確認を説明します。">
 <meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/styles.css?v=25">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird の自動転送の設定", "description": "Thunderbird でメールを自動で転送する設定。メールサービス側の転送と、フィルターの「メッセージを転送する」の方法、手で転送するときの形式（本文に含める・添付）の設定、動かないときの確認、会社のメールでの注意を説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/", "datePublished": "2026-11-22", "dateModified": "2026-12-06", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/"}
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird の自動転送の設定", "description": "Thunderbird でメールを自動転送する設定。サーバー側とフィルターの方法、Gmail・スマホへ転送するときの選び方、届いたメールを全部転送する手順、転送をやめる・解除する方法、動かないときの確認を説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/", "datePublished": "2026-11-22", "dateModified": "2026-12-07", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/"}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "AI Mail Auto for Thunderbird", "item": "https://pohoda.jp/ai-mail-auto/"}, {"@type": "ListItem", "position": 3, "name": "Thunderbird を自動化する方法 2026", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jidouka/"}, {"@type": "ListItem", "position": 4, "name": "Thunderbird の自動転送の設定", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-tensou/"}]}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird でメールを自動転送するには？", "acceptedAnswer": {"@type": "Answer", "text": "メールサービス側の転送の設定が確実です。Thunderbird のフィルターで「メッセージを転送する」の動作を使う方法もありますが、Thunderbird が起動して受信しているあいだしか動きません。"}}, {"@type": "Question", "name": "Thunderbird で転送するとき、元のメールを本文に入れるか添付にするかは、どこで設定しますか？", "acceptedAnswer": {"@type": "Answer", "text": "「設定」の「編集」にある「転送元のメッセージを:」で、「メール本文に含める」か「ファイルとして添付」を選びます。はじめは「メール本文に含める」です。1通だけ変えるときは、「メッセージ」メニューの「形式を指定して転送」から選びます。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird でメールを自動転送するには？", "acceptedAnswer": {"@type": "Answer", "text": "メールサービス側の転送の設定が確実です。Thunderbird のフィルターで「メッセージを転送する」の動作を使う方法もありますが、Thunderbird が起動して受信しているあいだしか動きません。"}}, {"@type": "Question", "name": "Thunderbird で転送するとき、元のメールを本文に入れるか添付にするかは、どこで設定しますか？", "acceptedAnswer": {"@type": "Answer", "text": "「設定」の「編集」にある「転送元のメッセージを:」で、「メール本文に含める」か「ファイルとして添付」を選びます。はじめは「メール本文に含める」です。1通だけ変えるときは、「メッセージ」メニューの「形式を指定して転送」から選びます。"}}, {"@type": "Question", "name": "Thunderbird で Gmail やスマホに自動転送できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。メールサービス側の転送なら、Thunderbird を閉じていても届きます。Thunderbird のフィルターで転送する方法は、Thunderbird が起動して受信しているあいだだけ動きます。スマホで読むのが目的なら、転送ではなく、同じアカウントを IMAP でスマホにも入れる方法もあります。"}}, {"@type": "Question", "name": "届いたメールを全部転送するには？", "acceptedAnswer": {"@type": "Answer", "text": "フィルターで、条件を絞らず全件を対象にして、動作に「メッセージを転送する」を選びます。迷惑メールや個人情報の入ったメールも転送されるので、先に1通だけ試してください。受信箱を1か所に集めたいだけなら、メールサービス側の転送のほうが確実です。"}}, {"@type": "Question", "name": "Thunderbird の転送を止めるには？", "acceptedAnswer": {"@type": "Answer", "text": "フィルターで転送しているなら、「ツール」の「メッセージフィルター」で、そのフィルターを無効にするか削除します。メールサービス側で転送しているなら、Thunderbird では止まらないので、メールサービスの転送の設定を見直します。"}}]}
 </script>
 </head>
 <body>
@@ -61,12 +61,12 @@
       <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">自動転送</span></div>
       <h1>Thunderbird の<wbr>自動転送の設定</h1>
       <p class="jr-lead">届いたメールを、別のアドレスへ自動で転送したい。方法は、メールサービス側の設定か、Thunderbird のフィルターです。違いと、注意点を書きます。</p>
-      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-11-22">2026年11月22日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-06">2026年12月6日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-11-22">2026年11月22日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-07">2026年12月7日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
     </div>
   </header>
   <div class="jr-wrap jr-body">
 <aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>パソコンが止まっていても転送するなら、メールサービス側の転送の設定です。</li><li>Thunderbird のフィルターの転送は、Thunderbird が起動して受信しているあいだだけ動きます。</li><li>会社のメールを社外へ転送してよいかは、規則を先に確かめます。</li></ul></aside>
-<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">方法1　メールサービス側の転送（おすすめ）</a></li><li><a href="#s2">方法2　Thunderbird のフィルターで転送する</a></li><li><a href="#s6">手で転送するときの設定（本文に含める・添付）</a></li><li><a href="#s3">動かないとき</a></li><li><a href="#s4">注意すること</a></li><li><a href="#s5">転送はできませんが</a></li></ol></nav>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">方法1　メールサービス側の転送（おすすめ）</a></li><li><a href="#s2">方法2　Thunderbird のフィルターで転送する</a></li><li><a href="#s6">手で転送するときの設定（本文に含める・添付）</a></li><li><a href="#s7">Gmail・スマホに転送したいとき</a></li><li><a href="#s8">届いたメールを全部転送したいとき</a></li><li><a href="#s9">転送をやめたい・解除したいとき</a></li><li><a href="#s3">動かないとき</a></li><li><a href="#s4">注意すること</a></li><li><a href="#s5">転送はできませんが</a></li></ol></nav>
 
 <p>先に確かめること：会社・学校などのメールを、社外や個人のアドレスへ自動で転送してよいかは、規則で決まっています。禁止されていることが多く、情報漏えいや懲戒の原因になります。システム管理者に確認してから設定してください。</p>
 
@@ -90,7 +90,36 @@
 <tr><th>ファイルとして添付</th><td>元のメールが、1つのファイル（.eml）として添付されます。ヘッダーを含めて元の形のまま渡せるので、迷惑メールや不審なメールを管理者に報告するときに向いています。</td></tr>
 </table>
 <p>1通だけ形式を変えたいときは、メールを選んで「メッセージ」メニューの「形式を指定して転送」から、「メッセージ本文」か「添付ファイル」を選びます。設定は変わりません。</p>
-<p>出典：Thunderbird の設定画面の表示（日本語版の文言）と、初期値（mail.forward_message_mode＝2、メール本文に含める）は、Thunderbird のソースコード（<a href="https://searchfox.org/comm-central/source/mail/app/profile/all-thunderbird.js" rel="noopener">all-thunderbird.js</a>）で確かめました。</p>
+<p>出典：Thunderbird の設定画面の表示（日本語版の文言）と、初期値（mail.forward_message_mode＝2、メール本文に含める）は、Thunderbird のソースコード（<a href="https://searchfox.org/comm-central/source/mail/app/profile/all-thunderbird.js" rel="noopener">all-thunderbird.js</a>）で確かめました。フィルターの画面（「ツール」の「メッセージフィルター」、「新規」、「新着メール受信時」、「手動で実行する」、プロパティ・一致基準・値）は、Mozilla のサポート記事（<a href="https://support.mozilla.org/ja/kb/organize-your-messages-using-filters" rel="noopener">メッセージフィルターを使ってメッセージを整理する</a>）で確かめました。</p>
+
+<h2 id="s7">Gmail・スマホに転送したいとき</h2>
+<p>転送先が Gmail や、スマホのメールアプリで使っているアドレスのときも、方法は同じです。どちらが向くかは、次のとおりです。</p>
+<table class="stack">
+<tr><th>メールサービス側の転送</th><td>サーバーが転送するので、パソコンが止まっていても、Thunderbird を閉じていても届きます。転送先は、サービスの案内に沿って確認が必要なことがあります。</td></tr>
+<tr><th>フィルターの転送</th><td>Thunderbird が起動して新着を受信しているあいだだけ転送します。閉じていると、次に開いて受信するまで転送されません。</td></tr>
+</table>
+<p>外出先のスマホで見たい、が目的なら、転送ではなく、スマホのメールアプリに同じアカウントを IMAP で入れる方法もあります。転送すると、元のメールと転送されたメールが別々になりますが、IMAP なら同じ受信トレイを PC とスマホで見られ、既読もそろいます。手順は<a href="/ai-mail-auto/articles/thunderbird-iphone-doki/">Thunderbird と iPhone でメールを同期する方法</a>に書きました。</p>
+<p>転送したメールが、転送先で迷惑メールとして扱われたり、届かなかったりすることがあります。転送すると、元の送り主とは別のサーバーから送られる形になるため、受け取る側の判定（送信元の認証など）で不審と見られることがあるためです。届かないときは、転送先の迷惑メールのフォルダーを見てください。</p>
+
+<h2 id="s8">届いたメールを全部転送したいとき</h2>
+<p>特定の差出人ではなく、届いたメールを全部転送したいときは、フィルターで、条件を絞らずに全件を対象にします。</p>
+<ol>
+<li>メニュー（≡）の「ツール」の「メッセージフィルター」を開き、「新規」を押します。</li>
+<li>「フィルター名」に、わかる名前を入れます（例：全部転送）。</li>
+<li>「フィルターを適用するタイミング」は、「新着メール受信時」にチェックを入れ、「手動で実行する」は外します。</li>
+<li>条件（プロパティ・一致基準・値）の欄で、特定の差出人や件名を指定せず、全件が対象になる設定にします。全件を対象にする項目の名前は、版によって表示が違うことがあるので、画面の表示に従ってください。</li>
+<li>動作に「メッセージを転送する」を選び、転送先のアドレスを入れて、「OK」で閉じます。</li>
+<li>先に、自分の別のアドレスなどへ、1通だけ試します。</li>
+</ol>
+<p>全件を対象にすると、迷惑メールや、お客様の個人情報が入ったメールも転送されます。「注意すること」も読んでください。受信箱が1つの場所に全部集まればよいだけなら、メールサービス側の転送の設定のほうが、確実です。</p>
+
+<h2 id="s9">転送をやめたい・解除したいとき</h2>
+<p>転送している場所は、2か所のどちらかです。両方に設定していると、2通ずつ届くことがあります。</p>
+<ul>
+<li><strong>Thunderbird のフィルターで転送しているとき</strong>：メニュー（≡）の「ツール」の「メッセージフィルター」を開き、上のほうで、そのメールアカウントを選びます。一覧から、転送のフィルターを探し、無効にするか、削除します（ボタンやチェックの表示は、版によって違うことがあります）。ひとまず止めたいだけなら、無効にしておくと、あとで戻せます。</li>
+<li><strong>メールサービス側で転送しているとき</strong>：Thunderbird では止まりません。メールサービスの設定画面で、転送の設定を見直します。設定の場所は、サービスごとに違うので、そのサービスの案内で確かめてください。</li>
+</ul>
+<p>どこで転送しているか、わからないときは、転送先に届いたメールの送り主を見ます。元のメールの送り主のまま届いているなら、サーバー側のことが多く、自分のアドレスや、メールサービスの名前で届いているなら、Thunderbird のフィルターのことが多いです。</p>
 
 <h2 id="s3">動かないとき</h2>
 <ul>
