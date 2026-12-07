@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Thunderbird を自動化する方法 2026｜振り分け・返信・転送・受信・起動・AI</title>
-<meta name="description" content="Thunderbird で自動にできることの一覧と、設定の場所。自動振り分け・自動返信・自動転送・自動受信・Windows の自動起動・AI の分類と下書きを、標準の機能とアドオンに分けて整理します。">
+<title>Thunderbird を自動化する方法 2026｜フィルターの設定手順・振り分け・返信・転送</title>
+<meta name="description" content="Thunderbird で自動にできることの一覧と設定の場所。メッセージフィルターの作り方（手順つき）、迷惑メールの自動振り分け、フィルターを別のパソコンに移す方法、自動返信・転送・受信・起動、AI の分類と下書きを整理します。">
 <meta name="author" content="杉本 啓輔">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-jidouka/">
@@ -14,22 +14,22 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pohoda">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:title" content="Thunderbird を自動化する方法 2026｜振り分け・返信・転送・受信・起動・AI">
-<meta property="og:description" content="Thunderbird で自動にできることの一覧と、設定の場所。自動振り分け・自動返信・自動転送・自動受信・Windows の自動起動・AI の分類と下書きを、標準の機能とアドオンに分けて整理します。">
+<meta property="og:title" content="Thunderbird を自動化する方法 2026｜フィルターの設定手順・振り分け・返信・転送">
+<meta property="og:description" content="Thunderbird で自動にできることの一覧と設定の場所。メッセージフィルターの作り方（手順つき）、迷惑メールの自動振り分け、フィルターを別のパソコンに移す方法、自動返信・転送・受信・起動、AI の分類と下書きを整理します。">
 <meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/thunderbird-jidouka/">
 <meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Thunderbird を自動化する方法 2026｜振り分け・返信・転送・受信・起動・AI">
-<meta name="twitter:description" content="Thunderbird で自動にできることの一覧と、設定の場所。自動振り分け・自動返信・自動転送・自動受信・Windows の自動起動・AI の分類と下書きを、標準の機能とアドオンに分けて整理します。">
+<meta name="twitter:title" content="Thunderbird を自動化する方法 2026｜フィルターの設定手順・振り分け・返信・転送">
+<meta name="twitter:description" content="Thunderbird で自動にできることの一覧と設定の場所。メッセージフィルターの作り方（手順つき）、迷惑メールの自動振り分け、フィルターを別のパソコンに移す方法、自動返信・転送・受信・起動、AI の分類と下書きを整理します。">
 <meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/styles.css?v=25">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird を自動化する方法 2026", "description": "Thunderbird で自動にできることの一覧と、設定の場所。自動振り分け・自動返信・自動転送・自動受信・Windows の自動起動・AI の分類と下書きを、標準の機能とアドオンに分けて整理します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jidouka/", "datePublished": "2026-11-22", "dateModified": "2026-11-22", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jidouka/"}
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird を自動化する方法 2026", "description": "Thunderbird で自動にできることの一覧と設定の場所。メッセージフィルターの作り方（手順つき）、迷惑メールの自動振り分け、フィルターを別のパソコンに移す方法、自動返信・転送・受信・起動、AI の分類と下書きを整理します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jidouka/", "datePublished": "2026-11-22", "dateModified": "2026-12-07", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jidouka/"}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "AI Mail Auto for Thunderbird", "item": "https://pohoda.jp/ai-mail-auto/"}, {"@type": "ListItem", "position": 3, "name": "Thunderbird を自動化する方法 2026", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jidouka/"}]}
@@ -61,12 +61,12 @@
       <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">Thunderbird の自動化</span></div>
       <h1>Thunderbird を<wbr>自動化する方法 2026</h1>
       <p class="jr-lead">Thunderbird で、手作業を減らしたい。自動にできること・できないこと、それぞれの設定の場所を、一覧にしました。標準の機能で足りるものは、無料で設定できます。</p>
-      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-11-22">2026年11月22日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-11-22">2026年11月22日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-07">2026年12月7日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
     </div>
   </header>
   <div class="jr-wrap jr-body">
 <aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>振り分け・転送・受信の間隔は、Thunderbird の標準の機能で自動にできます。</li><li>「不在」の自動返信は、Thunderbird に専用の機能がありません。メールサービス側の設定か、フィルターで作ります。</li><li>AI の分類と下書きは、アドオンで足せます。選ぶときは、自動で送信しないものかを確かめてください。</li></ul></aside>
-<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">自動にできること一覧</a></li><li><a href="#s2">自動振り分け</a></li><li><a href="#s3">自動返信（不在・休暇）</a></li><li><a href="#s4">自動転送</a></li><li><a href="#s5">自動受信</a></li><li><a href="#s6">自動起動</a></li><li><a href="#s7">AI で自動にする</a></li><li><a href="#s8">自動で「送る」のは、慎重に</a></li><li><a href="#s9">AI の下書きは、下書きまで（AI Mail Auto for Thunderbird）</a></li></ol></nav>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">自動にできること一覧</a></li><li><a href="#s2">自動振り分け（メッセージフィルターの設定手順）</a></li><li><a href="#s3">自動返信（不在・休暇）</a></li><li><a href="#s4">自動転送</a></li><li><a href="#s5">自動受信</a></li><li><a href="#s6">自動起動</a></li><li><a href="#s7">AI で自動にする</a></li><li><a href="#s8">自動で「送る」のは、慎重に</a></li><li><a href="#s9">AI の下書きは、下書きまで（AI Mail Auto for Thunderbird）</a></li></ol></nav>
 
 <h2 id="s1">自動にできること一覧</h2>
 <table><thead><tr><th>やりたいこと</th><th>方法</th><th>設定の場所</th></tr></thead><tbody>
@@ -80,8 +80,35 @@
 </tbody></table>
 <p>メニューやボタンの名前は、Thunderbird 128 以降の日本語の画面を目安にしています。版や設定で、表示が少し違うことがあります。</p>
 
-<h2 id="s2">自動振り分け</h2>
-<p>Thunderbird のメッセージフィルターで、差出人・件名・宛先などの条件に合うメールを、フォルダーへ移す、タグを付ける、既読にする、といった動作を自動で行えます。動かないときの確認は、<a href="/ai-mail-auto/articles/thunderbird-jido-furiwake/">自動振り分けができない・されないとき</a>に書きました。</p>
+<h2 id="s2">自動振り分け（メッセージフィルターの設定手順）</h2>
+<p>Thunderbird のメッセージフィルターで、差出人・件名・宛先などの条件に合うメールを、フォルダーへ移す、タグを付ける、既読にする、といった動作を自動で行えます。フィルターは、アカウントごとに持ちます。例として、特定の差出人のメールを、フォルダーへ自動で移す手順です。画面の表示は、版によって違うことがあります。</p>
+<ol>
+<li>先に、移し先のフォルダーを作っておきます。</li>
+<li>メニュー（≡）の「ツール」の「メッセージフィルター」を開きます。</li>
+<li>上のほうで、フィルターを作るメールアカウントを選び、「新規」を押します。</li>
+<li>「フィルター名」に、わかる名前を入れます（例：○○社のメール）。</li>
+<li>「フィルターを適用するタイミング」で、「新着メール受信時」にチェックを入れます（はじめから入っています）。「手動で実行する」も、はじめからチェックが入っています。</li>
+<li>条件を決めます。「プロパティ」で「差出人」や「件名」を、「一致基準」で「次を含む」などを選び、「値」にアドレスや言葉を入れます。条件を足すときは、右端の「+」を押します。</li>
+<li>動作で、メッセージをフォルダーへ移す動作を選び、移し先のフォルダーを選びます。</li>
+<li>「OK」で閉じます。</li>
+<li>いまあるメールにも使いたいときは、「メッセージフィルター」の画面で、そのフィルターを選んで「今すぐ実行」を押します。新しく届くメールには、自動で働きます。</li>
+</ol>
+<p>メールを選んで、差出人のアドレスを右クリックし、「フィルターを作成」を選ぶと、差出人の条件が入った状態で、フィルターの設定を始められます。</p>
+<p>フィルターは、一覧の並びの順に実行されます。受信箱の新着メールが対象で、動かないときは、順番や、実行するタイミングの設定を確かめます。くわしくは、<a href="/ai-mail-auto/articles/thunderbird-jido-furiwake/">自動振り分けができない・されないとき</a>に書きました。</p>
+
+<h3 id="s2a">迷惑メールを自動で振り分けたいとき</h3>
+<p>迷惑メールは、フィルターで1つずつ条件を作るより、Thunderbird の迷惑メール用の機能を使うのが、公式の案内でも勧められています。迷惑メールのフィルターは、はじめから有効で、あなたが「迷惑メール」のマークを付けたメールから学習して、迷惑メールのフォルダーへ移します。</p>
+<ul>
+<li><strong>共通の設定</strong>：メニュー（≡）の「設定」の「プライバシーとセキュリティ」を下へ進むと、「迷惑メール」の項目があります。</li>
+<li><strong>アカウントごとの設定</strong>：メニュー（≡）の「アカウント設定」で、そのメールアドレスの下の「迷惑メール」です。学習を止めるときや、迷惑メールにしない相手の指定（アドレス帳）もここです。</li>
+<li><strong>学習のさせ方</strong>：迷惑メールには、削除する前に迷惑マークを付けます（削除するだけでは学習しません）。誤って迷惑メールになった大事なメールには、「迷惑メールでない」の印を付けます。どちらも続けるほど、精度が上がります。</li>
+</ul>
+<p>なお、Thunderbird 145 以降では、表示が「Junk」から「Spam」に変わっています。</p>
+
+<h3 id="s2b">フィルターを別のパソコンに移したいとき</h3>
+<p>フィルターの設定は、Thunderbird のプロファイル（設定やメールを入れた、パソコン内のフォルダー）に保存されています。別のパソコンへ移すときは、まず、プロファイルのフォルダーの場所を確かめます。メニュー（≡）の「ヘルプ」の「トラブルシューティング情報」を開き、「アプリケーション基本情報」の「プロファイルフォルダー」の行にある、フォルダーを開くボタンを押します。</p>
+<p>フィルターは、アカウントごとのフォルダーの中の <code>msgFilterRules.dat</code> というファイルに保存されるのが一般的です（このファイル名は、公式のサポート記事では確かめられていません。IMAP のアカウントは、プロファイル内の ImapMail の、サーバー名のフォルダーにあることが多いです）。Thunderbird を終了してから、移す先のパソコンの、同じアカウントのフォルダーへコピーします。先に、元のファイルのコピーを取っておくと、失敗しても戻せます。</p>
+<p>うまくいかないときは、<a href="/ai-mail-auto/articles/thunderbird-jido-furiwake/">自動振り分けができない・されないとき</a>の確認を見てください。</p>
 
 <h2 id="s3">自動返信（不在・休暇）</h2>
 <p>Thunderbird には、不在用の専用の機能がありません。パソコンの電源が切れていても返信できるのは、メールサービス側の自動応答の設定です。Thunderbird のフィルターでも作れますが、Thunderbird が起動して受信しているあいだしか動きません。注意点と作り方は、<a href="/ai-mail-auto/articles/thunderbird-jido-henshin/">自動返信（不在・休暇）の設定</a>に。</p>
@@ -104,6 +131,8 @@
 <h2 id="s9">AI の下書きは、下書きまで（AI Mail Auto for Thunderbird）</h2>
 <p><a href="/ai-mail-auto/?from=thunderbird-jidouka">AI Mail Auto for Thunderbird</a> は、自分が To に入っていて返信が必要なメールに、AI が下書きを作って「下書き」フォルダーに入れる Thunderbird のアドオンです。AI Mail Auto for Thunderbird は、下書きまでを作るアドオンで、メールを自動では送りません。送るのは、必ずご自分です。日本語の本文検索は無料、AI の機能は14日間のお試しのあと月 ¥980（税込）で、API キーは要りません。入れただけでは何も変えません。</p>
 <p>会社で何人かで使うなら、<a href="/ai-mail-auto/business/?from=thunderbird-jidouka">会社向けの契約</a>もあります。1人 月 ¥980（税込）・2人からで、請求書払い（銀行振込）もできます。管理者は会社のドメインを登録するだけで、社員はそれぞれ自分で入れて使い始められます。</p>
+
+<p>出典：フィルターの画面の名前と手順は、Mozilla のサポート記事「<a href="https://support.mozilla.org/ja/kb/organize-your-messages-using-filters" rel="noopener">メッセージフィルターを使ってメッセージを整理する</a>」、迷惑メールの設定の場所は「<a href="https://support.mozilla.org/ja/kb/thunderbird-and-junk-spam-messages" rel="noopener">Thunderbird と迷惑メール</a>」、プロファイルフォルダーの開き方は「<a href="https://support.mozilla.org/ja/kb/profiles-where-thunderbird-stores-user-data" rel="noopener">プロファイル - Thunderbird がユーザーデータを保存する場所</a>」で確かめました。</p>
 
 <aside class="jr-author" id="author" aria-label="この記事を書いた人">
   <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
