@@ -35,6 +35,7 @@ SHEET = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><title>AI
 <tr><th>メールの中身</th><td>AI を使うときだけ、本文の先頭などを送る</td><td>パソコンの外へ出さない</td><td>会社の外へ出さない</td></tr>
 <tr><th>料金</th><td>1人 月980円（税込）・会社は2人から</td><td>1人3万円（税抜・買い切り）</td><td>ライセンス20万円〜＋設定10万円（税抜・買い切り）。Mac の代金は別</td></tr>
 <tr><th>用意するもの</th><td>Thunderbird だけ</td><td>メモリ32GB のパソコン</td><td>Mac mini か Mac Studio</td></tr>
+<tr><th>訳す・未読のまとめ・添付を読む</th><td>なし</td><td>あり（設定でオン）</td><td>あり（設定でオン）</td></tr>
 <tr><th>買う前に試す</th><td>14日間お試し（請求なし）</td><td>14日間お試し（カード不要）・無料の動作チェック</td><td>メールでご相談</td></tr>
 </tbody></table>
 <div class="grid" style="margin-top:5mm">
