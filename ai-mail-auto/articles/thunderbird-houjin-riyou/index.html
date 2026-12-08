@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thunderbird を会社で使う（法人利用）｜費用・ESR・Exchange・全部の PC への一括設定</title>
+<meta name="description" content="Thunderbird を会社で使うときに決めることを、Mozilla の公開情報で確かめてまとめました。費用とライセンス、通常版と ESR の選び方、Exchange への対応（145 以降）、policies.json とグループポリシーで全部の PC に同じ設定を配る方法、よく使うポリシーの例です。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-houjin-riyou/">
+<link rel="alternate" hreflang="ja" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-houjin-riyou/">
+<link rel="alternate" hreflang="x-default" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-houjin-riyou/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Thunderbird を会社で使う（法人利用）｜費用・ESR・Exchange・全部の PC への一括設定">
+<meta property="og:description" content="Thunderbird を会社で使うときに決めることを、Mozilla の公開情報で確かめてまとめました。費用とライセンス、通常版と ESR の選び方、Exchange への対応（145 以降）、policies.json とグループポリシーで全部の PC に同じ設定を配る方法、よく使うポリシーの例です。">
+<meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/thunderbird-houjin-riyou/">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thunderbird を会社で使う（法人利用）｜費用・ESR・Exchange・全部の PC への一括設定">
+<meta name="twitter:description" content="Thunderbird を会社で使うときに決めることを、Mozilla の公開情報で確かめてまとめました。費用とライセンス、通常版と ESR の選び方、Exchange への対応（145 以降）、policies.json とグループポリシーで全部の PC に同じ設定を配る方法、よく使うポリシーの例です。">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=25">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird を会社で使う（法人利用）｜費用・ESR・Exchange・全部の PC への一括設定", "description": "Thunderbird を会社で使うときに決めることを、Mozilla の公開情報で確かめてまとめました。費用とライセンス、通常版と ESR の選び方、Exchange への対応（145 以降）、policies.json とグループポリシーで全部の PC に同じ設定を配る方法、よく使うポリシーの例です。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-houjin-riyou/", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-houjin-riyou/"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "AI Mail Auto for Thunderbird", "item": "https://pohoda.jp/ai-mail-auto/"}, {"@type": "ListItem", "position": 3, "name": "Thunderbird を会社で使う（法人利用）｜費用・ESR・Exchange・全部の PC への一括設定", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-houjin-riyou/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird は会社で無料で使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えます。Thunderbird は無料でダウンロードでき、使う人数に応じたライセンス料はありません。ソースコードは Mozilla Public License 2.0 で公開されています。Mozilla の FAQ では、この許諾の義務（ソースコードを示すことなど）は、改変したものを組織の外へ配布するときにかかるものとして説明されています。"}}, {"@type": "Question", "name": "会社で使うなら、通常版と ESR のどちらがよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "全部の PC で版をそろえ、手順書を長く使いたいなら ESR（延長サポート版）が向きます。大きな版が変わる回数が少ないためです。新しい機能を早く使いたいなら通常版です。2026年12月9日時点で、通常版は 162、ESR は 153 です。"}}, {"@type": "Question", "name": "Thunderbird は Exchange のメールに対応していますか？", "acceptedAnswer": {"@type": "Answer", "text": "Thunderbird 145 のリリースノートに、Exchange Web Services（EWS）経由での Microsoft Exchange への対応が載っています。ESR では 153 から使えます。ESR 140 以前では使えません。対応している範囲は版で変わるので、使う版のリリースノートで確かめてください。"}}, {"@type": "Question", "name": "全部の PC に同じ設定をまとめて配れますか？", "acceptedAnswer": {"@type": "Answer", "text": "配れます。policies.json というファイルを Thunderbird のインストール先の distribution フォルダに置くか、Windows ならグループポリシー（ADMX）、Mac なら構成プロファイルで配ります。アドオンを強制的に入れる・入れさせない、更新を決めた版で止める、などが決められます。"}}]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人向けサービス</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="/ai-mail-auto/">AI Mail Auto</a>
+  </div>
+</header>
+
+<main class="marketing jr aima">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/ai-mail-auto/">AI Mail Auto</a></li><li>会社で使う</li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">会社で使う</span></div>
+      <h1>Thunderbird を<wbr>会社で使う（法人利用）<wbr>｜費用・ESR・Exchange・<wbr>一括設定</h1>
+      <p class="jr-lead">Thunderbird は、会社でも無料で使えるメールソフトです。会社で入れるときに決めることは、どの版を使うか（通常版か ESR か）、Exchange のメールをつなぐか、全部の PC に同じ設定をどう配るか、の3つです。Mozilla が公開している情報を確かめながら、順にまとめました。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-09">2026年12月9日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>費用：Thunderbird は無料で、人数に応じたライセンス料はかかりません（Mozilla Public License 2.0）。</li><li>版：全部の PC で版をそろえるなら ESR（延長サポート版）。2026年12月9日時点で、通常版は 162、ESR は 153 です。</li><li>Exchange：145 から Exchange Web Services（EWS）経由でつなげます。ESR では 153 からです。</li><li>一括設定：policies.json・グループポリシー・Mac の構成プロファイルで、アドオンや更新を会社として決められます。</li></ul></aside>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">費用とライセンス</a></li><li><a href="#s2">通常版と ESR の選び方</a></li><li><a href="#s3">Exchange のメールをつなぐ</a></li><li><a href="#s4">全部の PC に同じ設定を配る</a></li><li><a href="#s5">会社として決めておくこと</a></li><li><a href="#s6">誤送信の確認と AI の下書きを会社で使う</a></li><li><a href="#s7">出典</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
+
+<h2 id="s1">費用とライセンス</h2>
+<p>Thunderbird は <a href="https://www.thunderbird.net/ja/" rel="noopener">thunderbird.net</a> から無料でダウンロードできます。使う人数や PC の台数に応じたライセンス料はありません。</p>
+<p>ソースコードは Mozilla Public License 2.0（MPL 2.0）で公開されています。<a href="https://www.mozilla.org/en-US/MPL/2.0/FAQ/" rel="noopener">Mozilla の MPL 2.0 FAQ</a> では、ソースコードを示すなどの義務は、改変したプログラムを組織の外へ配布するときにかかるものとして説明されています。社内で使うだけで改変も配布もしない場合に、気にすることはほとんどありません。自社で改変して配る場合や、判断に迷う場合は、FAQ と許諾の本文を確かめてください。</p>
+<p>お金がかかるのは、Thunderbird の外の部分です。メールサーバー（レンタルサーバーや Microsoft 365 など）、社内での設定や問い合わせ対応の手間、必要なら有料のアドオンです。</p>
+
+<h2 id="s2">通常版と ESR の選び方</h2>
+<p>Thunderbird には、新しい機能が早く入る通常版と、大きな版が変わる回数が少ない ESR（Extended Support Release・延長サポート版）があります。Mozilla が公開している版の情報（product-details）では、2026年12月9日時点で、通常版は 162.0、ESR は 153.9.0 です。会社向けの設定の資料も、ESR 128・140・153 の系列ごとに用意されています。</p>
+<table class="stack">
+<tr><th>通常版が向く会社</th><td>少人数で、新しい機能（Exchange への対応の追加など）を早く使いたい。版がばらばらでも困らない。</td></tr>
+<tr><th>ESR が向く会社</th><td>PC が多く、全部の PC で版をそろえたい。社内の手順書や画面の説明を、長く使い回したい。</td></tr>
+</table>
+<p>どちらを選んでも、セキュリティの修正は小さな版で届きます。更新を止めたままにするのは避け、後で説明する AppUpdatePin のように「大きな版だけ止める」設定を使います。</p>
+
+<h2 id="s3">Exchange のメールをつなぐ</h2>
+<p><a href="https://www.thunderbird.net/en-US/thunderbird/145.0/releasenotes/" rel="noopener">Thunderbird 145 のリリースノート</a>に、Exchange Web Services（EWS）経由での Microsoft Exchange への対応と、EWS のアカウントを手で設定する機能が載っています。それより前は、IMAP・POP でつなぐか、アドオンを使う必要がありました。</p>
+<ul>
+<li>通常版なら 145 以降、ESR なら 153 以降で使えます。ESR 140 では使えません。</li>
+<li>カレンダーや連絡先まで同じように使えるかは、版によって違います。入れる版のリリースノートで確かめてから、社内に案内してください。</li>
+<li>サーバー側で EWS を使えないようにしている会社もあります。つなげないときは、メールサーバーの管理者に確かめます。</li>
+</ul>
+<p>IMAP と POP のどちらでつなぐかは、<a href="/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/">Thunderbird を POP から IMAP に切り替える手順</a>にまとめています。複数の PC やスマホで同じメールを見るなら、IMAP が向きます。</p>
+
+<h2 id="s4">全部の PC に同じ設定を配る</h2>
+<p>Thunderbird には、会社向けの設定の仕組み（エンタープライズ ポリシー）があります。<a href="https://thunderbird.github.io/policy-templates/" rel="noopener">Thunderbird の公式のポリシーの資料</a>によると、配り方は3つです。</p>
+<table class="stack">
+<tr><th>policies.json（Windows）</th><td>thunderbird.exe と同じフォルダに distribution というフォルダを作り、その中に置く。</td></tr>
+<tr><th>policies.json（Mac）</th><td>Thunderbird.app/Contents/Resources/distribution に置く。</td></tr>
+<tr><th>policies.json（Linux）</th><td>インストール先の thunderbird/distribution に置く。全体に効かせるなら /etc/thunderbird/policies にも置ける。</td></tr>
+<tr><th>グループポリシー（Windows）</th><td>thunderbird.admx と、Mozilla の mozilla.admx の両方を入れて使う。</td></tr>
+<tr><th>構成プロファイル（Mac）</th><td>org.mozilla.thunderbird.plist を使う。</td></tr>
+</table>
+<p>会社でよく使うポリシーは次のとおりです（名前は資料のとおり）。</p>
+<table class="stack">
+<tr><th>AppUpdatePin</th><td>決めた版より先へ更新しない。「153.」のように書くと、153 の小さな更新は入り、154 以上には上がらない。</td></tr>
+<tr><th>DisableAppUpdate</th><td>Thunderbird の更新を止める。止めたら、社内で更新を配る仕組みが要る。</td></tr>
+<tr><th>ExtensionSettings</th><td>アドオンを決める。全部のアドオンを入れられなくする（blocked）、決めたアドオンを強制的に入れて外せなくする（force_installed）、入れるが無効にはできる（normal_installed）など。</td></tr>
+<tr><th>DisableTelemetry</th><td>利用状況のデータ（テレメトリー）を送らない。資料には、Mozilla は無効にしないことを勧めている、とも書かれている。</td></tr>
+<tr><th>Preferences</th><td>個々の設定の値を決める。</td></tr>
+</table>
+<p>たとえば「153 の系列にとどめ、アドオンは決めた1つだけ強制的に入れ、ほかは入れさせない」なら、policies.json は次の形です（アドオンの ID と URL は、入れるものに置き換えます。ID は、そのアドオンを入れてから about:support の「拡張機能」で見られます）。</p>
+<pre><code>{
+  "policies": {
+    "AppUpdatePin": "153.",
+    "ExtensionSettings": {
+      "*": { "installation_mode": "blocked" },
+      "アドオンのID": {
+        "installation_mode": "force_installed",
+        "install_url": "アドオンの .xpi の URL"
+      }
+    }
+  }
+}</code></pre>
+<p>"*" を blocked にすると、Thunderbird を起動したときに、許可していないアドオンは外されます。すでに使っているアドオンがあるなら、先に一覧を作り、許可するものを ExtensionSettings に書いてから配ってください。全部の PC へ配る前に、1台で Thunderbird を起動して、アドオンの一覧と更新の設定が思ったとおりになっているかを確かめてください。</p>
+
+<h2 id="s5">会社として決めておくこと</h2>
+<p>入れる前に次の6つを決めておくと、あとで PC ごとに設定がばらばらになりません。</p>
+<ol>
+<li>版：通常版か ESR か。ESR なら、どの系列（いまは 153）にとどめるか。</li>
+<li>つなぎ方：IMAP・POP・Exchange（EWS）のどれか。サーバー名とポート番号を手順書に書く。</li>
+<li>アドオン：許可するものの一覧。許可していないものを入れさせないか。</li>
+<li>保存：メールが PC の中にだけある（POP）なら、プロファイルのフォルダのバックアップをどうするか。</li>
+<li>誤送信：送る前の確認を、全員に使ってもらうか。本体でできることは<a href="/ai-mail-auto/articles/thunderbird-gososhin-boshi/">Thunderbird の誤送信を防ぐ設定とアドオン</a>にまとめています。</li>
+<li>外部の AI：メールの中身を外部の AI に送ってよいか。社内の規則に照らして決めます。</li>
+</ol>
+
+<h2 id="s6">誤送信の確認と AI の下書きを会社で使う</h2>
+<p>私たちが作っている <a href="/ai-mail-auto/business/?from=thunderbird-houjin-riyou">AI Mail Auto の会社向けの契約</a>は、Thunderbird（128 以降）に、送る前の確認と、返信が必要なメールへの AI の下書きを足すアドオンです。送る前の確認は、過去のやり取りと照らして、宛名と宛先の食い違いなどを送る前に止めます。PC の中だけで動き、AI は使いません。</p>
+<ul>
+<li>送る前の確認や AI を使うかを会社として決めると、社員の画面では変えられなくなります。</li>
+<li>1人 月 ¥980（税込）・2人から。最初の14日間は請求せず、請求書払い（銀行振込）もできます。</li>
+<li>この記事の policies.json で、全部の PC にまとめて入れられます。手順は<a href="/ai-mail-auto/guide/kaisha/">会社でまとめて入れる手順</a>に載せています。</li>
+</ul>
+<p>メールの中身を外部の AI に送れない会社には、AI がパソコンの中で動く <a href="/ai-mail-auto/pc/?from=thunderbird-houjin-riyou">for PC</a> と、社内に置く Mac の中で動く<a href="/ai-mail-auto/local/?from=thunderbird-houjin-riyou">社内サーバー</a>の形もあります。</p>
+
+<h2 id="s7">出典</h2>
+<ul>
+<li><a href="https://product-details.mozilla.org/1.0/thunderbird_versions.json" rel="noopener">Thunderbird の版の情報（product-details.mozilla.org）</a>（通常版 162.0・ESR 153.9.0。2026年12月9日に確認）</li>
+<li><a href="https://thunderbird.github.io/policy-templates/" rel="noopener">Enterprise policy descriptions and templates for Thunderbird</a>（policies.json の置き場所・ADMX・構成プロファイル・各ポリシーの説明。ESR 153 の資料で2026年12月9日に確認）</li>
+<li><a href="https://www.thunderbird.net/en-US/thunderbird/145.0/releasenotes/" rel="noopener">Thunderbird 145.0 Release Notes</a>（Exchange Web Services 経由の Microsoft Exchange への対応。2026年12月9日に確認）</li>
+<li><a href="https://www.mozilla.org/en-US/MPL/2.0/FAQ/" rel="noopener">MPL 2.0 FAQ｜Mozilla</a>（配布するときの義務。2026年12月9日に確認）</li>
+</ul>
+<p class="jr-note">ライセンスについての説明は一般的な内容で、法律の助言ではありません。改変や配布をする場合は、許諾の本文を確かめてください。</p>
+
+<h2 id="s8">よくある質問</h2>
+<div class="faq">
+<details><summary>Thunderbird は会社で無料で使えますか？</summary><p>使えます。Thunderbird は無料でダウンロードでき、使う人数に応じたライセンス料はありません。ソースコードは Mozilla Public License 2.0 で公開されています。Mozilla の FAQ では、この許諾の義務（ソースコードを示すことなど）は、改変したものを組織の外へ配布するときにかかるものとして説明されています。</p></details>
+<details><summary>会社で使うなら、通常版と ESR のどちらがよいですか？</summary><p>全部の PC で版をそろえ、手順書を長く使いたいなら ESR（延長サポート版）が向きます。大きな版が変わる回数が少ないためです。新しい機能を早く使いたいなら通常版です。2026年12月9日時点で、通常版は 162、ESR は 153 です。</p></details>
+<details><summary>Thunderbird は Exchange のメールに対応していますか？</summary><p>Thunderbird 145 のリリースノートに、Exchange Web Services（EWS）経由での Microsoft Exchange への対応が載っています。ESR では 153 から使えます。ESR 140 以前では使えません。対応している範囲は版で変わるので、使う版のリリースノートで確かめてください。</p></details>
+<details><summary>全部の PC に同じ設定をまとめて配れますか？</summary><p>配れます。policies.json というファイルを Thunderbird のインストール先の distribution フォルダに置くか、Windows ならグループポリシー（ADMX）、Mac なら構成プロファイルで配ります。アドオンを強制的に入れる・入れさせない、更新を決めた版で止める、などが決められます。</p></details>
+</div>
+
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>自分たちのアプリとウェブサービスを設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する記事"><h2 class="jr-h2">関連する記事</h2><div class="jr-rel"><a href="/ai-mail-auto/articles/thunderbird-gososhin-boshi/"><small>誤送信防止</small><b>Thunderbird の誤送信を防ぐ設定とアドオン 2026</b></a><a href="/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/"><small>POP と IMAP</small><b>Thunderbird を POP から IMAP に切り替える手順</b></a><a href="/ai-mail-auto/articles/thunderbird-addon-osusume-2026/"><small>アドオン</small><b>Thunderbird のおすすめアドオン 2026</b></a></div></nav>
+<p class="jr-back"><a href="/ai-mail-auto/">← AI Mail Auto for Thunderbird へ</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">iPhone アプリ開発</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+(function(){try{
+var M={"chatgpt.com":"ai-chatgpt","chat.openai.com":"ai-chatgpt","perplexity.ai":"ai-perplexity","claude.ai":"ai-claude","copilot.microsoft.com":"ai-copilot","gemini.google.com":"ai-gemini"};
+var h="";try{h=new URL(document.referrer).hostname.toLowerCase().replace(/^www\./,"");}catch(e){}
+var q=(new URLSearchParams(location.search).get("utm_source")||"").toLowerCase().replace(/^www\./,"");
+var v=Object.prototype.hasOwnProperty.call(M,h)?M[h]:(Object.prototype.hasOwnProperty.call(M,q)?M[q]:"");
+if(!/^[A-Za-z0-9-]{1,32}$/.test(v))return;
+document.querySelectorAll("a[href],form[action]").forEach(function(el){
+var k=el.tagName==="FORM"?"action":"href",u;
+try{u=new URL(el.getAttribute(k),location.href);}catch(e){return;}
+var ok=(u.origin==="https://mail-ai.pohoda.jp"&&(u.pathname==="/download"||u.pathname==="/checkout"))||(u.origin===location.origin&&u.pathname==="/ai-mail-auto/");
+if(!ok)return;
+u.searchParams.set("from",v);el.setAttribute(k,u.toString());});
+}catch(e){}})();
+</script>
+</body>
+</html>
