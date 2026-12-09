@@ -1113,19 +1113,15 @@ p, .lead, li, .desc, figcaption { text-wrap: pretty; }
 .home a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 8px; }
 .marketing.home .wrap, .home ~ .site-footer .wrap { max-width: 1240px; }
 
-/* ヘッダー: 絵の上では透明、スクロールすると白に戻る（未対応のブラウザは最初から白） */
+/* ヘッダー: 絵の上では透明、スクロールすると白に戻る */
 .site-header:has(+ .home) .wrap { max-width: 1240px; height: 76px; }
 .site-header:has(+ .home) .nav { gap: 30px; font-size: 14px; }
-.site-header:has(+ .home) .nav a, .site-header:has(+ .home) .brand { color: var(--t-ink); }
-.site-header:has(+ .home) .brand img { filter: invert(var(--t-inv)); }
-.site-header:has(+ .home) .nav-cta { background: var(--t-ink); color: var(--t-bg); }
-@property --t-ink { syntax: '<color>'; inherits: true; initial-value: #1c1814; }
-@property --t-inv { syntax: '<number>'; inherits: true; initial-value: 0; }
-@property --t-bg { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
-@supports (animation-timeline: scroll()) {
-  .site-header:has(+ .home) { animation: t-head linear both; animation-timeline: scroll(); animation-range: 0 160px; }
-  @keyframes t-head { from { background: transparent; border-color: transparent; backdrop-filter: none; --t-ink: #eeedea; --t-inv: 1; --t-bg: #1a1918; } }
-}
+.site-header:has(+ .home) .nav a { color: var(--ink); }
+/* 最初の画面の上（.on-hero はページ内の短いスクリプトが付け外し）。JS が無ければ白いヘッダーのまま */
+.site-header.on-hero { background: transparent; border-color: transparent; backdrop-filter: none; }
+.site-header.on-hero .nav a, .site-header.on-hero .brand { color: #eeedea; }
+.site-header.on-hero .brand img { filter: invert(1); }
+.site-header.on-hero .nav-cta { background: #eeedea; color: #1a1918; }
 
 /* 最初の画面 */
 .marketing.home > .t-hero { position: relative; margin-top: calc(-1 * var(--head) - 1px); padding: 0; height: min(88svh, 56.25vw); min-height: 600px; max-height: 1000px; overflow: hidden; background: #1a1918; color: #eeedea; }
