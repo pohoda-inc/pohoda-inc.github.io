@@ -1120,7 +1120,6 @@ p, .lead, li, .desc, figcaption { text-wrap: pretty; }
 /* 最初の画面の上（.on-hero はページ内の短いスクリプトが付け外し）。JS が無ければ白いヘッダーのまま */
 .site-header.on-hero { background: transparent; border-color: transparent; backdrop-filter: none; }
 .site-header.on-hero .nav a, .site-header.on-hero .brand { color: #eeedea; }
-.site-header.on-hero .brand img { filter: invert(1); }
 .site-header.on-hero .nav-cta { background: #eeedea; color: #1a1918; }
 
 /* 最初の画面 */
