@@ -1089,4 +1089,36 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-default.png</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://pohoda.jp/journal/personal-gym-cancel-policy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/personal-gym-doisho-koumoku.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/personal-gym-kaigyou-check-sheet.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/personal-gym-kaisuken-henkin.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/personal-gym-kiyaku-shorui.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/personal-gym-kyuukai-taikai.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/personal-gym-taiken-nagare.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/personal-gym-yoyaku-kanri.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
 </urlset>
