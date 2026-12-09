@@ -65,12 +65,13 @@
       <div class="jr-tags"><a class="jr-app" href="/one-crm.html"><img src="/assets/onecrm-icon.png" alt="" width="22" height="22">One CRM</a><span class="jr-theme">お金と仕事の整理</span><span class="jr-theme is-sheet">印刷用シートつき</span></div>
       <h1>顧客管理表の<wbr>エクセルの<wbr>作り方｜<wbr>列の設計と関数<wbr>（印刷用シートつき）</h1>
       <p class="jr-lead">顧客管理表は、1シートに詰め込むと、すぐに崩れます。顧客シートと履歴シートの2シートに分ける作り方と、最後に会った日・回数・累計・今月を出す関数の例を整理しました。エクセルを開く前に列を決められる設計シートは、A4で無料で配布します。</p>
-      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-10-31">2026年10月31日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-11-07">2026年11月7日</time></dd></div><div><dt>読む目安</dt><dd>約6分</dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-10-31">2026年10月31日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-04">2026年12月4日</time></dd></div><div><dt>読む目安</dt><dd>約6分</dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
     </div>
   </header>
 
   <div class="jr-wrap jr-body">
 <aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><p class="jr-answer"><strong>顧客管理表をエクセルで作るには？</strong><br>1行1顧客の顧客シートと、1行1回の来店・やりとりの履歴シートの2シートに分け、顧客IDでつなぎます。最後に会った日・回数・累計・今月の金額は、MAXIFS・COUNTIF・SUMIF・SUMIFSで出します。</p><ol class="jr-steps"><li>顧客シートと履歴シートの2シートに分ける</li><li>顧客IDを共通の列にして両シートをつなぐ</li><li>最後に会った日・回数・累計・今月を関数で出す</li><li>日付は日付の形式、金額は数字だけで入れる</li></ol><ul><li>顧客管理表は、1行1顧客の「顧客シート」と、1行1回の来店・やりとりの「履歴シート」の2シートに分け、顧客IDでつなぐ。</li><li>最後に会った日・回数・累計・今月の金額は、手入力せずに関数で出す（MAXIFS・COUNTIF・SUMIF・SUMIFS）。</li><li>日付は日付の形式、金額は数字だけ、1セル1情報。来なくなった人は消さず、状況で区別する。</li></ul></aside>
+    <p>関数を組んで表を保つのが手間なら、<a href="/go/6813791048?at=top&amp;from=kokyaku-kanrihyo-excel" rel="nofollow">One CRM（iPhone・iPad・Mac 用アプリ）</a>に会ったことを記録するだけで、最後に会った日・回数・今月の売上・累計が自動で出ます。</p>
 <nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#design">顧客管理表をエクセルで作るときの考え方</a></li><li><a href="#sheet">列設計シート（顧客シートと履歴シート）</a></li><li><a href="#func">関数の入れ方</a></li><li><a href="#tools">エクセルの限界と、アプリへの切り替えどき</a></li><li><a href="#app">エクセルの関数を、書かずに済ませたいとき</a></li></ol></nav>
 
 <h2 id="design">顧客管理表をエクセルで作るときの考え方</h2>
@@ -161,6 +162,11 @@
 <tr><th>エクセルが苦手なこと</th><td>外出先のスマホから、会った直後に1件記録すること。期限や、ご無沙汰の人を、向こうから教えてもらうこと。履歴が増えたあとの動作の重さ。</td></tr>
 </table>
     <p>会った直後の記録がたまりがちになったら、切り替えどきです。いまのエクセルの内容は、CSV に書き出して、アプリに取り込めるものもあります。</p>
+    <p>Excel で「CSV（コンマ区切り）」として保存した顧客の一覧は、<a href="/go/6813791048?at=mid&amp;from=kokyaku-kanrihyo-excel" rel="nofollow">One CRM</a> にそのまま取り込め、1行目の項目名と同じ名前の項目に自動で割り当てられます。</p>
+    <figure class="article-fig">
+      <img src="/assets/screens/onecrm-list.png" alt="One CRM の顧客一覧の画面" width="880" height="1913" loading="lazy">
+      <figcaption>One CRM の顧客の一覧。顧客ごとに、最後に会ってからの日数・回数・累計の金額が並びます。</figcaption>
+    </figure>
 
     <h2 id="app">エクセルの関数を、書かずに済ませたいとき</h2>
     <p>One CRM は、個人事業主・サロンのための顧客管理アプリです。顧客の名前と会ったことを記録すると、最後に会った日・回数・今月の売上・累計が自動で計算されます。この記事で関数を組んだ部分を、アプリが代わりに数えるイメージです。項目も呼び名も、自分で作り替えられます。</p>

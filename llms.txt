@@ -14,6 +14,9 @@
   - 解説：[パーソナルジムの規約と書類｜キャンセル・同意書・返金で決めておくこと](https://pohoda.jp/journal/personal-gym-kiyaku-shorui.html)
   - 解説：[パーソナルジムのキャンセルポリシーの決め方｜当日・無断・遅刻の例文](https://pohoda.jp/journal/personal-gym-cancel-policy.html)
   - 解説：[パーソナルジムの同意書に書く項目｜体験・入会のとき](https://pohoda.jp/journal/personal-gym-doisho-koumoku.html)
+  - テンプレート：[パーソナルトレーニングのカルテ（テンプレート・印刷用）](https://pohoda.jp/journal/personal-training-karte-template.html)
+  - テンプレート：[パーソナルジムのカウンセリングシート（テンプレート）](https://pohoda.jp/journal/personal-gym-counseling-sheet.html)
+  - テンプレート：[回数券の管理表（エクセル・印刷用）](https://pohoda.jp/journal/kaisuken-kanrihyo-template.html)
 - [Keep In Touch（誕生日・連絡のリマインド）](https://pohoda.jp/keep-in-touch.html)：しばらく連絡していない大切な人をリマインドし、誕生日・記念日も知らせる iPhone アプリ。
   - 比較：[誕生日管理アプリの選び方と比較（2026）](https://pohoda.jp/journal/tanjoubi-kanri-app-erabikata.html)
 - [Glidwell（転職活動の選考管理）](https://pohoda.jp/glidwell.html)：複数の転職エージェントを併用する人向けに、選考のフェーズ・次にやること・書類をまとめる iPhone アプリ。
@@ -22,8 +25,16 @@
   - 比較：[数字を記録してグラフにするアプリの選び方と比較（2026）](https://pohoda.jp/journal/kiroku-graph-app-erabikata.html)
 - [One CRM（個人事業主・サロンの顧客管理）](https://pohoda.jp/one-crm.html)：顧客と会ったことを記録すると、最後に連絡した日・回数・売上が自動で出る顧客台帳。個人客にも法人営業にも対応。iPhone・iPad・Mac。
   - 比較：[顧客管理アプリの選び方と比較（2026）](https://pohoda.jp/journal/kokyaku-kanri-app-erabikata.html)
+  - テンプレート：[顧客台帳のテンプレート（印刷用）](https://pohoda.jp/journal/kokyaku-daicho-template.html)
+  - テンプレート：[顧客管理表のエクセルの作り方](https://pohoda.jp/journal/kokyaku-kanrihyo-excel.html)
+  - テンプレート：[美容室のカウンセリングシート・顧客カルテのテンプレート](https://pohoda.jp/journal/salon-counseling-sheet-template.html)
+  - テンプレート：[案件管理表のテンプレート](https://pohoda.jp/journal/anken-kanrihyo-template.html)
+  - テンプレート：[対応履歴の書き方と管理表のテンプレート](https://pohoda.jp/journal/taiou-rireki-kanrihyo.html)
 - [One Inventory（小さなお店の在庫管理）](https://pohoda.jp/one-inventory.html)：入荷と使用を記録すると、今の数・足りないもの・期限の近いものが分かる在庫管理。棚卸し・発注リスト・バーコード・レジに対応し、スタッフと共有できる。品目20件まで無料、Pro は記録する人1人 月 ¥980。iPhone・iPad・Mac。
   - 読みもの：[個人事業主の棚卸表の書き方（記入例つき・エクセル）](https://pohoda.jp/journal/tanaoroshi-hyo-kojin-jigyonushi.html)
+  - テンプレート：[飲食店の棚卸表テンプレート（エクセル・印刷用）](https://pohoda.jp/journal/inshokuten-tanaoroshi-hyo.html)
+  - テンプレート：[美容室・ネイルサロンの棚卸しと在庫表（エクセル）](https://pohoda.jp/journal/biyoshitsu-nail-tanaoroshi-hyo.html)
+  - テンプレート：[ハンドメイドの在庫管理表（エクセル）](https://pohoda.jp/journal/handmade-zaiko-kanrihyo.html)
 - [ネアゲル（値上げ交渉資料 自動作成サービス）](https://pohoda.jp/neage/)：業種・都道府県・前回の改定日と費用の割合を選ぶと、最低賃金（厚生労働省）・春季賃上げ（連合）・企業物価指数と企業向けサービス価格指数（日本銀行）から値上げ率と希望単価を出し、取引先に渡すお願い文書を作る Web サービス。お願い文書は無料・登録不要。都道府県別・業種別の数字のページと、値上げの伝え方の読みものあり。法律相談ではない。
 - [Utility（メモ・ToDo・カレンダー・体重管理）](https://pohoda.jp/utility.html)：メモ・ToDo・カレンダー・体重や体脂肪率・歩数・BMI をひとつにまとめた、広告のないアプリ。iPhone・iPad・Mac。
   - 比較：[体重記録アプリの選び方と比較（2026）](https://pohoda.jp/journal/taiju-kiroku-app-erabikata.html)
