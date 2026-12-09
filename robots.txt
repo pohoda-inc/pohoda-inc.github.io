@@ -1,27 +1,35 @@
 User-agent: *
 Allow: /
+Disallow: /go/
 
 # AI crawlers — explicitly welcome (search/assistant discovery)
 User-agent: GPTBot
 Allow: /
+Disallow: /go/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /go/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /go/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /go/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /go/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /go/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /go/
 
 Sitemap: https://pohoda.jp/sitemap.xml
 Sitemap: https://pohoda.jp/neage/sitemap.xml

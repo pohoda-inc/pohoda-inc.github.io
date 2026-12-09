@@ -1222,3 +1222,10 @@ p, .lead, li, .desc, figcaption { text-wrap: pretty; }
   .t-biz { grid-template-columns: 60px minmax(0, 1fr); gap: 18px; padding: 28px 0; }
   .home :is(.news-item, .jlist.compact .jcard) { grid-template-columns: minmax(0, 1fr); gap: 2px; padding: 18px 0; }
 }
+
+/* パソコンで読む人向けの QR（記事末のアプリのカード）。スマホでは出さない。2026-12-10 */
+.jr-qr { display: none; }
+@media (min-width: 900px) and (hover: hover) and (pointer: fine) {
+  .jr-qr { display: flex; align-items: center; gap: 14px; margin: 18px 0 0; font-size: 13px; line-height: 1.7; color: var(--ink-2); }
+  .jr-qr img { flex: none; width: 96px; height: 96px; display: block; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+}
