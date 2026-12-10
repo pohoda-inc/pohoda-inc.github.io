@@ -994,6 +994,13 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://pohoda.jp/journal/kintore-juuryou-nobinai.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://pohoda.jp/assets/og/og-katachi.png</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pohoda.jp/journal/bench-press-kansan-hyo.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
