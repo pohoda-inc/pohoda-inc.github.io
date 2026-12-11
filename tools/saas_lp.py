@@ -22,7 +22,7 @@ def yen(n):
 
 
 ONE_CRM = dict(
-    slug='one-crm', name='One CRM', app_id='6813791048', ct='pj-one-crm', icon='onecrm-icon.png',
+    slug='one-crm', hero_video='one-crm', name='One CRM', app_id='6813791048', ct='pj-one-crm', icon='onecrm-icon.png',
     title='顧客管理アプリ One CRM｜個人事業主・小さな会社向け（iPhone・iPad・Mac・料金・比較）',
     description='One CRM は、顧客と会ったことを記録するだけで最後に連絡した日・回数・売上が自動で出る顧客管理アプリ。iPhone・iPad・Mac で使え、チームで共有できます。顧客5件まで無料、Pro は使う人1人につき月額980円（税込）。データは自分の iCloud に保存。',
     og_title='One CRM｜顧客・商談・案件を、ひとつの台帳に。',
@@ -229,7 +229,7 @@ KATACHI_PLUS = dict(
 )
 
 ONE_INVENTORY = dict(
-    slug='one-inventory', name='One Inventory',
+    slug='one-inventory', hero_video='one-inventory', name='One Inventory',
     app_id='6843331276',
     ct='pj-one-inventory', icon='one-inventory-icon.png',
     title='小さなお店の在庫管理アプリ One Inventory｜バーコード・棚卸し・レジ（iPhone・iPad・Mac）',
