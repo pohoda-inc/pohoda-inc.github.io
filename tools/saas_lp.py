@@ -126,7 +126,7 @@ ONE_CRM = dict(
 )
 
 KATACHI_PLUS = dict(
-    slug='katachi-plus', name='KATACHI +', app_id='6815231799', ct='pj-katachi-plus', icon='katachi-plus-icon.png',
+    slug='katachi-plus', hero_video='katachi-plus', name='KATACHI +', app_id='6815231799', ct='pj-katachi-plus', icon='katachi-plus-icon.png',
     title='パーソナルジムのカルテアプリ KATACHI +｜顧客管理・予約台帳（iPhone・iPad・Mac・料金・比較）',
     description='KATACHI + は、パーソナルトレーナーと小さなジム・スタジオのカルテアプリ（電子カルテ）。顧客カルテ・セッション記録・予約台帳・分析を iPhone・iPad・Mac で。スタッフを招待して店舗で共有でき、記録はオーナーの iCloud に保存。1人・顧客5人まで無料、使う人1人につき月額980円（税込）。',
     og_title='KATACHI +｜顧客カルテと予約台帳を、店舗のみんなで。',
@@ -358,6 +358,16 @@ def img(src, w, h, alt, extra=''):
     return f'<img src="./assets/screens/{src}" alt="{alt}" width="{w}" height="{h}"{extra}>'
 
 
+def hero_phone(p):
+    """hero_video (assets/video/<名前>-popout.mp4) があれば iPhone の画像の代わりに紹介動画を置く。"""
+    v = p.get('hero_video')
+    if not v:
+        return img(*p['hero_phone'], extra=' class="phone"')
+    return (f'<video class="phone" src="./assets/video/{v}-popout.mp4?v=2" poster="./assets/video/{v}-popout.jpg?v=2" width="1080" height="1920" '
+            f'autoplay muted loop playsinline preload="metadata" aria-label="{p["name"]} の紹介動画（画面はサンプルデータです）"></video>\n'
+            '      <script>document.querySelectorAll(".lp-stage video").forEach(v=>{if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause()}v.addEventListener("click",()=>v.paused?v.play():v.pause())})</script>')
+
+
 def render(p):
     url = f'https://pohoda.jp/{p["slug"]}.html'
     app = f'https://apps.apple.com/jp/app/id{p["app_id"]}?pt=128987033&amp;ct={p["ct"]}&amp;mt=8'
@@ -415,7 +425,7 @@ def render(p):
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="./styles.css?v=24">
-<link rel="stylesheet" href="./assets/saas.css?v=4">
+<link rel="stylesheet" href="./assets/saas.css?v=5">
 {ldhtml}</head>'''
 
     solve = ''.join(f'<div><span class="was">{w}</span><h3>{h}</h3><p>{t}</p></div>' for w, h, t in p['solve'])
@@ -469,7 +479,7 @@ def render(p):
     <p class="lp-assure">{p["assure"]}</p>
     <figure class="lp-stage">
       {img(*p["hero_mac"], extra=' class="mac" fetchpriority="high"')}
-      {img(*p["hero_phone"], extra=' class="phone"')}
+      {hero_phone(p)}
     </figure>
   </section>
 

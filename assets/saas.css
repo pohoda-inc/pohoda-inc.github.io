@@ -303,3 +303,7 @@ body.saas .footer-col h4 { font-weight: 500; letter-spacing: 0; text-transform: 
 .saas .lp-steps.plain li::before { content: none; }
 .saas .lp-addons td { text-align: right; color: var(--ink); white-space: nowrap; }
 @media (max-width: 860px) { .saas .lp-svcs, .saas .lp-works, .saas .lp-steps.four { grid-template-columns: 1fr; } .saas .lp-svc { padding: 24px 20px; } }
+
+/* 紹介動画 (popout 型) を iPhone の画像の代わりに置く */
+.saas .lp-stage video.phone { display: block; width: 22%; aspect-ratio: 9 / 16; object-fit: cover; cursor: pointer; }
+@media (max-width: 860px) { .saas .lp-stage video.phone { width: 30%; } }
