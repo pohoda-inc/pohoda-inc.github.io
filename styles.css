@@ -1230,3 +1230,11 @@ p, .lead, li, .desc, figcaption { text-wrap: pretty; }
   .jr-qr { display: flex; align-items: center; gap: 14px; margin: 18px 0 0; font-size: 13px; line-height: 1.7; color: var(--ink-2); }
   .jr-qr img { flex: none; width: 96px; height: 96px; display: block; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
 }
+
+/* 紹介動画 (popout 型) を画面写真の代わりに置く */
+.cat-stage.video .cat-phone.p1 { aspect-ratio: 9 / 16; width: 300px; left: calc(50% - 150px); transform: rotate(-2deg); }
+.cat-phone video { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 34px; background: #121110; cursor: pointer; }
+@media (max-width: 860px) {
+  .cat-stage.video .cat-phone.p1 { width: 210px; left: calc(50% - 105px); }
+  .cat-phone video { border-radius: 26px; }
+}
