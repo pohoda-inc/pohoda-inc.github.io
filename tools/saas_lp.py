@@ -363,7 +363,7 @@ def hero_phone(p):
     v = p.get('hero_video')
     if not v:
         return img(*p['hero_phone'], extra=' class="phone"')
-    return (f'<video class="phone" src="./assets/video/{v}-popout.mp4?v=2" poster="./assets/video/{v}-popout.jpg?v=2" width="1080" height="1920" '
+    return (f'<video class="phone" src="./assets/video/{v}-popout.mp4?v=3" poster="./assets/video/{v}-popout.jpg?v=3" width="1080" height="1920" '
             f'autoplay muted loop playsinline preload="metadata" aria-label="{p["name"]} の紹介動画（画面はサンプルデータです）"></video>\n'
             '      <script>document.querySelectorAll(".lp-stage video").forEach(v=>{if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause()}v.addEventListener("click",()=>v.paused?v.play():v.pause())})</script>')
 
@@ -424,8 +424,8 @@ def render(p):
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="./styles.css?v=24">
-<link rel="stylesheet" href="./assets/saas.css?v=5">
+<link rel="stylesheet" href="./styles.css?v=34">
+<link rel="stylesheet" href="./assets/saas.css?v=6">
 {ldhtml}</head>'''
 
     solve = ''.join(f'<div><span class="was">{w}</span><h3>{h}</h3><p>{t}</p></div>' for w, h, t in p['solve'])
