@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outlook から Thunderbird へ移行する手順 2026</title>
+<meta name="description" content="Outlook から Thunderbird へ移行する手順を、メール・アドレス帳・予定表に分けて説明します。サーバーに残るメールの扱い、PST の取り込み、設定の確認まで。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/outlook-thunderbird-ikou/">
+<link rel="alternate" hreflang="ja" href="https://pohoda.jp/ai-mail-auto/articles/outlook-thunderbird-ikou/">
+<link rel="alternate" hreflang="x-default" href="https://pohoda.jp/ai-mail-auto/articles/outlook-thunderbird-ikou/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Outlook から Thunderbird へ移行する手順 2026">
+<meta property="og:description" content="Outlook から Thunderbird へ移行する手順を、メール・アドレス帳・予定表に分けて説明します。サーバーに残るメールの扱い、PST の取り込み、設定の確認まで。">
+<meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/outlook-thunderbird-ikou/">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-12">
+<meta property="article:modified_time" content="2026-12-12">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Outlook から Thunderbird へ移行する手順 2026">
+<meta name="twitter:description" content="Outlook から Thunderbird へ移行する手順を、メール・アドレス帳・予定表に分けて説明します。サーバーに残るメールの扱い、PST の取り込み、設定の確認まで。">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=25">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Outlook から Thunderbird へ移行する手順 2026", "description": "Outlook から Thunderbird へ移行する手順を、メール・アドレス帳・予定表に分けて説明します。サーバーに残るメールの扱い、PST の取り込み、設定の確認まで。", "url": "https://pohoda.jp/ai-mail-auto/articles/outlook-thunderbird-ikou/", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "ja", "image": "https://pohoda.jp/assets/og/og-default.png?v=6", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/outlook-thunderbird-ikou/"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://pohoda.jp/journal/"}, {"@type": "ListItem", "position": 3, "name": "メールと Thunderbird", "item": "https://pohoda.jp/journal/#mail"}, {"@type": "ListItem", "position": 4, "name": "Outlook から Thunderbird への移行", "item": "https://pohoda.jp/ai-mail-auto/articles/outlook-thunderbird-ikou/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Outlook を消すと、メールも消えますか？", "acceptedAnswer": {"@type": "Answer", "text": "サーバーにあるメール（IMAP・Microsoft 365・Outlook.com）は、Outlook を消しても消えません。POP で受信したメールがパソコンの中のファイルにだけある場合は、そのファイルを失うと戻せません。消す前に PST に書き出して、Thunderbird で見られることを確かめてください。"}}, {"@type": "Question", "name": "PST のファイルだけで、Thunderbird に取り込めますか？", "acceptedAnswer": {"@type": "Answer", "text": "Mozilla の案内では、Outlook からの取り込みには Outlook のアプリが入っている必要があり、PST のファイルだけでは取り込めません。"}}, {"@type": "Question", "name": "新しい Outlook を使っています。何か違いますか？", "acceptedAnswer": {"@type": "Answer", "text": "Microsoft の案内では、新しい Outlook では PST の中の予定表と連絡先を使えません。予定表と連絡先を PST に書き出したいときは、従来の Outlook を使います。"}}]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人向けサービス</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="/ai-mail-auto/">AI Mail Auto</a>
+  </div>
+</header>
+
+<main class="marketing jr aima">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/journal/">読みもの</a></li><li><a href="/journal/#mail">メールと Thunderbird</a></li><li>Outlook から Thunderbird への移行</li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">メールと Thunderbird</span></div>
+      <h1>Outlook から Thunderbird へ<wbr>移行する手順 2026</h1>
+      <p class="jr-lead">Outlook から Thunderbird に変えたい。メールがどこに入っているかで手順が変わります。先にそれを確かめて、メール・アドレス帳・予定表を順に移します。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-12">2026年12月12日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>最初に確かめるのは、メールがサーバーにあるか、パソコンの中のファイル（PST）にだけあるかです。サーバーにあれば、Thunderbird にアカウントを足すだけで過去のメールも見られます。</li><li>パソコンの中にしかないメールは、Outlook から PST に書き出しておき、Thunderbird の「設定とデータのインポート」で取り込みます。取り込みには Outlook が入ったパソコンが要ります。</li><li>アドレス帳は CSV か vCard、予定表は ICS か接続（CalDAV）で移します。移し終わるまで Outlook は消さずに置きます。</li></ul></aside>
+<p>Outlook から移ったあと、日本語のメールを本文まで探す作業と、送る前に宛先を確かめる作業は、<a href="/ai-mail-auto/?from=outlook-thunderbird-ikou">AI Mail Auto</a>（Thunderbird のアドオン）の検索と「送る前の確認」で楽にできます。</p>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">先に確かめる：メールはどこにあるか</a></li><li><a href="#s2">方法を比べる</a></li><li><a href="#s3">手順1　Outlook のデータを書き出して、コピーを取る</a></li><li><a href="#s4">手順2　Thunderbird を入れて、アカウントを足す</a></li><li><a href="#s5">手順3　パソコンの中のメールを取り込む</a></li><li><a href="#s6">手順4　アドレス帳と予定表を移す</a></li><li><a href="#s7">手順5　移れたか確かめる</a></li><li><a href="#s8">移ったあとによくあること</a></li><li><a href="#s9">目的別の記事</a></li><li><a href="#sp">AI Mail Auto について</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#src">参考にした公式の情報</a></li></ol></nav>
+
+<h2 id="s1">先に確かめる：メールはどこにあるか</h2>
+<p>移行の手順は、メールが入っている場所で決まります。Outlook の「ファイル」→「アカウント設定」で、アカウントの種類を見ます。</p>
+<table>
+<thead><tr><th>アカウントの種類</th><th>メールの場所</th><th>移し方</th></tr></thead>
+<tbody>
+<tr><td>IMAP（Gmail・プロバイダーのメールなど）</td><td>サーバーに全部ある</td><td>Thunderbird にアカウントを追加するだけ</td></tr>
+<tr><td>Microsoft 365・Exchange Online</td><td>サーバーにある</td><td>Thunderbird にアカウントを追加する（接続の方法は次の節）</td></tr>
+<tr><td>Outlook.com</td><td>サーバーにある</td><td>Thunderbird にアカウントを追加する</td></tr>
+<tr><td>POP</td><td>受信したメールはこのパソコンの Outlook のデータファイルにだけある場合がある</td><td>PST に書き出して取り込む（<a href="/ai-mail-auto/articles/outlook-pst-thunderbird-import/">PST を取り込む手順</a>）</td></tr>
+</tbody>
+</table>
+<p>POP で受信したメールは、サーバーから消す設定になっていると、いまのパソコンの中にしか残っていません。この場合は、何をする前にも、まず PST に書き出してコピーを取ります。</p>
+
+<h2 id="s2">方法を比べる</h2>
+<table>
+<thead><tr><th>方法</th><th>向いている人</th><th>注意</th></tr></thead>
+<tbody>
+<tr><td>A. アカウントを追加して、サーバーから読み直す</td><td>IMAP・Microsoft 365・Outlook.com で、メールがサーバーにある人</td><td>メールの量が多いと、全部が届くまで時間がかかる</td></tr>
+<tr><td>B. Thunderbird の「設定とデータのインポート」で Outlook から取り込む</td><td>POP で、メールが Outlook のデータにある人</td><td>Outlook のアプリが入ったパソコンが必要。PST のファイルだけでは取り込めない（Mozilla の案内）</td></tr>
+<tr><td>C. 別のパソコンで Outlook を使って、メールをサーバーに上げてから A</td><td>Outlook が入っていないパソコンに移したい人</td><td>手間がかかる。サーバーの容量の上限に注意</td></tr>
+</tbody>
+</table>
+<p>迷ったら、まず A を試します。サーバーにあるメールは、取り込みの作業なしで見られます。B は、パソコンの中にしかないメールがあるときだけ使います。</p>
+
+<h2 id="s3">手順1　Outlook のデータを書き出して、コピーを取る</h2>
+<p>何かを移す前に、いまの Outlook のデータのコピーを取ります。移行が終わるまでは、Outlook も消さずに置いておきます。</p>
+<ol>
+<li>従来の Outlook（クラシック）で、「ファイル」→「開く/エクスポート」→「インポート/エクスポート」を開きます。</li>
+<li>「ファイルにエクスポート」→「Outlook データ ファイル (.pst)」を選びます。</li>
+<li>エクスポートするアカウントを選びます。一度に書き出せるのは1つのアカウントだけです。「サブフォルダーを含む」にチェックを入れると、受信トレイ・予定表・連絡先・タスクまで入ります。</li>
+<li>保存場所とファイル名を決めて完了します。</li>
+</ol>
+<p>Microsoft の案内では、Outlook は既定で過去1年分のメールだけをダウンロードしています。全部を書き出したいときは、先に同期の設定を「すべて」にします。PST の保存先を OneDrive の中にしないことも、Microsoft が注意しています。新しい Outlook では、PST の中の予定表と連絡先を使えません。予定表と連絡先も移したいときは、従来の Outlook で作業します。</p>
+<p>新しい Outlook にも、「設定」→「ファイル」→「エクスポート」→「開始する」から PST を書き出す入口があります（Microsoft の案内）。ただし、PST の中の予定表と連絡先を新しい Outlook で使えない点は同じなので、予定表と連絡先は従来の Outlook で扱います。</p>
+
+<h2 id="s4">手順2　Thunderbird を入れて、アカウントを足す</h2>
+<p>Thunderbird は <a href="https://www.thunderbird.net/ja/" rel="noopener">公式サイト</a>から入れます。最初の起動で、メールアドレスとパスワード（または Microsoft などのサインイン）を入れると、サーバーの設定を自動で探します。</p>
+<ul>
+<li><b>IMAP のアカウント</b>：そのまま追加します。受信トレイや送信済みのメールが、サーバーから読み込まれます。</li>
+<li><b>Microsoft 365・Exchange Online</b>：Thunderbird には、Exchange への接続（EWS）があります（Mozilla は145以降を勧めています）。Mozilla の案内では、メールだけが対象で、アドレス帳・予定表・共有メールボックスは未対応です。Microsoft は、IMAP でも Thunderbird のような OAuth 2.0 対応のメールソフトで Exchange Online に接続できると案内しています（サーバー設定は Microsoft の案内に載っています）。会社のメールは、管理者がどの接続を許しているかを先に確かめます。</li>
+<li><b>POP のアカウント</b>：追加はできますが、これから届くメールが対象で、過去のメールは次の手順で取り込みます。</li>
+</ul>
+<p>POP から IMAP に変えたい場合は、<a href="/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/">Thunderbird を POP から IMAP に切り替える手順</a>にまとめています。</p>
+<p>Exchange への接続の対応範囲は、Thunderbird の版が上がると変わります。実際に使う前に、Mozilla の「Thunderbird と Exchange」のページで最新の状況を見てください。Microsoft は、Exchange Online の EWS を段階的に廃止すると案内しています。時期は更新されることがあるので、会社で使う場合は Microsoft Learn の最新の案内を確かめます。</p>
+
+<h2 id="s5">手順3　パソコンの中のメールを取り込む</h2>
+<p>POP で、メールが Outlook のデータファイルにだけある人の手順です。</p>
+<ol>
+<li>Outlook が入ったパソコンで Thunderbird を開きます。</li>
+<li>メニューボタン（≡）→「ツール」→「設定とデータのインポート」を開きます。</li>
+<li>取り込み元に Outlook を選び、画面の案内に従って取り込む項目（メール・アドレス帳など）を選び、開始します。画面の言葉は Thunderbird の版や翻訳で「インポート」「読み込み」のように少し違うことがあります。</li>
+</ol>
+<p>Mozilla は、Outlook からの取り込みには Outlook のアプリがパソコンに入っている必要があると案内しています。PST のファイルだけでは取り込めません。取り込んだメールの置き場所や、PST しか手元にない場合の考え方は、<a href="/ai-mail-auto/articles/outlook-pst-thunderbird-import/">PST を取り込む手順</a>に詳しく書きました。</p>
+
+<h2 id="s6">手順4　アドレス帳と予定表を移す</h2>
+<p><b>アドレス帳</b>は、Outlook から CSV か vCard に書き出し、Thunderbird の取り込みで読み込みます。日本語の文字化けと、項目の対応づけに気をつけます。くわしくは<a href="/ai-mail-auto/articles/outlook-thunderbird-address-chou/">アドレス帳を移す手順</a>へ。</p>
+<p><b>予定表</b>は、2つのやり方があります。1回だけ移すなら、Outlook から .ics ファイルに書き出して取り込みます（書き出しの場所は Outlook の版で違うので、Outlook のヘルプで確かめてください）。ずっと同期したいなら、予定表をサーバー（Google カレンダーなど CalDAV に対応したもの）に置いて、Thunderbird から接続します。Thunderbird の「新しいカレンダー」では、「このコンピューターに保存する」と「ネットワークのサーバーに保存する」を選べます。</p>
+
+<h2 id="s7">手順5　移れたか確かめる</h2>
+<ul>
+<li>受信トレイ・送信済み・自分で作ったフォルダーの件数が、Outlook と大きくずれていないか。</li>
+<li>古いメールを何通か開いて、添付ファイルが開けるか。</li>
+<li>日本語の件名や差出人が文字化けしていないか。</li>
+<li>アドレス帳の人数と、よく使う人の名前・アドレス。</li>
+<li>予定表の、来週と来月の予定。</li>
+<li>署名と返信の設定（署名は<a href="/ai-mail-auto/articles/thunderbird-shomei/">Thunderbird の署名の設定</a>）。</li>
+<li>テストメールを自分に送って、届くか。</li>
+</ul>
+<p>全部確かめられるまで、Outlook は消さずに置きます。</p>
+
+<p>移し終えた古いメールを、件名ではなく本文の言葉で探す作業は、<a href="/ai-mail-auto/?from=outlook-thunderbird-ikou">AI Mail Auto</a>の検索なら本文・件名・差出人・宛先・添付ファイル名まで対象にできます。</p>
+<figure class="article-fig">
+      <img src="/assets/ai-mail-auto/card-search.png" alt="AI Mail Auto の検索。「12月」と入れると、本文に「12月」があるメールが並ぶ" width="780" height="430" loading="lazy">
+      <figcaption>Thunderbird の実際の画面（名前と会社は架空）。本文の言葉で探せる。</figcaption>
+    </figure>
+
+<h2 id="s8">移ったあとによくあること</h2>
+<ul>
+<li><b>検索で日本語のメールが見つからない</b>：<a href="/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/">Thunderbird で検索がヒットしない・遅いとき</a>を見てください。</li>
+<li><b>iPhone のメールと合わせたい</b>：<a href="/ai-mail-auto/articles/thunderbird-iphone-doki/">Thunderbird と iPhone でメールを同期する方法</a>があります。</li>
+</ul>
+
+<h2 id="s9">目的別の記事</h2>
+<p>つまずきやすい所は、それぞれ1本の記事にしています。</p>
+<ul>
+<li>アドレス帳を移したい：<a href="/ai-mail-auto/articles/outlook-thunderbird-address-chou/">Outlook のアドレス帳を Thunderbird に移す方法</a></li>
+<li>PST のメールを取り込みたい：<a href="/ai-mail-auto/articles/outlook-pst-thunderbird-import/">Outlook の PST を Thunderbird に取り込む方法</a></li>
+<li>共有メールボックスを何人かで使いたい：<a href="/ai-mail-auto/articles/thunderbird-kyoyu-mailbox/">Thunderbird で共有メールボックスを使う方法</a></li>
+<li>会社のパソコンにまとめて入れたい：<a href="/ai-mail-auto/articles/thunderbird-policies-json-kaisha/">Thunderbird を会社でまとめて入れる方法（policies.json）</a></li>
+</ul>
+
+<h2 id="sp">AI Mail Auto について</h2>
+<p>この記事は <a href="/ai-mail-auto/?from=outlook-thunderbird-ikou">AI Mail Auto</a> の開発元 Pohoda が書いています。AI Mail Auto は、Thunderbird に入れて使うアドオンです。日本語のメールを本文まで探せる検索と、送る前の宛先の確認は無料です。返信の下書きなどの AI の機能は、14日間のお試しのあと月 ¥980（税込）で、API キーは要りません。自動では送りません。</p>
+<p>Outlook から移ると、まず困るのが「日本語のメールが本文まで探せない」ことと、「宛先を間違えそうで心配」なことです。AI Mail Auto の検索と送る前の確認は、その2つのための機能です。答えは AI Mail Auto が無くても成り立つように書いています。</p>
+<p>会社で何人かで使う場合は、<a href="/ai-mail-auto/business/?from=outlook-thunderbird-ikou">会社向けの契約</a>があります（1人 月 ¥980（税込）・2人から・請求書払いもできます）。メールの内容を外に出せない会社には、社員のパソコンの中で動かす<a href="/ai-mail-auto/pc/?from=outlook-thunderbird-ikou">AI Mail Auto for PC</a>（1人3万円（税抜）・買い切り・パソコン1台につき1ライセンス・メモリ32GBを勧めています）と、社内に置く Mac の中で動かす<a href="/ai-mail-auto/local/?from=outlook-thunderbird-ikou">社内サーバー</a>（ライセンス20万円〜＋設定10万円（税抜）・買い切り）もあります。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>Outlook を消すと、メールも消えますか？</h3>
+<p>サーバーにあるメール（IMAP・Microsoft 365・Outlook.com）は、Outlook を消しても消えません。POP で受信したメールがパソコンの中のファイルにだけある場合は、そのファイルを失うと戻せません。消す前に PST に書き出して、Thunderbird で見られることを確かめてください。</p>
+<h3>PST のファイルだけで、Thunderbird に取り込めますか？</h3>
+<p>Mozilla の案内では、Outlook からの取り込みには Outlook のアプリが入っている必要があり、PST のファイルだけでは取り込めません。</p>
+<h3>新しい Outlook を使っています。何か違いますか？</h3>
+<p>Microsoft の案内では、新しい Outlook では PST の中の予定表と連絡先を使えません。予定表と連絡先を PST に書き出したいときは、従来の Outlook を使います。</p>
+
+<h2 id="src">参考にした公式の情報</h2>
+<ul>
+<li><a href="https://support.mozilla.org/ja/kb/thunderbird-import" rel="noopener">設定とデータを Thunderbird にインポートする（Mozilla）</a></li>
+<li><a href="https://support.mozilla.org/ja/kb/thunderbird-export" rel="noopener">Thunderbird のプロファイルをエクスポートする（Mozilla）</a></li>
+<li><a href="https://support.mozilla.org/ja/kb/thunderbird-and-exchange" rel="noopener">Thunderbird と Exchange（Mozilla）</a></li>
+<li><a href="https://support.mozilla.org/ja/kb/creating-new-calendars" rel="noopener">新しいカレンダーを作成する（Mozilla）</a></li>
+<li><a href="https://support.mozilla.org/ja/kb/switching-thunderbird" rel="noopener">Thunderbird への移行（Mozilla）</a></li>
+<li><a href="https://support.microsoft.com/ja-jp/outlook/export-emails-contacts-and-calendar-items-to-outlook-using-a-pst-file" rel="noopener">.pst ファイルを使って、メール、連絡先、予定表のアイテムをエクスポートする（Microsoft）</a></li>
+<li><a href="https://support.microsoft.com/ja-jp/outlook/share-contacts-as-vcards" rel="noopener">連絡先を vCard として共有する／.csv ファイルにエクスポートする（Microsoft）</a></li>
+</ul>
+
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>自分たちのアプリとウェブサービスを設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する記事"><h2 class="jr-h2">関連する記事</h2><div class="jr-rel"><a href="/ai-mail-auto/articles/outlook-pst-thunderbird-import/"><small>PST</small><b>Outlook の PST を Thunderbird に取り込む方法</b></a><a href="/ai-mail-auto/articles/outlook-thunderbird-address-chou/"><small>アドレス帳</small><b>Outlook のアドレス帳を Thunderbird に移す方法</b></a><a href="/ai-mail-auto/articles/thunderbird-policies-json-kaisha/"><small>会社で導入</small><b>Thunderbird を会社でまとめて入れる方法（policies.json）</b></a></div></nav>
+<p class="jr-back"><a href="/ai-mail-auto/articles/">← AI Mail Auto の記事一覧へ</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">iPhone アプリ開発</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

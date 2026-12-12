@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thunderbird で共有メールボックスを使う方法</title>
+<meta name="description" content="Thunderbird で共有メールボックス・共有アドレスを複数人で使う考え方です。Exchange 接続の対応状況、サーバー側の共有の仕組み、返信のかぶりを防ぐ決め事を説明します。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-kyoyu-mailbox/">
+<link rel="alternate" hreflang="ja" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-kyoyu-mailbox/">
+<link rel="alternate" hreflang="x-default" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-kyoyu-mailbox/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Thunderbird で共有メールボックスを使う方法">
+<meta property="og:description" content="Thunderbird で共有メールボックス・共有アドレスを複数人で使う考え方です。Exchange 接続の対応状況、サーバー側の共有の仕組み、返信のかぶりを防ぐ決め事を説明します。">
+<meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/thunderbird-kyoyu-mailbox/">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-12">
+<meta property="article:modified_time" content="2026-12-12">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thunderbird で共有メールボックスを使う方法">
+<meta name="twitter:description" content="Thunderbird で共有メールボックス・共有アドレスを複数人で使う考え方です。Exchange 接続の対応状況、サーバー側の共有の仕組み、返信のかぶりを防ぐ決め事を説明します。">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=25">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird で共有メールボックスを使う方法", "description": "Thunderbird で共有メールボックス・共有アドレスを複数人で使う考え方です。Exchange 接続の対応状況、サーバー側の共有の仕組み、返信のかぶりを防ぐ決め事を説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-kyoyu-mailbox/", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "ja", "image": "https://pohoda.jp/assets/og/og-default.png?v=6", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-kyoyu-mailbox/"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://pohoda.jp/journal/"}, {"@type": "ListItem", "position": 3, "name": "メールと Thunderbird", "item": "https://pohoda.jp/journal/#mail"}, {"@type": "ListItem", "position": 4, "name": "共有メールボックスを使う", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-kyoyu-mailbox/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird だけで共有メールボックスを作れますか？", "acceptedAnswer": {"@type": "Answer", "text": "作れません。共有メールボックスは、メールサーバー（Microsoft 365・Google・レンタルサーバーなど）の機能です。Thunderbird は、その共有に接続する側です。"}}, {"@type": "Question", "name": "Exchange のアカウントなら、共有メールボックスが使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "Mozilla の案内では、Thunderbird 145 の Exchange 接続（EWS）は、メールに限られ、共有メールボックスは対応予定の項目でした。最新の状況は、Mozilla の「Thunderbird と Exchange」のページで確かめてください。"}}]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人向けサービス</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="/ai-mail-auto/">AI Mail Auto</a>
+  </div>
+</header>
+
+<main class="marketing jr aima">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/journal/">読みもの</a></li><li><a href="/journal/#mail">メールと Thunderbird</a></li><li>共有メールボックスを使う</li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">メールと Thunderbird</span></div>
+      <h1>Thunderbird で共有メールボックスを<wbr>使う方法</h1>
+      <p class="jr-lead">info@ や support@ のような共有のメールボックスを、何人かで見たい。Thunderbird では、サーバー側の共有の仕組みに、各自が接続する形になります。Thunderbird だけで共有を作ることはできません。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-12">2026年12月12日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>共有メールボックスは、サーバー（Microsoft 365・Google・レンタルサーバーなど）が持つ仕組みです。Thunderbird は、そこに接続する側です。</li><li>Thunderbird の Exchange 接続（EWS）は、Mozilla の案内では、共有メールボックスにまだ対応していません（2025年11月時点・予定あり）。</li><li>複数人で使うなら、返信の担当を決めるルールが必要です。サーバーも Thunderbird も、「誰が返信したか」は自動では整理してくれません。</li></ul></aside>
+<p>共有のアドレスから送るメールの宛先の間違いは、<a href="/ai-mail-auto/?from=thunderbird-kyoyu-mailbox">AI Mail Auto</a>（Thunderbird のアドオン）の「送る前の確認」が、宛名と宛先の食い違いやいつもと違う送信元のアカウントを送る前に見せます。</p>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">共有メールボックスの種類を分ける</a></li><li><a href="#s2">方法1　Microsoft 365 の共有メールボックスを使うとき</a></li><li><a href="#s3">方法2　IMAP のフォルダーの共有と、Google のグループ</a></li><li><a href="#s4">何人かで使うときの決め事</a></li><li><a href="#s5">うまくいかないとき</a></li><li><a href="#sp">AI Mail Auto について</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#src">参考にした公式の情報</a></li></ol></nav>
+
+<h2 id="s1">共有メールボックスの種類を分ける</h2>
+<p>「共有」と呼ばれるものは、実際には次のどれかです。どれに当たるかで、Thunderbird の設定が変わります。</p>
+<table>
+<thead><tr><th>種類</th><th>中身</th><th>Thunderbird での使い方</th></tr></thead>
+<tbody>
+<tr><td>A. Microsoft 365 の共有メールボックス</td><td>パスワードのない箱。権限を持つ人が、自分のアカウントから開く</td><td>この記事の「方法1」</td></tr>
+<tr><td>B. 1つのアカウントを、みんなで同じパスワードで使う</td><td>普通のメールアカウント（IMAP）</td><td>各自の Thunderbird に、同じアカウントを追加する</td></tr>
+<tr><td>C. 配布リスト（グループ）</td><td>入ったメールを、メンバーの個人の受信箱に配る</td><td>各自の受信箱に届く。共有の箱はない</td></tr>
+<tr><td>D. IMAP のフォルダーを共有</td><td>サーバーの機能で、フォルダーの権限を他の人に与える</td><td>サーバーが対応していれば、フォルダーの設定に共有の項目が出ることがある（方法2）</td></tr>
+</tbody>
+</table>
+<p>B は一番簡単ですが、同じ IMAP のアカウントを2人が同時に開いても、サーバーにあるメールは同じなので、使えます。POP で受信している場合は、先に受信した人のパソコンにだけメールが残ることがあります。共有するなら IMAP にします。</p>
+
+<h2 id="s2">方法1　Microsoft 365 の共有メールボックスを使うとき</h2>
+<p>Microsoft の案内では、共有メールボックスは管理者が Microsoft 365 の管理センターで作り、使う人に「フル アクセス」と「差出人を指定して送信する」（または代理送信）の権限を付けます。返信が共有のアドレスから出るようにするには、この2つの権限が両方いります。</p>
+<p>Thunderbird の Exchange 接続（EWS）は、Mozilla の案内では、いまのところ共有メールボックスに対応していません。IMAP で共有メールボックスを追加する手順は、Microsoft の公式の案内では確かめられませんでした。ここでは手順を書かず、確かめられたことだけを並べます。</p>
+<ul>
+<li>Microsoft は、自分のメールボックスについては、POP・IMAP と OAuth 2.0 に対応したメールソフト（互換性のある版の Thunderbird など）で Exchange Online に接続できると案内しています。サーバーは <code>outlook.office365.com</code>（IMAP・ポート993・SSL/TLS）、送信は <code>smtp.office365.com</code>（ポート587・STARTTLS）です。</li>
+<li>管理者がセキュリティの設定で、IMAP や基本認証を止めていることがあります。</li>
+<li>共有メールボックスを Thunderbird で開けるかどうか、開き方は、会社の管理者に、会社の設定で確かめてください。Microsoft が手順を案内しているのは、Outlook・Outlook on the web・Outlook Mobile です。</li>
+</ul>
+<p>Thunderbird で共有を使えない場合の代わりに、Outlook on the web で共有メールボックスを開き、返信だけをそこで行う、という使い分けもできます。</p>
+
+<h2 id="s3">方法2　IMAP のフォルダーの共有と、Google のグループ</h2>
+<p>サーバーが IMAP のフォルダーの共有（アクセス権）に対応していれば、あるフォルダーを、別の人に見せることができます。対応しているかどうかは、サーバー（メールサービス）によって違います。Thunderbird 側の設定の出方も、サーバーが対応していないと出ないことがあるので、対応しているかをまずサーバーの提供元に確かめます。</p>
+<p>Google Workspace には、Google グループを「共同トレイ」にして、メンバーで会話を担当に割り当てて管理する機能があります（Google の案内）。これは Gmail の受信箱を共有する機能とは別で、Google グループの画面で使います。Gmail で IMAP のフォルダー共有ができるかどうかは、Google の案内では確かめられませんでした。</p>
+<p>対応していないサービスでは、配布リストやグループなど、別の仕組みで共有します。</p>
+
+<h2 id="s4">何人かで使うときの決め事</h2>
+<p>同じ箱を見ていると、「同じメールに、2人が返信してしまう」ことが起きます。ツールの前に、次のことを決めておくと防げます。</p>
+<ul>
+<li><b>担当の表示</b>：自分が返信するメールは、タグをつけるか、自分用のフォルダーに移してから書き始める。</li>
+<li><b>返信したあとの置き場所</b>：返信済みは「対応済み」のフォルダーに移す。</li>
+<li><b>署名と名乗り</b>：誰が返信したか分かるように、署名に担当者名を入れる。</li>
+<li><b>誤送信の確認</b>：共有アドレスから送るときは、From（送信元）が共有アドレスになっているかを、送る前に見る。</li>
+</ul>
+<p>Thunderbird のタグやフィルターの使い方は、<a href="/ai-mail-auto/articles/thunderbird-benri/">Thunderbird を便利にする設定とアドオン 2026</a>にあります。送信元を替えるときの誤送信は、<a href="/ai-mail-auto/articles/thunderbird-gososhin-boshi/">Thunderbird の誤送信を防ぐ設定とアドオン 2026</a>にまとめています。</p>
+
+<p>何人かで共有のアドレスから送るとき、宛先を毎回見比べる作業は、<a href="/ai-mail-auto/?from=thunderbird-kyoyu-mailbox">AI Mail Auto</a>の「送る前の確認」で、食い違いがあるときだけ止めて理由を見せる形にできます。</p>
+<figure class="article-fig">
+      <img src="/assets/ai-mail-auto/card-send-check.png" alt="AI Mail Auto の送る前の確認。一緒にやり取りした記録のない2社が同じメールに入っていることを知らせている" width="1200" height="1120" loading="lazy">
+      <figcaption>送る前の確認の画面（名前と会社は架空）。食い違いを送る前に見せる。</figcaption>
+    </figure>
+
+<h2 id="s5">うまくいかないとき</h2>
+<ul>
+<li><b>共有メールボックスが見えない</b>：管理者に、自分のアカウントに権限（フル アクセスと、差出人を指定して送信する）が付いたかを確かめます。</li>
+<li><b>サインインを繰り返し聞かれる</b>：認証方式（OAuth2）と、どのアカウントでサインインしているかを見直します。</li>
+<li><b>送ったメールが、共有アドレスの「送信済み」に残らない</b>：サーバー側の設定によります。管理者に確かめます。</li>
+<li><b>動きが遅い・不安定</b>：共有のアカウントを何個も追加しているときは、まず1つに減らして試します。</li>
+</ul>
+
+<h2 id="sp">AI Mail Auto について</h2>
+<p>この記事は <a href="/ai-mail-auto/?from=thunderbird-kyoyu-mailbox">AI Mail Auto</a> の開発元 Pohoda が書いています。AI Mail Auto は、Thunderbird に入れて使うアドオンです。日本語のメールを本文まで探せる検索と、送る前の宛先の確認は無料です。返信の下書きなどの AI の機能は、14日間のお試しのあと月 ¥980（税込）で、API キーは要りません。自動では送りません。</p>
+<p>共有のアドレスから送るメールは、送り先の間違いが目立ちます。AI Mail Auto の「送る前の確認」は、宛名と宛先の食い違いや、いつもと違う送信元のアカウントなどを、送る前に見せます。答えは AI Mail Auto が無くても成り立つように書いています。</p>
+<p>会社で何人かで使う場合は、<a href="/ai-mail-auto/business/?from=thunderbird-kyoyu-mailbox">会社向けの契約</a>があります（1人 月 ¥980（税込）・2人から・請求書払いもできます）。メールの内容を外に出せない会社には、社員のパソコンの中で動かす<a href="/ai-mail-auto/pc/?from=thunderbird-kyoyu-mailbox">AI Mail Auto for PC</a>（1人3万円（税抜）・買い切り・パソコン1台につき1ライセンス・メモリ32GBを勧めています）と、社内に置く Mac の中で動かす<a href="/ai-mail-auto/local/?from=thunderbird-kyoyu-mailbox">社内サーバー</a>（ライセンス20万円〜＋設定10万円（税抜）・買い切り）もあります。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>Thunderbird だけで共有メールボックスを作れますか？</h3>
+<p>作れません。共有メールボックスは、メールサーバー（Microsoft 365・Google・レンタルサーバーなど）の機能です。Thunderbird は、その共有に接続する側です。</p>
+<h3>Exchange のアカウントなら、共有メールボックスが使えますか？</h3>
+<p>Mozilla の案内では、Thunderbird 145 の Exchange 接続（EWS）は、メールに限られ、共有メールボックスは対応予定の項目でした。最新の状況は、Mozilla の「Thunderbird と Exchange」のページで確かめてください。</p>
+
+<h2 id="src">参考にした公式の情報</h2>
+<ul>
+<li><a href="https://support.mozilla.org/ja/kb/thunderbird-and-exchange" rel="noopener">Thunderbird と Exchange（Mozilla）</a></li>
+<li><a href="https://learn.microsoft.com/ja-jp/exchange/collaboration-exo/shared-mailboxes" rel="noopener">Exchange Online の共有メールボックス（Microsoft）</a></li>
+<li><a href="https://learn.microsoft.com/ja-jp/exchange/clients-and-mobile-in-exchange-online/pop3-and-imap4/pop3-and-imap4" rel="noopener">Exchange Online の POP3 と IMAP4（Microsoft）</a></li>
+<li><a href="https://support.google.com/a/answer/167430?hl=ja" rel="noopener">グループを共同トレイとして使用する（Google）</a></li>
+</ul>
+
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>自分たちのアプリとウェブサービスを設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する記事"><h2 class="jr-h2">関連する記事</h2><div class="jr-rel"><a href="/ai-mail-auto/articles/outlook-thunderbird-ikou/"><small>移行の全体</small><b>Outlook から Thunderbird へ移行する手順 2026</b></a><a href="/ai-mail-auto/articles/thunderbird-policies-json-kaisha/"><small>会社で導入</small><b>Thunderbird を会社でまとめて入れる方法（policies.json）</b></a><a href="/ai-mail-auto/articles/thunderbird-gososhin-boshi/"><small>誤送信防止</small><b>Thunderbird の誤送信を防ぐ設定とアドオン 2026</b></a></div></nav>
+<p class="jr-back"><a href="/ai-mail-auto/articles/outlook-thunderbird-ikou/">← Outlook から Thunderbird へ移行する手順 2026 へ</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">iPhone アプリ開発</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
