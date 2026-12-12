@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>値上げ率の計算方法｜単価の値上げ幅を出す式とエクセル（無料のシート）</title>
+<meta name="description" content="値上げ率の計算式と、エクセルの数式。旧単価と新単価から率を出す方法、率から新しい単価を出す方法、人件費・材料費が上がった分から必要な値上げ率を出す方法を、早見表と計算例で説明します。3つの計算が入ったエクセルのシートつき。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/journal/neage-ritsu-keisan.html">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="値上げ率の計算方法｜単価の値上げ幅を出す式とエクセル（無料のシート）">
+<meta property="og:description" content="値上げ率の計算式と、エクセルの数式。旧単価と新単価から率を出す方法、率から新しい単価を出す方法、人件費・材料費が上がった分から必要な値上げ率を出す方法を、早見表と計算例で説明します。3つの計算が入ったエクセルのシートつき。">
+<meta property="og:url" content="https://pohoda.jp/journal/neage-ritsu-keisan.html">
+<meta property="og:image" content="https://pohoda.jp/neage/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-13">
+<meta property="article:modified_time" content="2026-12-13">
+<meta property="article:author" content="https://pohoda.jp/operator.html">
+<meta property="article:section" content="値上げと価格の交渉">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="値上げ率の計算方法｜単価の値上げ幅を出す式とエクセル（無料のシート）">
+<meta name="twitter:description" content="値上げ率の計算式と、エクセルの数式。旧単価と新単価から率を出す方法、率から新しい単価を出す方法、人件費・材料費が上がった分から必要な値上げ率を出す方法を、早見表と計算例で説明します。3つの計算が入ったエクセルのシートつき。">
+<meta name="twitter:image" content="https://pohoda.jp/neage/og.png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=23">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"値上げ率の計算方法｜単価の値上げ幅を出す式とエクセル（無料のシート）","description":"値上げ率の計算式と、エクセルの数式。旧単価と新単価から率を出す方法、率から新しい単価を出す方法、人件費・材料費が上がった分から必要な値上げ率を出す方法を、早見表と計算例で説明します。3つの計算が入ったエクセルのシートつき。","image":["https://pohoda.jp/neage/og.png"],"datePublished":"2026-12-13","dateModified":"2026-12-13","inLanguage":"ja","articleSection":"値上げと価格の交渉","author":{"@type":"Person","name":"杉本 啓輔","url":"https://pohoda.jp/operator.html"},"publisher":{"@type":"Organization","name":"Pohoda","url":"https://pohoda.jp/","logo":{"@type":"ImageObject","url":"https://pohoda.jp/apple-touch-icon.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pohoda.jp/journal/neage-ritsu-keisan.html"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://pohoda.jp/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://pohoda.jp/journal/"},{"@type":"ListItem","position":3,"name":"お金と仕事の整理","item":"https://pohoda.jp/journal/#okane"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"値上げ率は、どう計算しますか？","acceptedAnswer":{"@type":"Answer","text":"値上げ率（%）＝（新しい単価−今の単価）÷今の単価×100です。10,000円を10,500円にするなら、500÷10,000×100で5%です。割る数は、値上げする前の単価です。"}},{"@type":"Question","name":"エクセルで値上げ率を出す数式は？","acceptedAnswer":{"@type":"Answer","text":"今の単価をA2、新しい単価をB2に入れたとき、=(B2-A2)/A2 で出ます。セルの表示形式を「パーセンテージ」にします。率から新しい単価を出すときは =A2*(1+B2)、10円単位にそろえるときは =ROUND(A2*(1+B2),-1) です。"}},{"@type":"Question","name":"人件費が10%上がったら、単価も10%上げるのですか？","acceptedAnswer":{"@type":"Answer","text":"上げる率は、売上に占める人件費の割合によって変わります。人件費が売上の30%なら、30%×10%で3%です。この3%は、上がった人件費の額を単価に乗せるときの率です。"}},{"@type":"Question","name":"値上げ率は、税込と税抜のどちらで計算しますか？","acceptedAnswer":{"@type":"Answer","text":"前と後の条件がそろっていれば、消費税率が同じ間は、どちらで計算しても率は変わりません。取引先への文書では、単価が税抜か税込かを必ず書き添えます。"}}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人向けサービス</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="https://apps.apple.com/jp/developer/keisuke-sugimoto/id6776073638">App Store で見る</a>
+  </div>
+</header>
+
+<main class="marketing jr">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/journal/">読みもの</a></li><li><a href="/journal/#okane">お金と仕事の整理</a></li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/neage/"><img src="/assets/neage-icon.svg" alt="" width="22" height="22">ネアゲル</a><span class="jr-theme">値上げの計算</span></div>
+      <h1>値上げ率の<wbr>計算方法｜単価の<wbr>値上げ幅を出す式と<wbr>エクセル</h1>
+      <p class="jr-lead">単価を何%上げればいいかを、3つの式で計算します。値上げ後の単価の早見表と、人件費や材料費が上がった分から必要な率を出す方法、数字を入れるだけのエクセルを用意しました。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-13">2026年12月13日</time></dd></div><div><dt>読む目安</dt><dd>約7分</dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><p class="jr-answer"><strong>値上げ率の計算式は？</strong><br>値上げ率（%）＝（新しい単価−今の単価）÷今の単価×100。10,000円を10,500円にすると5%です。費用が上がった分から決めるときは、「売上に占めるその費用の割合×上がった率」を、費用ごとに足します。</p><ul><li>人件費が売上の30%で、人件費が10%上がったなら、必要な値上げ率は3%</li><li>上がった率を、そのまま値上げ率にしない</li><li>利益の率まで保ちたいときは、出た率を「費用の合計の割合」で割る</li></ul></aside>
+
+    <p>取引先にお願いする値上げなら、<a href="/neage/make/" data-at="top">ネアゲル</a>で都道府県と費用の割合を選ぶと、公表されている最低賃金などの数字から値上げ率を計算し、その率を入れたお願い文書を作れます。</p>
+
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#shiki">値上げ率の計算式</a></li><li><a href="#excel">エクセルの数式</a></li><li><a href="#hayami">値上げ後の単価の早見表</a></li><li><a href="#hitsuyou">費用が上がった分から、必要な値上げ率を出す</a></li><li><a href="#rieki">利益の「額」を守るか、「率」を守るか</a></li><li><a href="#suuji">上がった率の数字は、どこで調べるか</a></li><li><a href="#machigai">計算でよくある間違い</a></li><li><a href="#sheet">計算用のエクセル</a></li><li><a href="#tsutaeru">計算した率を、取引先に伝える</a></li><li><a href="#src">出典</a></li></ol></nav>
+
+    <h2 id="shiki">値上げ率の計算式</h2>
+    <p>使う式は、知りたいものによって3つに分かれます。</p>
+    <table class="stack">
+      <tr><th>何%の値上げか知りたい</th><td>（新しい単価−今の単価）÷今の単価×100<br>例：（10,500−10,000）÷10,000×100＝5%</td></tr>
+      <tr><th>値上げ後の単価を知りたい</th><td>今の単価×（1＋値上げ率÷100）<br>例：10,000×1.05＝10,500円</td></tr>
+      <tr><th>値上げ前の単価に戻したい</th><td>新しい単価÷（1＋値上げ率÷100）<br>例：10,500÷1.05＝10,000円</td></tr>
+    </table>
+    <p>3つ目で、10,500円から5%を引くと9,975円になり、元に戻りません。5%の元になる金額が、10,000円から10,500円に変わっているためです。前の単価に戻すときは、引くのではなく割ります。</p>
+
+    <h2 id="excel">エクセルの数式</h2>
+    <p>A2に今の単価、B2に新しい単価か値上げ率を入れたときの数式です。値上げ率のセルは、表示形式を「パーセンテージ」にしておきます（5% と入力すると、エクセルの中では 0.05 として扱われます）。Google スプレッドシートでも同じ数式が使えます。</p>
+    <table class="stack">
+      <tr><th>値上げ率</th><td><code>=(B2-A2)/A2</code></td></tr>
+      <tr><th>値上げ後の単価</th><td><code>=A2*(1+B2)</code></td></tr>
+      <tr><th>10円単位に四捨五入</th><td><code>=ROUND(A2*(1+B2),-1)</code></td></tr>
+      <tr><th>100円単位に切り上げ</th><td><code>=ROUNDUP(A2*(1+B2),-2)</code></td></tr>
+      <tr><th>値上げ前の単価</th><td><code>=A2/(1+B2)</code>（A2に新しい単価を入れたとき）</td></tr>
+    </table>
+    <p>単価をきりのよい数字にそろえると、実際の値上げ率は少し変わります。取引先に率を書くときは、そろえたあとの単価で計算し直した率を書いてください。</p>
+
+    <h2 id="hayami">値上げ後の単価の早見表</h2>
+    <div class="sheet-scroll"><table class="sheet" style="min-width:620px"><thead><tr><th>今の単価</th><th>3%</th><th>5%</th><th>8%</th><th>10%</th><th>15%</th><th>20%</th></tr></thead><tbody><tr><td>1,000円</td><td style="text-align:right">1,030円</td><td style="text-align:right">1,050円</td><td style="text-align:right">1,080円</td><td style="text-align:right">1,100円</td><td style="text-align:right">1,150円</td><td style="text-align:right">1,200円</td></tr><tr><td>3,000円</td><td style="text-align:right">3,090円</td><td style="text-align:right">3,150円</td><td style="text-align:right">3,240円</td><td style="text-align:right">3,300円</td><td style="text-align:right">3,450円</td><td style="text-align:right">3,600円</td></tr><tr><td>5,000円</td><td style="text-align:right">5,150円</td><td style="text-align:right">5,250円</td><td style="text-align:right">5,400円</td><td style="text-align:right">5,500円</td><td style="text-align:right">5,750円</td><td style="text-align:right">6,000円</td></tr><tr><td>10,000円</td><td style="text-align:right">10,300円</td><td style="text-align:right">10,500円</td><td style="text-align:right">10,800円</td><td style="text-align:right">11,000円</td><td style="text-align:right">11,500円</td><td style="text-align:right">12,000円</td></tr><tr><td>30,000円</td><td style="text-align:right">30,900円</td><td style="text-align:right">31,500円</td><td style="text-align:right">32,400円</td><td style="text-align:right">33,000円</td><td style="text-align:right">34,500円</td><td style="text-align:right">36,000円</td></tr><tr><td>50,000円</td><td style="text-align:right">51,500円</td><td style="text-align:right">52,500円</td><td style="text-align:right">54,000円</td><td style="text-align:right">55,000円</td><td style="text-align:right">57,500円</td><td style="text-align:right">60,000円</td></tr><tr><td>100,000円</td><td style="text-align:right">103,000円</td><td style="text-align:right">105,000円</td><td style="text-align:right">108,000円</td><td style="text-align:right">110,000円</td><td style="text-align:right">115,000円</td><td style="text-align:right">120,000円</td></tr></tbody></table></div>
+
+    <h2 id="hitsuyou">費用が上がった分から、必要な値上げ率を出す</h2>
+    <p>「材料が12%上がったから、単価も12%上げたい」とお願いすると、取引先から「材料費は単価の全部ではないですよね」と聞かれます。単価の中で、その費用が占める割合をかけるのが、説明の付く出し方です。</p>
+    <pre style="white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.8;background:#f6f5f1;border-radius:10px;padding:16px 18px;margin:12px 0 16px">必要な値上げ率 ＝ 売上に占めるその費用の割合 × 上がった率（費用ごとに出して足す）</pre>
+    <p>割合は、決算書や月ごとの帳簿で「その費用÷売上×100」を計算して出します。商品や仕事ごとに費用の中身が大きく違うときは、値上げしたい商品・仕事だけで出すと、実態に近づきます。</p>
+    <h3>割合と上がった率の早見表</h3>
+    <div class="sheet-scroll"><table class="sheet" style="min-width:620px"><thead><tr><th>売上に占める割合</th><th>5%上がった</th><th>10%上がった</th><th>15%上がった</th><th>20%上がった</th><th>30%上がった</th></tr></thead><tbody><tr><td>10%</td><td style="text-align:right">0.5%</td><td style="text-align:right">1%</td><td style="text-align:right">1.5%</td><td style="text-align:right">2%</td><td style="text-align:right">3%</td></tr><tr><td>20%</td><td style="text-align:right">1%</td><td style="text-align:right">2%</td><td style="text-align:right">3%</td><td style="text-align:right">4%</td><td style="text-align:right">6%</td></tr><tr><td>30%</td><td style="text-align:right">1.5%</td><td style="text-align:right">3%</td><td style="text-align:right">4.5%</td><td style="text-align:right">6%</td><td style="text-align:right">9%</td></tr><tr><td>40%</td><td style="text-align:right">2%</td><td style="text-align:right">4%</td><td style="text-align:right">6%</td><td style="text-align:right">8%</td><td style="text-align:right">12%</td></tr><tr><td>50%</td><td style="text-align:right">2.5%</td><td style="text-align:right">5%</td><td style="text-align:right">7.5%</td><td style="text-align:right">10%</td><td style="text-align:right">15%</td></tr><tr><td>60%</td><td style="text-align:right">3%</td><td style="text-align:right">6%</td><td style="text-align:right">9%</td><td style="text-align:right">12%</td><td style="text-align:right">18%</td></tr></tbody></table></div>
+    <h3>計算例：3つの費用が上がったとき</h3>
+    <p>単価10,000円の仕事で、材料費・人件費・光熱費が上がった例です。</p>
+    <div class="sheet-scroll"><table class="sheet" style="min-width:480px"><thead><tr><th>費用</th><th>売上に占める割合</th><th>上がった率</th><th>値上げ率への影響</th></tr></thead><tbody><tr><td>材料費</td><td style="text-align:right">30%</td><td style="text-align:right">12%</td><td style="text-align:right">3.6%</td></tr><tr><td>人件費</td><td style="text-align:right">35%</td><td style="text-align:right">8%</td><td style="text-align:right">2.8%</td></tr><tr><td>光熱費</td><td style="text-align:right">5%</td><td style="text-align:right">10%</td><td style="text-align:right">0.5%</td></tr><tr><td>そのほかの費用</td><td style="text-align:right">20%</td><td style="text-align:right">0%</td><td style="text-align:right">0%</td></tr><tr><td>合計</td><td style="text-align:right">90%</td><td style="text-align:right"></td><td style="text-align:right">6.9%</td></tr></tbody></table></div>
+    <p>合計の6.9%が、上がった費用を単価に乗せるための値上げ率です。新しい単価は、10,000×1.069＝10,690円になります。</p>
+
+    <h2 id="rieki">利益の「額」を守るか、「率」を守るか</h2>
+    <p>上の出し方は、上がった費用と同じ<strong>金額</strong>だけ単価を上げる計算です。手元に残る利益の額は変わりませんが、売上が大きくなる分、利益の<strong>率</strong>は下がります。鳥取県の研修資料でも、仕入れ値と同じ金額だけ上げると利益率が下がり、同じ割合で上げると利益率が保たれる例が示されています（<a href="https://www.pref.tottori.lg.jp/secure/1327500/230213_kousi_siryou.pdf" rel="noopener">鳥取県の講師資料・PDF</a>）。</p>
+    <p>利益の率まで保ちたいときは、出た率を、費用の合計が売上に占める割合で割ります。</p>
+    <pre style="white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.8;background:#f6f5f1;border-radius:10px;padding:16px 18px;margin:12px 0 16px">利益の率を保つ値上げ率 ＝ 必要な値上げ率 ÷ 費用の合計の割合</pre>
+    <table class="stack">
+      <tr><th>利益の額を守る</th><td>6.9%。単価は10,690円。利益は1,000円のまま、利益の率は10%から約9.4%に下がります。</td></tr>
+      <tr><th>利益の率を守る</th><td>6.9%÷90%＝約7.7%。単価は10,767円。利益は約1,077円、利益の率は10%のままです。</td></tr>
+    </table>
+    <p>取引先に根拠を聞かれたとき、説明しやすいのは1つ目です。「上がった費用の分だけ」と言い切れるからです。2つ目の率で話し合いを始めるときは、利益の率を保ちたい理由（設備の入れ替え、賃上げの原資など）も用意しておきます。</p>
+
+    <h2 id="suuji">上がった率の数字は、どこで調べるか</h2>
+    <p>自社の仕入れ伝票や給与の記録が、いちばん正確です。ただ、社内の数字は取引先に見せにくいことがあります。そのときは、公表されている数字を使います。</p>
+    <table class="stack">
+      <tr><th>人件費</th><td>都道府県別の最低賃金（厚生労働省）。例えば東京都は、2023年10月の1,113円から2026年10月の1,280円まで、15.0%上がっています。</td></tr>
+      <tr><th>材料費・光熱費</th><td>企業物価指数（日本銀行）。業種に近い品目を選び、前回の改定のころと今の指数を比べます。</td></tr>
+      <tr><th>運搬費</th><td>企業向けサービス価格指数の道路貨物輸送、企業物価指数の軽油（日本銀行）。</td></tr>
+    </table>
+    <p>指数から上がった率を出す式も、値上げ率と同じです。前回が120、今が138なら、（138−120）÷120×100＝15%です。比べる「前回」は、<strong>いまの単価を決めた月</strong>にそろえます。県ごとの最低賃金の移り変わりは、<a href="/neage/">ネアゲルの都道府県別のページ</a>でも確かめられます。根拠の数字を1枚にまとめる方法は、<a href="/neage/article/negotiation-materials/">値上げ交渉の資料の作り方</a>にあります。</p>
+    <p>内閣官房と公正取引委員会の指針は、労務費が上がっている根拠として、最低賃金の上昇率などの公表資料を使うことを挙げています。発注する側には、公表資料を使って示された価格を、合理的な根拠のあるものとして尊重するよう求めています。</p>
+    <p>数字を集めて割合をかける計算が手間なら、<a href="/neage/make/" data-at="mid">ネアゲル</a>に費用の割合と前回の改定日を入れると、出典つきの数字で値上げ率が出ます。</p>
+
+    <h2 id="machigai">計算でよくある間違い</h2>
+    <table class="stack">
+      <tr><th>新しい単価で割っている</th><td>10,000円を12,000円にするのは、2,000÷10,000で20%です。2,000÷12,000の16.7%ではありません。割るのは、値上げする前の単価です。</td></tr>
+      <tr><th>毎年の率を足している</th><td>春闘の賃上げ率は、2024年5.33%、2025年5.52%、2026年5.18%でした。足すと16.03%ですが、前の年の賃金に次の年の率がかかるので、正しくは1.0533×1.0552×1.0518で、約16.9%です。</td></tr>
+      <tr><th>上がった率を、そのまま値上げ率にしている</th><td>材料費が20%上がっても、材料費が売上の30%なら、必要な値上げ率は6%です。</td></tr>
+      <tr><th>%と「ポイント」を混ぜている</th><td>利益の率が10%から8%になったときは、「2ポイント下がった」と言います。「2%下がった」と書くと、10%の2%分（0.2ポイント）とも読めます。</td></tr>
+      <tr><th>単価をそろえたあと、率を直していない</th><td>10,690円を10,700円にそろえたら、率は7.0%です。文書の単価と率が合っていないと、取引先の確認で止まります。</td></tr>
+    </table>
+
+    <h2 id="sheet">計算用のエクセル</h2>
+    <p>この記事の計算を、数字を入れるだけで使える形にしました。メールアドレスの登録は要りません。色の付いたセルに入力します。</p>
+    <ul>
+      <li><strong>必要な値上げ率</strong>：費用ごとの割合と、前回・今の値を入れると、値上げ率と新しい単価が出ます（利益の額を守る場合と、率を守る場合の両方）。</li>
+      <li><strong>品目の一覧</strong>：品名と今の単価を並べると、値上げ後の単価と、端数をそろえたあとの実際の率が出ます（30行）。</li>
+      <li><strong>率だけ計算</strong>：今の単価と新しい単価から、値上げ率を出します。</li>
+    </ul>
+    <p><a class="btn btn-primary" href="/assets/neage-ritsu-keisan.xlsx" download>エクセルをダウンロード（.xlsx）</a></p>
+
+    <h2 id="tsutaeru">計算した率を、取引先に伝える</h2>
+    <p>率が出たら、文書には「今の単価・新しい単価・率・適用する日」の4つを並べて書きます。計算の過程は本文に書き込まず、別の紙に分けると読みやすくなります。</p>
+    <pre style="white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.8;background:#f6f5f1;border-radius:10px;padding:16px 18px;margin:12px 0 16px">つきましては、現在 10,000円（税抜）のところ、10,690円（税抜・6.9%）に改定させていただきたく、○年○月○日納品分からの適用をお願い申し上げます。
+率の内訳は、材料費の上昇分 3.6%、人件費の上昇分 2.8%、光熱費の上昇分 0.5% です。計算の根拠は別紙にまとめました。</pre>
+    <p>文書全体の例文は、<a href="/neage/article/price-increase-letter/">値上げのお願い文書の書き方と例文</a>で、断られたときの進め方は、<a href="/neage/article/when-refused/">値上げを断られたとき</a>で説明しています。</p>
+
+    <h2 id="src">出典</h2>
+    <ul>
+      <li><a href="https://www.pref.tottori.lg.jp/secure/1327500/230213_kousi_siryou.pdf" rel="noopener">鳥取県：価格転嫁の研修の講師資料（PDF）</a></li>
+      <li><a href="https://www.mhlw.go.jp/content/11200000/001756130.xlsx" rel="noopener">厚生労働省：地域別最低賃金の改定状況（エクセル）</a></li>
+      <li><a href="https://www.mhlw.go.jp/stf/newpage_74889.html" rel="noopener">厚生労働省：令和8年 民間主要企業春季賃上げ要求・妥結状況</a></li>
+      <li><a href="https://www.jftc.go.jp/dk/guideline/unyoukijun/romuhitenka.html" rel="noopener">公正取引委員会：労務費の適切な転嫁のための価格交渉に関する指針</a></li>
+      <li><a href="https://www.stat-search.boj.or.jp/" rel="noopener">日本銀行：時系列統計データ検索サイト</a></li>
+    </ul>
+    <p>この記事は計算の方法の説明で、法律や税金の相談ではありません。計算例の金額と割合は、説明のための例です。</p>
+
+<aside class="jr-biz"><p class="jr-box-title">ネアゲル について</p><p>この記事は、ネアゲルの開発元 Pohoda が書いています。ネアゲルは、取引先への値上げのお願い文書を作る Web サービスです。業種・都道府県・費用の割合を選ぶと、公表されている数字から希望の値上げ率を計算し、その率と新しい単価を入れたお願い文書ができます。登録は要りません。</p><a class="btn btn-primary" href="/neage/make/" data-at="card">自分の数字で文書を作る</a><a class="btn btn-ghost" href="/neage/">ネアゲルを見る</a></aside>
+<div class="jr-faq" id="faq"><h2 class="jr-h2">よくある質問</h2><div class="faq"><details><summary>値上げ率は、どう計算しますか？</summary><p>値上げ率（%）＝（新しい単価−今の単価）÷今の単価×100です。10,000円を10,500円にするなら、500÷10,000×100で5%です。割る数は、値上げする前の単価です。</p></details><details><summary>エクセルで値上げ率を出す数式は？</summary><p>今の単価をA2、新しい単価をB2に入れたとき、=(B2-A2)/A2 で出ます。セルの表示形式を「パーセンテージ」にします。率から新しい単価を出すときは =A2*(1+B2)、10円単位にそろえるときは =ROUND(A2*(1+B2),-1) です。</p></details><details><summary>人件費が10%上がったら、単価も10%上げるのですか？</summary><p>上げる率は、売上に占める人件費の割合によって変わります。人件費が売上の30%なら、30%×10%で3%です。この3%は、上がった人件費の額を単価に乗せるときの率です。</p></details><details><summary>値上げ率は、税込と税抜のどちらで計算しますか？</summary><p>前と後の条件がそろっていれば、消費税率が同じ間は、どちらで計算しても率は変わりません。取引先への文書では、単価が税抜か税込かを必ず書き添えます。</p></details></div></div>
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>東京を拠点に、自分たちのアプリ（iOS アプリとウェブサービス）を設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する読みもの"><h2 class="jr-h2">関連する読みもの</h2><div class="jr-rel"><a href="/neage/article/price-increase-letter/"><small>ネアゲル</small><b>値上げのお願い文書の書き方と例文</b><span>取引先に出す価格改定のお願いを、そのまま使える例文で。</span></a><a href="/neage/article/negotiation-materials/"><small>ネアゲル</small><b>値上げ交渉の資料の作り方</b><span>根拠の1枚に載せる公的な数字と計算。</span></a><a href="/neage/article/when-refused/"><small>ネアゲル</small><b>値上げを断られたとき</b><span>断られたあとの進め方と、相談できる窓口。</span></a></div></nav>
+<p class="jr-back"><a href="/journal/">← 読みもの一覧へ戻る</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">iPhone アプリ開発</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

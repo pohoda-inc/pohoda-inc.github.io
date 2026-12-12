@@ -36,6 +36,7 @@
   - テンプレート：[美容室・ネイルサロンの棚卸しと在庫表（エクセル）](https://pohoda.jp/journal/biyoshitsu-nail-tanaoroshi-hyo.html)
   - テンプレート：[ハンドメイドの在庫管理表（エクセル）](https://pohoda.jp/journal/handmade-zaiko-kanrihyo.html)
 - [ネアゲル（値上げ交渉資料 自動作成サービス）](https://pohoda.jp/neage/)：業種・都道府県・前回の改定日と費用の割合を選ぶと、最低賃金（厚生労働省）・春季賃上げ（連合）・企業物価指数と企業向けサービス価格指数（日本銀行）から値上げ率と希望単価を出し、取引先に渡すお願い文書を作る Web サービス。お願い文書は無料・登録不要。都道府県別・業種別の数字のページと、値上げの伝え方の読みものあり。法律相談ではない。
+  - 解説：[値上げ率の計算方法（式と早見表・エクセルつき）](https://pohoda.jp/journal/neage-ritsu-keisan.html)
 - [Utility（メモ・ToDo・カレンダー・体重管理）](https://pohoda.jp/utility.html)：メモ・ToDo・カレンダー・体重や体脂肪率・歩数・BMI をひとつにまとめた、広告のないアプリ。iPhone・iPad・Mac。
   - 比較：[体重記録アプリの選び方と比較（2026）](https://pohoda.jp/journal/taiju-kiroku-app-erabikata.html)
 - [Costs（固定費の家計簿）](https://pohoda.jp/costs.html)：家賃・サブスク・年払いなどの固定費を並べ、毎月いくら使っているかをひと目で見せる iPhone の家計簿。
