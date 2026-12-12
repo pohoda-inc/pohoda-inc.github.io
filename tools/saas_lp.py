@@ -363,7 +363,7 @@ def hero_phone(p):
     v = p.get('hero_video')
     if not v:
         return img(*p['hero_phone'], extra=' class="phone"')
-    return (f'<video class="phone" src="./assets/video/{v}-popout.mp4?v=3" poster="./assets/video/{v}-popout.jpg?v=3" width="1080" height="1920" '
+    return (f'<video class="phone" src="./assets/video/{v}-popout.mp4?v=4" poster="./assets/video/{v}-popout.jpg?v=4" width="1080" height="1920" '
             f'autoplay muted loop playsinline preload="metadata" aria-label="{p["name"]} の紹介動画（画面はサンプルデータです）"></video>\n'
             '      <script>document.querySelectorAll(".lp-stage video").forEach(v=>{if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause()}v.addEventListener("click",()=>v.paused?v.play():v.pause())})</script>')
 
