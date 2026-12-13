@@ -19,6 +19,8 @@
   - テンプレート：[回数券の管理表（エクセル・印刷用）](https://pohoda.jp/journal/kaisuken-kanrihyo-template.html)
 - [Keep In Touch（誕生日・連絡のリマインド）](https://pohoda.jp/keep-in-touch.html)：しばらく連絡していない大切な人をリマインドし、誕生日・記念日も知らせる iPhone アプリ。
   - 比較：[誕生日管理アプリの選び方と比較（2026）](https://pohoda.jp/journal/tanjoubi-kanri-app-erabikata.html)
+  - 解説：[iPhone で誕生日を通知する方法](https://pohoda.jp/journal/iphone-tanjoubi-tsuuchi-houhou.html)
+  - 解説：[誕生日の通知が来ないとき・何時に来るか・前日に知らせる設定](https://pohoda.jp/journal/iphone-tanjoubi-tsuuchi-konai.html)
 - [Glidwell（転職活動の選考管理）](https://pohoda.jp/glidwell.html)：複数の転職エージェントを併用する人向けに、選考のフェーズ・次にやること・書類をまとめる iPhone アプリ。
   - 比較：[就活・転職の管理アプリの選び方と比較（2026）](https://pohoda.jp/journal/shukatsu-tenshoku-kanri-app-erabikata.html)
 - [Graph（数字の記録とグラフ）](https://pohoda.jp/graph.html)：体重・資産・収入・勉強時間・売上などの数字を2タップで記録し、自動でグラフにする iPhone アプリ。
