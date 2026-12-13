@@ -25,7 +25,7 @@ BEACON = ("<!-- Cloudflare Web Analytics --><script defer src='https://static.cl
 
 # ---- 日本語
 APPS = [("/katachi.html", "KATACHI"), ("/keep-in-touch.html", "Keep In Touch"), ("/glidwell.html", "Glidwell"),
-        ("/graph.html", "Graph"), ("/utility.html", "Utility"), ("/costs.html", "Costs"), ("/dayglyph.html", "Dayglyph"),
+        ("/graph.html", "Graph"), ("/utility.html", "Utility"), ("/costs.html", "Costs"), ("/limitos.html", "Limitos"), ("/dayglyph.html", "Dayglyph"),
         ("/dayday.html", "DayDay"), ("/pre-interview.html", "Pre Interview")]
 WEB = [("/ai-mail-auto/", "AI Mail Auto"), ("/yane.html", "YANE"), ("/insight.html", "Insight"), ("/drivescape.html", "DriveScape")]
 # 法人向けは、トップの #business・business.html・ここの3か所で同じ顔ぶれにする。
