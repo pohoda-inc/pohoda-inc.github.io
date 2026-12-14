@@ -55,10 +55,12 @@
       <a class="lp-btn lp-btn-sub" href="https://interview-api.pohoda.jp/buy">Webで購入する</a>
     </div>
     <p class="lp-assure">10セット分 12,000円（税込）・1人1,200円・有効期限なし・月額なし・請求書払い可</p>
+    <style>.saas .lp-phones video{display:block;width:100%;max-width:270px;aspect-ratio:9/16;height:auto;border:6px solid #1c1b19;border-radius:38px;background:#1c1b19;box-shadow:0 30px 70px -24px rgba(28,27,25,.4);cursor:pointer}@media (max-width:860px){.saas .lp-phones video{border-width:4px;border-radius:26px}}@media (max-width:560px){.saas .lp-phones video{border-width:3px;border-radius:16px}}</style>
     <figure class="lp-phones">
-      <div><img src="./assets/biz/phone-interview.jpg" alt="面接中の画面。求職者の発言と、AIの面接官の深掘りの質問が字幕で並ぶ" width="644" height="1400" fetchpriority="high"><span>面接 15分</span></div>
+      <div><video src="./assets/video/pre-interview-business-popout.mp4?v=1" poster="./assets/video/pre-interview-business-popout.jpg?v=1" width="1080" height="1920" autoplay muted loop playsinline preload="metadata" aria-label="Pre Interview 法人版の紹介動画（画面はサンプルデータです。面接官はAIです）"></video><span>紹介動画</span></div>
       <div><img src="./assets/biz/phone-report.jpg" alt="講評の画面。総合の点と、評価項目ごとの結果" width="644" height="1400" fetchpriority="high"><span>講評</span></div>
       <div><img src="./assets/biz/phone-lesson.jpg" alt="レッスンの画面。AIのコーチと、講評の改善点を言い直す" width="644" height="1400"><span>レッスン 15分</span></div>
+      <script>document.querySelectorAll(".lp-phones video").forEach(v=>{if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause()}v.addEventListener("click",()=>v.paused?v.play():v.pause())})</script>
     </figure>
     <p class="lp-cap">画面はサンプルの内容です。面接官はAIです。講評はAIによる参考の評価で、面接の結果や合否を保証するものではありません。</p>
   </section>
