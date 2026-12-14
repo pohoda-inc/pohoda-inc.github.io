@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>社内文書を、社外に出さずに AI に聞く（オンプレミス）｜AI Mail Auto 社内サーバー</title>
+<meta name="description" content="就業規則・マニュアル・手順書を社内の箱（Mac mini）に入れておくと、社員がブラウザで質問し、どの文書の何ページかを付けて AI が答えます。文書も質問も会社の外へ出ません。試してみたい会社さまのご相談をメールで受け付けています。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<link rel="canonical" href="https://pohoda.jp/ai-mail-auto/docs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:title" content="社内文書を、社外に出さずに AI に聞く（オンプレミス）｜AI Mail Auto 社内サーバー">
+<meta property="og:description" content="就業規則・マニュアル・手順書を社内の箱（Mac mini）に入れておくと、社員がブラウザで質問し、どの文書の何ページかを付けて AI が答えます。文書も質問も会社の外へ出ません。試してみたい会社さまのご相談をメールで受け付けています。">
+<meta property="og:url" content="https://pohoda.jp/ai-mail-auto/docs/">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-ai-mail-auto-local.png">
+<meta name="theme-color" content="#fbfaf8">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="stylesheet" href="/styles.css?v=31">
+<link rel="stylesheet" href="/assets/saas.css?v=4">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "AI Mail Auto 社内サーバー（社内文書の検索）", "applicationCategory": "BusinessApplication", "operatingSystem": "macOS（社内の Mac mini・Mac Studio）・ブラウザで利用", "url": "https://pohoda.jp/ai-mail-auto/docs/", "description": "社内に置く Mac mini の中で生成 AI が動き、社内文書を社外に出さずに、出典つきで質問に答えるオンプレミスの仕組み。", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "AI Mail Auto", "item": "https://pohoda.jp/ai-mail-auto/"}, {"@type": "ListItem", "position": 3, "name": "社内サーバー", "item": "https://pohoda.jp/ai-mail-auto/local/"}, {"@type": "ListItem", "position": 4, "name": "社内文書の検索", "item": "https://pohoda.jp/ai-mail-auto/docs/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どんな文書を入れられますか？", "acceptedAnswer": {"@type": "Answer", "text": "PDF・Word（.docx）・Excel（.xlsx）・CSV・テキストです。画像だけの PDF（紙をスキャンしたもの）と、古い形式（.doc・.xls）は、いまは読めません。1つのファイルは10MBまでです。"}}, {"@type": "Question", "name": "答えはどのくらい正確ですか？", "acceptedAnswer": {"@type": "Answer", "text": "入れた文書に書かれていることだけで答え、根拠にした文書と何ページかを必ず付けます。文書に無いことは「見つかりませんでした」と答えます。大事なことは、付いている出典を開いて確かめてください。"}}, {"@type": "Question", "name": "人によって見られる文書を分けられますか？", "acceptedAnswer": {"@type": "Answer", "text": "いまは分けられません。箱に入れた文書は、箱に入れる人なら誰でも検索できます。部署ごとに分けたいときは、箱を部署ごとに置く形になります。"}}, {"@type": "Question", "name": "インターネットに一切つながなくても使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "ライセンスの確認と更新のために、ときどきつなぎます。文書も質問も送りません。完全に切り離す運用をご希望の場合は、ご相談ください。"}}, {"@type": "Question", "name": "メールの AI（AI Mail Auto）と一緒に使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えます。同じ社内の箱の中で、メールの AI と社内文書の検索の両方が動きます。"}}]}
+</script>
+</head>
+<body class="saas">
+<header class="lp-top"><div class="lp">
+  <a class="m" href="/" aria-label="Pohoda トップ"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"></a>
+  <a class="up" href="/business.html">法人向けサービス</a>
+  <nav aria-label="AI Mail Auto のページ"><a class="me" href="/ai-mail-auto/"><img src="/assets/ai-mail-auto-icon.svg" alt="" width="22" height="22">AI Mail Auto</a><a href="/ai-mail-auto/">個人で使う</a><a href="/ai-mail-auto/business/">会社で使う</a><a href="/ai-mail-auto/pc/">for PC</a><a href="/ai-mail-auto/local/" aria-current="page">社内サーバー</a><a href="/ai-mail-auto/guide/">使い方</a><a href="/ai-mail-auto/articles/">記事</a></nav>
+  <a class="lp-btn lp-btn-main" href="#contact">試したい・相談する</a>
+</div></header>
+
+<main class="marketing aima aima-local ol">
+<section class="ol-hero"><div class="wrap ol-hero-in">
+<div class="ol-copy">
+<p class="kind"><span class="dot"></span>オンプレミスの社内文書の検索 ・ 試せる会社さまを募集中</p>
+<h1>社内の文書を、<wbr>社外に出さずに AI に聞く。</h1>
+<p class="lead">就業規則やマニュアル、手順書を社内の箱（Mac mini）に入れておくと、社員がブラウザで質問し、AI がどの文書の何ページかを付けて答えます。文書も質問も、会社の外へは出ません。</p>
+<div class="btn-row"><a class="btn btn-primary" href="#contact">試したい・相談する</a><a class="btn btn-ghost" href="#what">できることを見る</a></div>
+</div>
+<svg class="hero-art" viewBox="0 0 520 340" role="img" aria-label="社内の壁の中に、文書の束と AI の箱がある。社員の質問に、文書の番号を付けて答えている。外へ向かう矢印は、壁で止まっている。">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9a9184"/></marker></defs>
+<rect x="14" y="40" width="330" height="270" rx="18" fill="#fff" stroke="#1c1814" stroke-width="1.5"/>
+<text x="32" y="68" font-size="12" fill="#6b6459" letter-spacing=".08em">社内</text>
+<g fill="#faf8f4" stroke="#1c1814" stroke-width="1.5" stroke-linejoin="round"><path d="M44 96h44l12 12v62H44z"/><path d="M52 104h44l12 12v62H52z"/><path d="M60 112h44l12 12v62H60z"/></g>
+<g stroke="#9a9184" stroke-width="1.5"><path d="M70 140h34M70 150h34M70 160h22"/></g>
+<text x="86" y="210" font-size="11" fill="#6b6459" text-anchor="middle">社内の文書</text>
+<path d="M124 150H186" stroke="#9a9184" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#ah)"/>
+<g transform="translate(192 120)" fill="none" stroke="#1c1814" stroke-width="1.5"><rect width="120" height="60" rx="10" fill="#faf8f4"/><circle cx="60" cy="30" r="14" stroke="#2f7d5b"/><path d="M53 36l7-14 7 14M55 32h10" stroke="#2f7d5b"/></g>
+<text x="252" y="200" font-size="11" fill="#6b6459" text-anchor="middle">社内の箱（Mac mini）</text>
+<g transform="translate(40 232)"><rect width="286" height="58" rx="10" fill="#faf8f4" stroke="#1c1814" stroke-width="1.5"/><text x="14" y="24" font-size="12" fill="#1c1814">有給は、5日前までに申請します。</text><text x="210" y="24" font-size="11" fill="#2f7d5b">[1]</text><text x="14" y="44" font-size="10.5" fill="#6b6459">[1] 就業規則.pdf  p.12</text></g>
+<path d="M344 150H430" stroke="#9a9184" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<path d="M344 124v52" stroke="#1c1814" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(386 150)" fill="none" stroke="#1c1814" stroke-width="1.5" stroke-linecap="round"><circle r="12" fill="#fff"/><path d="M-5-5l10 10M5-5l-10 10"/></g>
+<g transform="translate(425 64)" fill="#faf8f4" stroke="#9a9184" stroke-width="1.5"><path d="M20 70a18 18 0 010-36 24 24 0 0146-6 20 20 0 013 42z"/></g>
+<text x="470" y="164" font-size="11" fill="#6b6459" text-anchor="middle">外の AI</text>
+<text x="440" y="210" font-size="12" fill="#2f7d5b" text-anchor="middle">文書も質問も外へ出ません</text>
+</svg>
+</div></section>
+
+<section class="ol-s alt"><div class="wrap">
+<p class="ol-k">入れる文書の例</p>
+<h2>「あの資料のどこかに書いてあった」を、すぐ探せます</h2>
+<div class="rcs"><div class="rc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg><h3>就業規則・社内規程</h3><p>「有給は何日前に申請？」「慶弔休暇は何日？」に、規程の条文を付けて答えます。</p></div><div class="rc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><h3>作業手順書・マニュアル</h3><p>「この機械の清掃の手順は？」を、手順書のページを付けて答えます。</p></div><div class="rc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10l5 3V10l5 3V6h6v14z"/></svg><h3>製品の仕様書・図面の説明</h3><p>「型番 A-200 の耐荷重は？」のような細かい数字を、資料から探します。</p></div><div class="rc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><h3>過去の見積・提案書</h3><p>「前に似た案件はいくらで出した？」を、社内の資料から拾います。</p></div></div>
+<p class="note">ChatGPT などの外のサービスに社内の文書を入れられない会社向けです。</p>
+</div></section>
+
+<section id="what" class="ol-s"><div class="wrap">
+<p class="ol-k">できること</p>
+<h2>社内の箱でできること</h2>
+<figure class="shot"><img src="/assets/ai-mail-auto-docs-shot.jpg" width="656" height="402" loading="lazy" alt="社内文書に聞く画面。有給休暇の申請について質問すると、就業規則の3ページを出典に付けて答えている。"><figcaption>実際の画面（架空の会社の就業規則を入れて質問したところ）</figcaption></figure>
+<div class="feats"><div class="ft"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><b>出典つきで答える</b><span>答えの文ごとに [1] のような番号を付け、どの文書の何ページかを示します。押すと元の文書が開きます。</span></div><div class="ft"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 20h16"/></svg><b>文書を入れるだけ</b><span>ブラウザの画面から PDF・Word・Excel を入れると、数分で検索できるようになります。</span></div><div class="ft"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M8 21h8"/></svg><b>ブラウザで使う</b><span>社員のパソコンに入れるソフトはありません。社内のネットワークから、ブラウザで開きます。</span></div><div class="ft"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="14" height="10" rx="2"/><path d="M9 12h6"/></svg><b>メールの AI と同じ箱</b><span>Thunderbird のメールの AI（AI Mail Auto）と、同じ社内の箱で動きます。</span></div></div>
+</div></section>
+
+<section class="ol-s alt"><div class="wrap">
+<p class="ol-k">いまの制限</p>
+<h2>先にお伝えしておくこと</h2>
+<ul class="lim"><li>画像だけの PDF（紙をスキャンしたもの）は、いまは読めません。</li><li>人によって見られる文書を分ける仕組みは、まだありません。箱に入れた文書は、箱に入れる人なら誰でも検索できます。</li><li>AI が答えを書き終えるまで、十数秒かかります（当方の試験で13〜16秒）。文字は書けたところから順に出ます。</li><li>メモリ32GB の箱で、同時に答えられるのは2人までです（3人目は少し待ちます）。</li></ul>
+<p class="note">箱の料金や仕組みは、<a href="/ai-mail-auto/local/">社内サーバーのページ</a>をご覧ください。社内文書の検索は、社内サーバーに入っている機能です。</p>
+</div></section>
+
+<section id="faq" class="ol-s"><div class="wrap">
+<p class="ol-k">よくある質問</p>
+<h2>よくある質問</h2>
+<div class="faq"><details><summary>どんな文書を入れられますか？</summary><p>PDF・Word（.docx）・Excel（.xlsx）・CSV・テキストです。画像だけの PDF（紙をスキャンしたもの）と、古い形式（.doc・.xls）は、いまは読めません。1つのファイルは10MBまでです。</p></details><details><summary>答えはどのくらい正確ですか？</summary><p>入れた文書に書かれていることだけで答え、根拠にした文書と何ページかを必ず付けます。文書に無いことは「見つかりませんでした」と答えます。大事なことは、付いている出典を開いて確かめてください。</p></details><details><summary>人によって見られる文書を分けられますか？</summary><p>いまは分けられません。箱に入れた文書は、箱に入れる人なら誰でも検索できます。部署ごとに分けたいときは、箱を部署ごとに置く形になります。</p></details><details><summary>インターネットに一切つながなくても使えますか？</summary><p>ライセンスの確認と更新のために、ときどきつなぎます。文書も質問も送りません。完全に切り離す運用をご希望の場合は、ご相談ください。</p></details><details><summary>メールの AI（AI Mail Auto）と一緒に使えますか？</summary><p>使えます。同じ社内の箱の中で、メールの AI と社内文書の検索の両方が動きます。</p></details></div>
+</div></section>
+
+<section id="contact" class="ol-s alt"><div class="wrap">
+<div class="ct">
+<div>
+<p class="ol-k">相談・試験導入</p>
+<h2>お手持ちの文書で、試すところから</h2>
+<p class="sub">いまは、最初に試していただける会社さまを募集しています。入力フォームはありません。「メールで相談する」を押すと、お使いのメールソフトで新しいメールが開きます。下の5つの項目に書き足して送ってください。メールでお返事します。</p>
+<ol class="ctl"><li>会社名</li><li>使う人数</li><li>入れたい文書の種類と、だいたいの量</li><li>社外に出せない理由（任意）</li><li>希望する時期</li></ol>
+</div>
+<div class="ctr">
+<a class="btn btn-primary" href="mailto:info@pohoda.jp?subject=%E7%A4%BE%E5%86%85%E6%96%87%E6%9B%B8%E3%81%AE%E6%A4%9C%E7%B4%A2%EF%BC%88%E7%A4%BE%E5%86%85%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%EF%BC%89%E3%81%AE%E7%9B%B8%E8%AB%87&amp;body=%E4%BC%9A%E7%A4%BE%E5%90%8D%EF%BC%9A%0D%0A%E4%BD%BF%E3%81%86%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E5%85%A5%E3%82%8C%E3%81%9F%E3%81%84%E6%96%87%E6%9B%B8%E3%81%AE%E7%A8%AE%E9%A1%9E%E3%81%A8%E3%80%81%E3%81%A0%E3%81%84%E3%81%9F%E3%81%84%E3%81%AE%E9%87%8F%EF%BC%9A%0D%0A%E7%A4%BE%E5%A4%96%E3%81%AB%E5%87%BA%E3%81%9B%E3%81%AA%E3%81%84%E7%90%86%E7%94%B1%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0D%0A%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E6%99%82%E6%9C%9F%EF%BC%9A%0D%0A">メールで相談する</a>
+<p class="small">メールが開かないときは、info@pohoda.jp 宛てに、件名「社内文書の検索（社内サーバー）の相談」で5つの項目を書いて送ってください。</p>
+<p>ご相談だけでも大丈夫です。売り込みの電話はしません。</p>
+<p class="small">メールの AI は、<a href="/ai-mail-auto/local/">社内サーバー（メール）</a>へ。</p>
+</div>
+</div>
+</div></section>
+</main>
+<style>
+.ol{--ok:#2f7d5b}
+.ol h1,.ol h2,.ol h3,.ol b,.ol .btn,.ol summary{font-weight:400}
+.ol .btn{font-weight:500}
+.ol .wrap{max-width:1080px}
+.ol-s{padding:72px 0}.ol-s.alt{background:var(--bg-2)}
+.ol-k{font-size:12px;letter-spacing:.12em;color:var(--ink-2);margin-bottom:10px}
+.ol h2{font-size:28px;line-height:1.4;margin:0 0 20px;font-weight:500}
+.ol .sub{color:var(--ink-2);font-size:15px;line-height:1.9;max-width:40em;margin:-6px 0 24px}
+.ol .note{color:var(--ink-2);font-size:14px;margin-top:22px;line-height:1.8}
+.ol .note a{color:var(--ink);text-decoration:underline}
+.ol-hero{padding:56px 0 64px}
+.ol-hero-in{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center}
+.ol-hero h1{font-size:44px;line-height:1.35;font-weight:500;margin:14px 0 18px;text-align:left}
+.ol .kind{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink-2);border:1px solid var(--line-2);border-radius:999px;padding:5px 13px}
+.ol .kind .dot{width:6px;height:6px;border-radius:50%;background:var(--ok)}
+.ol .lead{font-size:16px;line-height:1.95;color:var(--ink-2)}
+.hero-art{width:100%;height:auto;display:block}
+.rcs{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.rc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 16px}
+.rc .ic{width:26px;height:26px;color:var(--ink);margin-bottom:14px}
+.rc h3{font-size:14.5px;font-weight:500;line-height:1.5;margin-bottom:8px}
+.rc p{font-size:13px;line-height:1.8;color:var(--ink-2)}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
+.ft{border-top:1px solid var(--line-2);padding-top:14px;display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--ink-2);line-height:1.8}
+.ft .ic{width:22px;height:22px;color:var(--ink)}
+.ft b{color:var(--ink);font-size:15px;font-weight:500}
+.pc{display:block;font-style:normal;font-size:12px;color:var(--ok);margin-top:4px}
+.figs{display:grid;grid-template-columns:1.7fr 1fr;gap:20px;align-items:start}
+.figs.two{grid-template-columns:1fr 1fr;margin-top:20px}.figs.one{margin-top:20px}.figs.one .note{margin:0}
+.fig{margin:0}
+.frame{border:1px solid var(--line-2);border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(28,24,20,.04)}
+.frame .bar{display:flex;gap:6px;padding:9px 12px;background:var(--bg-2);border-bottom:1px solid var(--line)}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:var(--line-2)}
+.frame img{display:block;width:100%;height:auto}
+.fig figcaption{padding:12px 2px 0;font-size:13px;color:var(--ink-2)}
+.fig figcaption b{display:block;color:var(--ink);font-size:15px;font-weight:500}
+.ol .btn-row.mid{margin-top:32px}
+.flowbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.flow{width:100%;height:auto;display:block}
+.test{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;font-size:14px;line-height:1.85;color:var(--ink-2)}
+.tt b{display:block;color:var(--ink);font-size:14px;font-weight:500;margin-bottom:6px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;counter-reset:s}
+.steps li{position:relative;padding:0 14px 0 0;display:flex;flex-direction:column;gap:6px;font-size:13px;line-height:1.75;color:var(--ink-2)}
+.steps li::before{content:"";position:absolute;top:16px;left:44px;right:8px;border-top:1px dashed var(--line-2)}
+.steps li:last-child::before{display:none}
+.steps .ic{width:32px;height:32px;padding:6px;border:1px solid var(--line-2);border-radius:50%;background:#fff;color:var(--ink);box-sizing:border-box;width:34px;height:34px}
+.steps .n{font-size:11px;letter-spacing:.1em;color:var(--muted);margin-top:6px}
+.steps b{color:var(--ink);font-size:14.5px;font-weight:500}
+.price{background:#fff;border:1px solid var(--line-2);border-radius:18px;padding:30px 32px;max-width:640px}
+.pl{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.pl .from{font-size:14px;color:var(--ink-2)}.pl .amt{font-size:38px;font-weight:500;letter-spacing:.01em}.pl .tx{font-size:13px;color:var(--ink-2)}
+.pr div{display:grid;grid-template-columns:11em 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.pr div:first-child{border-top:0}.pr dt{font-size:14px;color:var(--ink)}.pr dd{font-size:14px;line-height:1.8;color:var(--ink-2)}@media(max-width:600px){.pr div{grid-template-columns:1fr;gap:2px}}
+.capw{margin-top:56px}
+.caps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:900px}
+.cap{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px;display:flex;flex-direction:column;gap:6px}
+.cap .k{font-size:13px;color:var(--ink-2)}.cap .v{font-size:38px;font-weight:500;letter-spacing:.01em;line-height:1.2}.cap .v small{font-size:15px;font-weight:400;margin-left:4px;color:var(--ink-2)}.cap .d{font-size:13px;line-height:1.7;color:var(--ink-2)}
+.caph{font-size:16px;font-weight:500;margin:34px 0 12px}
+.tiers{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:900px}
+.tier{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:4px}
+.tier .k{font-size:13px;color:var(--ink-2)}.tier .m{font-size:22px;font-weight:500}.tier .d{font-size:13.5px;line-height:1.7;color:var(--ink-2)}
+@media(max-width:760px){.tiers{grid-template-columns:1fr}}
+.capn{margin-top:18px;padding-left:18px;font-size:14px;line-height:2;color:var(--ink-2);max-width:46em}
+@media(max-width:760px){.caps{grid-template-columns:1fr}.cap .v{font-size:32px}}
+.price ul{padding-left:18px;font-size:14px;line-height:2;color:var(--ink-2)}
+.price .warn{margin-top:16px;display:inline-block;font-size:12.5px;color:var(--ink-2);border:1px solid var(--line-2);border-radius:999px;padding:3px 12px}
+.ol .faq{margin:0;max-width:760px}
+.ct{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;background:var(--ink);color:#fff;border-radius:22px;padding:44px}
+.ct .ol-k{color:#bdb6aa}.ct h2{color:#fff}.ct .sub{color:#d9d4cc;margin-bottom:16px}
+.ctl{margin:0;padding-left:1.4em;color:#ece8e0;font-size:14px;line-height:1.9}
+.ctr{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.ctr .btn-primary{background:#fff;color:var(--ink)}.ctr .btn-primary:hover{background:#ece8e0}
+.ctr p{font-size:14px;line-height:1.8;color:#ece8e0}.ctr .small{font-size:12.5px;color:#bdb6aa}.ctr a:not(.btn){color:#fff;text-decoration:underline}
+@media(max-width:960px){
+.ol-hero-in{grid-template-columns:1fr}.ol-hero h1{font-size:34px}
+.rcs{grid-template-columns:repeat(2,1fr)}.feats{grid-template-columns:repeat(2,1fr)}.figs,.figs.two,.figs.one{grid-template-columns:1fr}
+.test{grid-template-columns:1fr}.ct{grid-template-columns:1fr;padding:32px 24px}
+.steps{grid-template-columns:1fr;gap:20px}.steps li{padding:0 0 0 0}.steps li::before{display:none}
+}
+@media(max-width:600px){
+.ol-s{padding:48px 0}.ol h2{font-size:22px}.ol-hero{padding:32px 0 40px}.ol-hero h1{font-size:28px}
+.rcs{grid-template-columns:1fr}.flowbox{padding:12px;overflow-x:auto}.flow{min-width:480px}.price{padding:22px 20px}.pl .amt{font-size:32px}
+.ol .btn-row .btn{flex:1 1 100%;text-align:center}
+}
+</style>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/limitos.html">Limitos</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">iPhone アプリ開発</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+<style>.ol .shot{margin:0 0 32px;max-width:656px}.ol .shot img{width:100%;height:auto;border:1px solid var(--line,#e3e3df);border-radius:14px;display:block}.ol .shot figcaption{color:var(--ink-2);font-size:13px;margin-top:8px}.ol .lim{margin:0;padding-left:1.2em;max-width:44em;line-height:1.9;color:var(--ink)}.ol .lim li{margin:6px 0}</style>
+</body>
+</html>
