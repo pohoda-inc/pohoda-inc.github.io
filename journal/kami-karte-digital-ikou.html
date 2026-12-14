@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6813791048">
+<title>紙のカルテをアプリに移す方法｜写真・エクセル・CSV</title>
+<meta name="description" content="紙のカルテをアプリに移す順番を整理しました。全部は移さず、新しい人から。写真・手入力・エクセルから CSV で取り込む3つの方法と、取り込みの決まり、取り込みの結果の確かめ方。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/journal/kami-karte-digital-ikou.html">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="紙のカルテをアプリに移す方法｜写真・エクセル・CSV">
+<meta property="og:description" content="紙のカルテをアプリに移す順番を整理しました。全部は移さず、新しい人から。写真・手入力・エクセルから CSV で取り込む3つの方法と、取り込みの決まり、取り込みの結果の確かめ方。">
+<meta property="og:url" content="https://pohoda.jp/journal/kami-karte-digital-ikou.html">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-one-crm.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-15">
+<meta property="article:modified_time" content="2026-12-15">
+<meta property="article:author" content="https://pohoda.jp/operator.html">
+<meta property="article:section" content="顧客管理・カルテ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="紙のカルテをアプリに移す方法｜写真・エクセル・CSV">
+<meta name="twitter:description" content="紙のカルテをアプリに移す順番を整理しました。全部は移さず、新しい人から。写真・手入力・エクセルから CSV で取り込む3つの方法と、取り込みの決まり、取り込みの結果の確かめ方。">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-one-crm.png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=23">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"紙のカルテをアプリに移す方法｜写真・エクセル・CSV","description":"紙のカルテをアプリに移す順番を整理しました。全部は移さず、新しい人から。写真・手入力・エクセルから CSV で取り込む3つの方法と、取り込みの決まり、取り込みの結果の確かめ方。","image":["https://pohoda.jp/assets/og/og-one-crm.png"],"datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"ja","articleSection":"顧客管理・カルテ","author":{"@type":"Person","name":"杉本 啓輔","url":"https://pohoda.jp/operator.html"},"publisher":{"@type":"Organization","name":"Pohoda","url":"https://pohoda.jp/","logo":{"@type":"ImageObject","url":"https://pohoda.jp/apple-touch-icon.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pohoda.jp/journal/kami-karte-digital-ikou.html"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://pohoda.jp/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://pohoda.jp/journal/"},{"@type":"ListItem","position":3,"name":"顧客管理・カルテ","item":"https://pohoda.jp/journal/#kokyaku"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"紙のカルテは、全部アプリに移さないといけませんか？","acceptedAnswer":{"@type":"Answer","text":"移す必要はありません。最後の来店が新しい人から、範囲を決めて移します。古い紙は、そのまま保管するか、期間を決めて処分します。"}},{"@type":"Question","name":"エクセルを通さずに、紙の写真だけで管理できますか？","acceptedAnswer":{"@type":"Answer","text":"紙の控えとしては使えます。ただ、写真は検索できず、「最後に来た日」も自動では出ないので、次に連絡する人を探す用途には向きません。"}},{"@type":"Question","name":"One CRM に、エクセルのデータを入れられますか？","acceptedAnswer":{"@type":"Answer","text":"CSV で取り込めます。Excel のブック（.xlsx）のままでは読めないので、「CSV（コンマ区切り）」で保存し直します。UTF-8 と Shift_JIS のどちらも読めます。"}},{"@type":"Question","name":"取り込みで、来店が顧客につながりません。なぜですか？","acceptedAnswer":{"@type":"Answer","text":"来店の CSV の「顧客」の列の名前が、取り込んだ顧客の名前と同じ字でないか、同じ名前の人が2人以上いるためです。先に顧客を取り込んでから、来店を取り込みます。つながらなかった行数は、取り込みの結果に出ます。"}}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人向けサービス</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="https://apps.apple.com/jp/developer/keisuke-sugimoto/id6776073638">App Store で見る</a>
+  </div>
+</header>
+
+<main class="marketing jr">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/journal/">読みもの</a></li><li><a href="/journal/#kokyaku">顧客管理・カルテ</a></li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/one-crm.html"><img src="/assets/onecrm-icon.png" alt="" width="22" height="22">One CRM</a><span class="jr-theme">顧客管理・カルテ</span></div>
+      <h1>紙のカルテを<wbr>アプリに移す方法<wbr>写真・エクセル・CSV</h1>
+      <p class="jr-lead">何百枚もの紙のカルテを、どう移すか。必要な分から移す順番と、エクセルを通した取り込みを、架空の例の表つきで説明します。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-15">2026年12月15日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-15">2026年12月15日</time></dd></div><div><dt>読む目安</dt><dd>約7分</dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><p class="jr-answer"><strong>紙のカルテを、アプリに移すには、どうすればいいですか？</strong><br>全部は移さず、最後の来店が新しい人から、範囲を決めて移します。数十人以上なら、エクセルの表に打ち直して CSV で保存し、先に顧客、あとから来店の順に取り込むと、まとめて入れられます。写真は紙の控えとして使います。</p><ul>
+  <li>移す範囲を決める（最後の来店が新しい人から）。古い紙は保管か処分。</li>
+  <li>エクセルは「顧客」と「来店」の2つの表に分け、CSV で保存して、先に顧客を取り込む。</li>
+  <li>One CRM は顧客5件まで無料。まず5人分で試す。</li>
+</ul></aside>
+<p>紙のカルテを打ち直す作業を少なくしたいなら、<a href="/go/6813791048?at=top&amp;from=kami-karte-digital-ikou" rel="nofollow">One CRM</a>（iPhone・iPad・Mac 用アプリ）は、Excel で保存した CSV をそのまま取り込めます。</p>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#mazu">まず、全部は移さない</a></li><li><a href="#hoho">移す方法は3つ</a></li><li><a href="#excel">エクセルを通して取り込む順番</a></li><li><a href="#musuu">無料の範囲で、まず5人分から</a></li><li><a href="#owari">移し終わった紙は、どうする</a></li><li><a href="#onecrm">One CRM について</a></li><li><a href="#sources">参考にした公式の情報</a></li><li><a href="#faq">よくある質問</a></li></ol></nav>
+
+<h2 id="mazu">まず、全部は移さない</h2>
+<p>何百枚もの紙を、全部打ち直す必要はありません。先に量を数えて、移す範囲を決めます。</p>
+<ol>
+  <li>紙のカルテが、全部で何人分あるか数える。</li>
+  <li>最後の来店が新しい人から、移す範囲を決める（たとえば、この1〜2年に来た人）。範囲は自分で決める幅です。</li>
+  <li>範囲より古い紙は、そのまま保管するか、期間を決めて処分する。</li>
+  <li>来店のたびに、新しい記録は最初からアプリや表に入れる。紙に書き足さない。</li>
+</ol>
+<p>こうすると、移す量が減るうえに、今来ている人から先に使えるようになります。</p>
+
+<h2 id="hoho">移す方法は3つ</h2>
+
+<div class="sheet-scroll"><table><thead><tr><th>方法</th><th>できること</th><th>弱いところ</th></tr></thead><tbody>
+<tr><td>写真に撮って保管</td><td>早い。手書きの内容をそのまま残せる。</td><td>検索できず、「最後に来た日」も自動では出ない。写真アプリや共有アルバムに個人情報が混ざる。</td></tr>
+<tr><td>アプリに手で入れる</td><td>その場で記録を始められる。</td><td>人数が多いと時間がかかる。</td></tr>
+<tr><td>エクセルに打ち直して、CSV で取り込む</td><td>まとめて入れられる。並べ替えや検索ができ、集計できる。</td><td>表の作りを先に決める手間がある。</td></tr>
+</tbody></table></div>
+<p>写真は、紙の控えの意味で使います。なくなってはいけない記録の保管には向きますが、「次に連絡する人を探す」用途には向きません。お客さまの写真や記録を、ふだん使う写真アプリに混ぜないでください。</p>
+<p>数十人から先は、エクセルを通すと楽になります。次の節で、順番を説明します。</p>
+
+<h2 id="excel">エクセルを通して取り込む順番</h2>
+<h3>1. 表を2つ作る</h3>
+<p>1人1行の「顧客」の表と、来店のたびに1行の「来店」の表に分けます。1つの表に来店を横へ足していくと、列が増え続けて崩れます。次の名前は架空です。</p>
+<p><strong>顧客の表の例</strong></p>
+<div class="sheet-scroll"><table><thead><tr><th>名前</th><th>よみ</th><th>電話</th><th>好み・注意事項</th></tr></thead><tbody>
+<tr><td>山田 花子</td><td>やまだ はなこ</td><td>090-xxxx-xxxx</td><td>ミルクティー系。強い香りが苦手</td></tr>
+<tr><td>佐藤 美咲</td><td>さとう みさき</td><td>090-xxxx-xxxx</td><td></td></tr>
+</tbody></table></div>
+<p><strong>来店の表の例</strong></p>
+<div class="sheet-scroll"><table><thead><tr><th>日付</th><th>お客様</th><th>メニュー・内容</th><th>金額</th><th>メモ</th></tr></thead><tbody>
+<tr><td>2026/11/3</td><td>山田 花子</td><td>カット・カラー</td><td>12000</td><td>前回より明るめ</td></tr>
+<tr><td>2026/11/10</td><td>佐藤 美咲</td><td>カット</td><td>5500</td><td></td></tr>
+</tbody></table></div>
+<p>来店の表の「お客様」の列には、顧客の表の名前を、同じ字で入れます。<strong>同じ名前のお客さまが2人以上いるときは、名前に区別（例：山田 花子（Ｂ））をつけておきます。</strong>アプリは名前でつなぐため、同じ名前の人は取り込みでつながらないことがあります。</p>
+<h3>2. CSV で保存する</h3>
+<p>One CRM が読めるのは、UTF-8 か Shift_JIS の CSV です。Excel のブック（.xlsx）のままでは読めないので、Excel で「CSV（コンマ区切り）」として保存し直します。</p>
+<h3>3. 先に顧客、あとから来店を取り込む</h3>
+<p>One CRM の「カスタマイズ」の「データ」にある「バックアップ・CSV」を開き、「CSV」でコレクションごとに「取り込む」を選びます。次の決まりがあります。</p>
+<ul>
+  <li>1行目の項目名と同じ名前の項目に、自動で割り当てられる。上の例の1行目は、出発点「サロン・教室」の項目名（顧客は「名前」「よみ」「電話」「好み・注意事項」、来店は「日付」「お客様」「メニュー・内容」「金額」「メモ」）に合わせてある。とくに「名前」の列が無いと、その行は取り込まれない。</li>
+  <li>アプリに無い名前の列は、取り込むときに「新しい項目として作る」か「無視する」かを選べる。</li>
+  <li>金額は「1000」「1,000」「¥1,000」「1000円」、日付は「2026/1/5」「2026-01-05」「2026年1月5日」のどれでも読める。</li>
+  <li>来店の CSV に「お客様」の列があると、名前が一致するお客さまにつながり、最終来店や回数の自動計算に入る。</li>
+  <li><strong>先に顧客を取り込んでから、来店を取り込む。</strong>同じ名前が2人以上いる行や、一致する人がいない行はつながらず、結果に行数が出る。</li>
+  <li>同じ名前の行をどう扱うか、「飛ばす」「上書きする」「対応する列だけ足す」から選べる。</li>
+</ul>
+<p>無料で使える顧客は5人までです（以前から使っている方は10人まで）。それより多い人数の CSV も取り込めますが、枠を超えた人には鍵の印が付き、取り込みの結果にその人数が出ます。まず5人分で試して、つながり方を確かめてから全部を移すと安心です。</p>
+<h3>4. 結果を確かめる</h3>
+<p>取り込みの結果に出る行数を見て、つながらなかった行を直します。つながったら、お客さまの一覧で人数が合っているか、「最終来店」が正しく入っているかを、数人分、紙と見比べます。</p>
+
+<p>取り込んだあとの新しい記録は、<a href="/go/6813791048?at=mid&amp;from=kami-karte-digital-ikou" rel="nofollow">One CRM</a> で来店を記録すると、最後に来た日・回数・今月の売上・累計が自動で出ます。</p>
+<figure class="article-fig">
+  <img src="/assets/screens/onecrm-guide-visits.png" alt="One CRM の来店の一覧。上に件数と金額の合計、その下に「これから」の予定3件、続いて11月の記録が件数と小計つきで並ぶ" width="880" height="1913" loading="lazy">
+  <figcaption>One CRM の来店の一覧（見本のデータ）。</figcaption>
+</figure>
+
+<h2 id="musuu">無料の範囲で、まず5人分から</h2>
+<p>One CRM は、顧客5件まで無料です（以前から使っている方は10件）。何十人分もの紙を移すなら、Pro（1人 月額980円）が前提になります。先に5人分だけ、表を作って取り込んで、動きを確かめると、列の名前の違いなどに早く気づけます。</p>
+<p>無料でも、記録・通知・バックアップ・CSV の書き出しと取り込みは使えます。</p>
+
+<h2 id="owari">移し終わった紙は、どうする</h2>
+<ul>
+<li>移し終わった日付と、移した人数をメモします。</li>
+<li>データのバックアップ（アプリの「バックアップを書き出す」）を別に残します。</li>
+<li>紙は、保管する期間を決めて、過ぎたら読めない形にして処分します。</li>
+</ul>
+<p>全体の考え方は<a href="/journal/salon-karte-tsukurikata.html">サロンのカルテの作り方</a>に、お金をかけずに始める場合は<a href="/journal/kojin-salon-kokyaku-kanri-muryo.html">個人サロンの顧客管理を無料で始める</a>に書いています。</p>
+
+<h2 id="onecrm">One CRM について</h2>
+<p>この記事は One CRM の開発元 Pohoda が書いています。One CRM は、一人で商売をしている人や小さな会社のための顧客台帳の iPhone・iPad・Mac アプリです。顧客の名前と会ったことを記録すると、最後に連絡した日・回数・今月の売上・累計が自動で計算されます。</p>
+<p>紙から移すとき、One CRM では、Excel で保存した CSV をそのまま取り込めます（UTF-8・Shift_JIS）。1行目の項目名と同じ名前の項目に自動で割り当て、金額や日付の書き方も、「1,000」「¥1,000」「2026年1月5日」など、いくつかの形を読めます。取り込みの細かい手順は、<a href="/one-crm-guide.html">使い方ガイド</a>の「CSV」にあります。</p>
+<p>顧客は5件まで無料です。有料の Pro は1人あたり月額980円（税込）で、登録件数などの上限がなくなります。記録・通知・バックアップ・CSV の書き出しと取り込み・アプリロックは、無料のまま使えます。データは端末と、ご自身の iCloud に保存され、Pohoda のサーバーには送られません。詳しくは<a href="/one-crm.html">One CRM の紹介ページ</a>と<a href="/one-crm-guide.html">使い方ガイド</a>をご覧ください。</p>
+<aside class="jr-appcard" aria-label="One CRMの紹介">
+  <div class="jr-appcard-main">
+    <div class="jr-appcard-id"><img src="/assets/onecrm-icon.png" alt="One CRM のアイコン" width="56" height="56" loading="lazy"><div><p class="jr-appcard-name">One CRM</p><p class="jr-appcard-kind">個人事業主・サロンのための顧客管理アプリ（iPhone・iPad・Mac）</p></div></div>
+    <p class="jr-appcard-benefit">Excel で保存した CSV をそのまま取り込み、最終来店や回数の自動計算に入れられます。</p>
+    <ul>
+  <li>Excel の CSV をそのまま取り込める（UTF-8・Shift_JIS）</li>
+  <li>先に顧客、あとから来店を取り込み、名前でつなぐ</li>
+  <li>バックアップと CSV の書き出しは無料</li>
+</ul>
+    <p class="jr-appcard-price">顧客は5件まで無料。Pro は月額 ¥980（税込）で、登録件数などの上限がなくなります。</p>
+    <div class="jr-appcard-actions"><a class="btn btn-primary" href="/go/6813791048?at=card&amp;from=kami-karte-digital-ikou" rel="nofollow noopener">App Store で入手</a><a class="btn btn-ghost" href="/one-crm.html">製品ページを見る</a></div>
+    <p class="jr-qr"><img src="/assets/qr/6813791048.svg" alt="App Store を開く QR コード" width="96" height="96" loading="lazy"><span>パソコンで読んでいる方は、iPhone のカメラでこのコードを読み取ると App Store が開きます。</span></p>
+  </div>
+  <div class="jr-appcard-shots"><span><img src="/assets/screens/onecrm-list.png" alt="One CRM の顧客台帳画面" width="880" height="1912" loading="lazy"></span><span><img src="/assets/screens/onecrm-record.png" alt="One CRM の記録画面" width="880" height="1912" loading="lazy"></span></div>
+</aside>
+
+<h2 id="sources">参考にした公式の情報</h2>
+<ul>
+  <li><a href="https://pohoda.jp/one-crm-guide.html" rel="noopener">One CRM 使い方ガイド｜Pohoda</a>（CSV の取り込み・バックアップ。2026年12月7日に確認）</li>
+  <li><a href="https://pohoda.jp/one-crm.html" rel="noopener">One CRM｜Pohoda</a>（Excel の CSV をそのまま取り込める・顧客5件まで無料）</li>
+  <li><a href="https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku" rel="noopener">個人情報保護法ガイドライン（通則編）｜個人情報保護委員会</a>（安全管理措置、利用する必要がなくなった場合の取扱い）</li>
+</ul>
+<p class="jr-note">取り込みの手順は、2026年12月7日時点の使い方ガイドに基づく一般的な説明です。画面は版によって変わることがあります。表の人名は架空です。個人情報を扱う場合の考え方は、個人情報保護委員会などの案内をご確認ください。</p>
+
+<div class="jr-faq" id="faq"><h2 class="jr-h2">よくある質問</h2><div class="faq"><details><summary>紙のカルテは、全部アプリに移さないといけませんか？</summary><p>移す必要はありません。最後の来店が新しい人から、範囲を決めて移します。古い紙は、そのまま保管するか、期間を決めて処分します。</p></details><details><summary>エクセルを通さずに、紙の写真だけで管理できますか？</summary><p>紙の控えとしては使えます。ただ、写真は検索できず、「最後に来た日」も自動では出ないので、次に連絡する人を探す用途には向きません。</p></details><details><summary>One CRM に、エクセルのデータを入れられますか？</summary><p>CSV で取り込めます。Excel のブック（.xlsx）のままでは読めないので、「CSV（コンマ区切り）」で保存し直します。UTF-8 と Shift_JIS のどちらも読めます。</p></details><details><summary>取り込みで、来店が顧客につながりません。なぜですか？</summary><p>来店の CSV の「顧客」の列の名前が、取り込んだ顧客の名前と同じ字でないか、同じ名前の人が2人以上いるためです。先に顧客を取り込んでから、来店を取り込みます。つながらなかった行数は、取り込みの結果に出ます。</p></details></div></div>
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>東京を拠点に、自分たちのアプリ（iOS アプリとウェブサービス）を設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する読みもの"><h2 class="jr-h2">関連する読みもの</h2><div class="jr-rel"><a href="/journal/salon-karte-tsukurikata.html"><small>One CRM</small><b>サロンのカルテの作り方｜紙・エクセル・アプリの比べ方</b><span>業種ごとに残す項目と、紙・表計算・アプリの選び方。</span></a><a href="/journal/kokyaku-kanrihyo-excel.html"><small>One CRM</small><b>顧客管理表のエクセルの作り方｜列の設計と関数</b><span>エクセルで顧客管理の表を作る手順。</span></a><a href="/journal/kojin-salon-kokyaku-kanri-muryo.html"><small>One CRM</small><b>個人サロンの顧客管理を無料で始める</b><span>お客さまが少ないうちの、紙・表計算・無料アプリの使い分け。</span></a></div></nav>
+<p class="jr-back"><a href="/journal/">← 読みもの一覧へ戻る</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/limitos.html">Limitos</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">iPhone アプリ開発</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

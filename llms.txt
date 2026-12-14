@@ -30,6 +30,9 @@
   - 比較：[数字を記録してグラフにするアプリの選び方と比較（2026）](https://pohoda.jp/journal/kiroku-graph-app-erabikata.html)
 - [One CRM（個人事業主・サロンの顧客管理）](https://pohoda.jp/one-crm.html)：顧客と会ったことを記録すると、最後に連絡した日・回数・売上が自動で出る顧客台帳。個人客にも法人営業にも対応。iPhone・iPad・Mac。
   - 比較：[顧客管理アプリの選び方と比較（2026）](https://pohoda.jp/journal/kokyaku-kanri-app-erabikata.html)
+  - 解説：[サロンのカルテの作り方](https://pohoda.jp/journal/salon-karte-tsukurikata.html)
+  - 解説：[紙のカルテをアプリに移す方法](https://pohoda.jp/journal/kami-karte-digital-ikou.html)
+  - 解説：[個人サロンの顧客管理を無料で始める](https://pohoda.jp/journal/kojin-salon-kokyaku-kanri-muryo.html)
   - テンプレート：[顧客台帳のテンプレート（印刷用）](https://pohoda.jp/journal/kokyaku-daicho-template.html)
   - テンプレート：[顧客管理表のエクセルの作り方](https://pohoda.jp/journal/kokyaku-kanrihyo-excel.html)
   - テンプレート：[美容室のカウンセリングシート・顧客カルテのテンプレート](https://pohoda.jp/journal/salon-counseling-sheet-template.html)
