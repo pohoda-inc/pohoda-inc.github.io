@@ -33,6 +33,8 @@
   - 解説：[サロンのカルテの作り方](https://pohoda.jp/journal/salon-karte-tsukurikata.html)
   - 解説：[紙のカルテをアプリに移す方法](https://pohoda.jp/journal/kami-karte-digital-ikou.html)
   - 解説：[個人サロンの顧客管理を無料で始める](https://pohoda.jp/journal/kojin-salon-kokyaku-kanri-muryo.html)
+  - 解説：[顧客管理アプリの選び方（iPhone・iPad・Mac で使う個人向け8本）](https://pohoda.jp/journal/kokyaku-kanri-app-erabikata.html)
+  - 解説：[顧客管理表のエクセルの作り方（無料の xlsx つき）](https://pohoda.jp/journal/kokyaku-kanrihyo-excel.html)
   - テンプレート：[顧客台帳のテンプレート（印刷用）](https://pohoda.jp/journal/kokyaku-daicho-template.html)
   - テンプレート：[顧客管理表のエクセルの作り方](https://pohoda.jp/journal/kokyaku-kanrihyo-excel.html)
   - テンプレート：[美容室のカウンセリングシート・顧客カルテのテンプレート](https://pohoda.jp/journal/salon-counseling-sheet-template.html)
