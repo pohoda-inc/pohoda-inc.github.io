@@ -729,8 +729,9 @@ p, .lead, li, .desc, figcaption { text-wrap: pretty; }
 .jr-tip b { display: block; font-size: 13px; font-weight: 700; color: var(--ink); margin-bottom: 2px; }
 
 /* ---- アプリカード ---- */
+/* 右に細い列で写真を置くと、文章が長いカードで上が大きく空くので、どの幅でも文章の下に写真の帯を置く（2026-12-17） */
 .jr-appcard {
-  display: grid; grid-template-columns: minmax(0, 1fr) 292px; margin: 64px 0 0;
+  display: grid; grid-template-columns: minmax(0, 1fr); margin: 64px 0 0;
   border: 1px solid var(--line-2); border-radius: 22px; overflow: hidden; background: #fff;
 }
 .jr-appcard-main { padding: 30px 30px 28px; }
@@ -749,9 +750,9 @@ p, .lead, li, .desc, figcaption { text-wrap: pretty; }
   display: flex; justify-content: center; align-items: flex-end; gap: 12px; padding: 30px 18px 0;
   background: linear-gradient(180deg, var(--studio-top) 0%, var(--studio-mid) 60%, var(--studio-floor) 100%);
 }
-.jr-appcard-shots span { display: block; width: 124px; overflow: hidden; background: var(--bezel); padding: 5px 5px 0; border-radius: 24px 24px 0 0; box-shadow: 0 -10px 30px -14px rgba(28,24,20,.45); }
-.jr-appcard-shots span:first-child { height: 244px; }
-.jr-appcard-shots span:last-child { height: 196px; }
+.jr-appcard-shots span { display: block; width: 140px; overflow: hidden; background: var(--bezel); padding: 5px 5px 0; border-radius: 24px 24px 0 0; box-shadow: 0 -10px 30px -14px rgba(28,24,20,.45); }
+.jr-appcard-shots span:first-child { height: 272px; }
+.jr-appcard-shots span:last-child { height: 222px; }
 .jr-appcard-shots img { display: block; width: 100%; height: auto; border-radius: 19px 19px 0 0; }
 .jr-biz { margin: 16px 0 0; padding: 20px 24px; border: 1px solid var(--line-2); border-radius: 16px; background: var(--paper); }
 .jr-biz p { margin: 0 0 12px; font-size: 14.5px; line-height: 1.85; color: var(--jr-body); }
