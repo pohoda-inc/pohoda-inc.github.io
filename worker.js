@@ -128,7 +128,7 @@ async function yorichika(url, request, env, ctx) {
   const email = String(body.email || "").trim().toLowerCase();
   if (email.length > 254 || !Y_MAIL.test(email)) return yJson({ error: "email" }, 400);
   const found = await db.prepare("SELECT code FROM signups WHERE email = ?").bind(email).first();
-  if (found) return yJson({ code: found.code });
+  if (found) return yJson({ again: true }); // 登録済みの番号は返さない（他人のアドレスで相手の番号を取れないように）。リンクは受付メールにある
   const pair = /^[a-z0-9]{8}$/.test(body.pair || "") ? body.pair : null;
   const code = yRand(8), token = yRand(20);
   await db.prepare("INSERT INTO signups (email, code, token, pair_of, ref, device, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)")

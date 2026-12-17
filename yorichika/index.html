@@ -199,6 +199,7 @@ footer a{text-decoration:none}
         const r = await post("join", { email: f.email.value, hp: f.hp.value, ref, pair });
         const j = await r.json();
         if (!r.ok) { err.textContent = j.error === "email" ? "メールアドレスをもう一度確かめてください。" : "うまく送れませんでした。少し待ってからもう一度お試しください。"; btn.disabled = false; return; }
+        if (j.again) { done.querySelector("h3").textContent = "登録済みです"; done.querySelector("p").textContent = "このアドレスはもう登録されています。相手に送るリンクは、受付のメールにあります。"; done.querySelectorAll(".share,.q").forEach((x) => (x.style.display = "none")); f.style.display = "none"; done.style.display = "block"; return; }
         token = j.t || "";
         const link = "https://pohoda.jp/yorichika/?p=" + j.code;
         const msg = "ふたりで使うアプリ「ヨリチカ」に先行登録したよ。ふたりとも登録すると先に試せるみたい。\n" + link;
