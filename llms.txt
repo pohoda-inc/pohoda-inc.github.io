@@ -45,6 +45,8 @@
   - 解説：[iPhoneで在庫管理する方法](https://pohoda.jp/journal/iphone-zaiko-kanri-hoho.html)
   - 解説：[リマインダーで在庫管理する方法](https://pohoda.jp/journal/reminders-zaiko-kanri.html)
   - 解説：[Numbersで在庫表を作る方法](https://pohoda.jp/journal/numbers-zaiko-hyo-iphone.html)
+  - 解説：[ハンドメイドの在庫管理のやり方｜イベントとネット販売の数をどう回すか](https://pohoda.jp/journal/handmade-zaiko-kanri.html)
+  - 解説：[マルシェのレジをどうするか｜アプリ・お釣り・キャッシュレス](https://pohoda.jp/journal/marche-reji.html)
   - テンプレート：[飲食店の棚卸表テンプレート（エクセル・印刷用）](https://pohoda.jp/journal/inshokuten-tanaoroshi-hyo.html)
   - テンプレート：[美容室・ネイルサロンの棚卸しと在庫表（エクセル）](https://pohoda.jp/journal/biyoshitsu-nail-tanaoroshi-hyo.html)
   - テンプレート：[ハンドメイドの在庫管理表（エクセル）](https://pohoda.jp/journal/handmade-zaiko-kanrihyo.html)
