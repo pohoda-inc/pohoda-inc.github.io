@@ -27,7 +27,7 @@
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=25">
+<link rel="stylesheet" href="/styles.css?v=37">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird が自動受信されないとき", "description": "Thunderbird で新着メールが自動で受信されないときの確認。受信の間隔、起動時の確認、オフライン、パスワード・認証、受信するフォルダーの設定を、順番に説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-jushin/", "datePublished": "2026-11-22", "dateModified": "2026-11-22", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-jido-jushin/"}
 </script>
@@ -71,7 +71,7 @@
 <h2 id="s1">手順1　手動で受信してみる</h2>
 <p>画面の「受信」のボタンで、手動で受信します。手動でも受信できないなら、自動の設定ではなく、接続や認証の問題です（手順4・5）。手動で受信できるなら、自動の設定を確かめます。</p>
 
-<aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>アドオンでやるなら</b>AI Mail Auto は、日本語のメールを本文まで探せる検索（直近3か月はお支払いなし）と、返信が必要なメールへの AI の下書き（14日間のお試しのあと月 ¥980・税込）を足すアドオンです。自動送信はしません。Thunderbird の「アドオンとテーマ」で「AI Mail Auto」と検索すると入れられます。<a href="/ai-mail-auto/?from=thunderbird-jido-jushin-tip#start">無料で入れる手順を見る</a></p></aside>
+<aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>毎日 Thunderbird を使うなら</b>AI Mail Auto は、日本語のメールを本文まで探せる検索（直近3か月）と、宛名と宛先の食い違いを送る前に知らせる誤送信の防止を、無料で足すアドオンです。どちらも自分のパソコンの中だけで動き、メールを外へ送りません。Thunderbird の「アドオンとテーマ」で「AI Mail Auto」と検索しても入れられます。<span class="jr-tip-go"><a class="jr-tip-btn" href="/ai-mail-auto/?from=thunderbird-jido-jushin-tip#start">無料で入れる（1分）</a><a href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-jido-jushin-tip">公式のアドオン一覧（addons.thunderbird.net）で見る</a></span></p></aside>
 <h2 id="s2">手順2　受信の間隔と起動時の確認</h2>
 <p>アカウント設定を開き、確認したいアカウントの「サーバー設定」を見ます。「Thunderbird の起動時に新着メッセージを確認する」と、「新着メッセージがないか ◯ 分ごとに確認する」の項目があります。チェックが入っているか、間隔が長すぎないかを確かめます。短くしすぎると、サーバーに負担をかけたり、制限されたりすることがあるので、数分に1回程度にします。</p>
 <p>複数のアカウントがあるときは、アカウントごとに設定します。「新着メッセージをすべて受信」のときに、そのアカウントを含める設定（詳細設定の「新着メールの取得時にこのサーバーも同時に受信」）があります。オフになっていると、自動では受信されません。</p>

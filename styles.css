@@ -733,6 +733,10 @@ p, .lead, li, .desc, figcaption { text-wrap: pretty; }
 .jr-tip img { width: 36px; height: 36px; border-radius: 9px; flex: none; display: block; margin-top: 2px; }
 .jr-tip p { margin: 0; font-size: 15px; line-height: 1.85; color: var(--jr-body); }
 .jr-tip b { display: block; font-size: 13px; font-weight: 700; color: var(--ink); margin-bottom: 2px; }
+.jr-tip-go { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 12px; }
+.jr-tip-go a { font-size: 14px; }
+.jr-tip-go .jr-tip-btn { display: inline-block; padding: 9px 18px; border-radius: 10px; background: var(--ink); color: #fff; font-weight: 500; text-decoration: none; }
+.jr-tip-go .jr-tip-btn:hover { opacity: .88; text-decoration: none; }
 
 /* ---- アプリカード ---- */
 /* 右に細い列で写真を置くと、文章が長いカードで上が大きく空くので、どの幅でも文章の下に写真の帯を置く（2026-12-17） */

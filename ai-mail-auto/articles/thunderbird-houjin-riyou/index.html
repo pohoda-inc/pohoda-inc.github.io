@@ -27,7 +27,7 @@
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=25">
+<link rel="stylesheet" href="/styles.css?v=37">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird を会社で使う（法人利用）｜費用・ESR・Exchange・全部の PC への一括設定", "description": "Thunderbird を会社で使うときに決めることを、Mozilla の公開情報で確かめてまとめました。費用とライセンス、通常版と ESR の選び方、Exchange への対応（145 以降）、policies.json とグループポリシーで全部の PC に同じ設定を配る方法、よく使うポリシーの例です。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-houjin-riyou/", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-houjin-riyou/"}
 </script>
@@ -72,6 +72,8 @@
 <p>Thunderbird は <a href="https://www.thunderbird.net/ja/" rel="noopener">thunderbird.net</a> から無料でダウンロードできます。使う人数や PC の台数に応じたライセンス料はありません。</p>
 <p>ソースコードは Mozilla Public License 2.0（MPL 2.0）で公開されています。<a href="https://www.mozilla.org/en-US/MPL/2.0/FAQ/" rel="noopener">Mozilla の MPL 2.0 FAQ</a> では、ソースコードを示すなどの義務は、改変したプログラムを組織の外へ配布するときにかかるものとして説明されています。社内で使うだけで改変も配布もしない場合に、気にすることはほとんどありません。自社で改変して配る場合や、判断に迷う場合は、FAQ と許諾の本文を確かめてください。</p>
 <p>お金がかかるのは、Thunderbird の外の部分です。メールサーバー（レンタルサーバーや Microsoft 365 など）、社内での設定や問い合わせ対応の手間、必要なら有料のアドオンです。</p>
+
+<aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>会社で使うなら</b>AI Mail Auto は、日本語のメールを本文まで探せる検索（直近3か月）と、宛名と宛先の食い違いを送る前に知らせる誤送信の防止を、無料で足すアドオンです。どちらも自分のパソコンの中だけで動き、メールを外へ送りません。会社で何人かで AI の下書きも使うなら、会社向けの契約（1人 月 ¥980・税込・2人から・請求書払いも可）があります。Thunderbird の「アドオンとテーマ」で「AI Mail Auto」と検索しても入れられます。<span class="jr-tip-go"><a class="jr-tip-btn" href="/ai-mail-auto/?from=thunderbird-houjin-riyou-tip#start">無料で入れる（1分）</a><a href="/ai-mail-auto/business/?from=thunderbird-houjin-riyou-tip">会社向けの契約を見る</a></span></p></aside>
 
 <h2 id="s2">通常版と ESR の選び方</h2>
 <p>Thunderbird には、新しい機能が早く入る通常版と、大きな版が変わる回数が少ない ESR（Extended Support Release・延長サポート版）があります。Mozilla が公開している版の情報（product-details）では、2026年12月9日時点で、通常版は 162.0、ESR は 153.9.0 です。会社向けの設定の資料も、ESR 128・140・153 の系列ごとに用意されています。</p>

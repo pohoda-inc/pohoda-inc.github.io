@@ -29,7 +29,7 @@
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=25">
+<link rel="stylesheet" href="/styles.css?v=37">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird で共有メールボックスを使う方法", "description": "Thunderbird で共有メールボックス・共有アドレスを複数人で使う考え方です。Exchange 接続の対応状況、サーバー側の共有の仕組み、返信のかぶりを防ぐ決め事を説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-kyoyu-mailbox/", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "ja", "image": "https://pohoda.jp/assets/og/og-default.png?v=6", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-kyoyu-mailbox/"}
 </script>
@@ -83,6 +83,8 @@
 </tbody>
 </table>
 <p>B は一番簡単ですが、同じ IMAP のアカウントを2人が同時に開いても、サーバーにあるメールは同じなので、使えます。POP で受信している場合は、先に受信した人のパソコンにだけメールが残ることがあります。共有するなら IMAP にします。</p>
+
+<aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>会社で使うなら</b>AI Mail Auto は、日本語のメールを本文まで探せる検索（直近3か月）と、宛名と宛先の食い違いを送る前に知らせる誤送信の防止を、無料で足すアドオンです。どちらも自分のパソコンの中だけで動き、メールを外へ送りません。会社で何人かで AI の下書きも使うなら、会社向けの契約（1人 月 ¥980・税込・2人から・請求書払いも可）があります。Thunderbird の「アドオンとテーマ」で「AI Mail Auto」と検索しても入れられます。<span class="jr-tip-go"><a class="jr-tip-btn" href="/ai-mail-auto/?from=thunderbird-kyoyu-mailbox-tip#start">無料で入れる（1分）</a><a href="/ai-mail-auto/business/?from=thunderbird-kyoyu-mailbox-tip">会社向けの契約を見る</a></span></p></aside>
 
 <h2 id="s2">方法1　Microsoft 365 の共有メールボックスを使うとき</h2>
 <p>Microsoft の案内では、共有メールボックスは管理者が Microsoft 365 の管理センターで作り、使う人に「フル アクセス」と「差出人を指定して送信する」（または代理送信）の権限を付けます。返信が共有のアドレスから出るようにするには、この2つの権限が両方いります。</p>

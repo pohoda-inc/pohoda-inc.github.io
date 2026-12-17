@@ -27,7 +27,7 @@
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=25">
+<link rel="stylesheet" href="/styles.css?v=37">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird で翻訳する方法", "description": "Thunderbird で外国語のメールを翻訳する方法。受信メールも書いたメールもその場で訳せる翻訳アドオン、翻訳サービスに貼る手順、ThunderAI、気をつけること（機密・訳の確認）を説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-honyaku/", "datePublished": "2026-11-22", "dateModified": "2026-12-10", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-honyaku/"}
 </script>
@@ -98,6 +98,8 @@
 <p>Google 翻訳や DeepL、外部の AI を選ぶと、訳す本文はそのサービスに送られます。会社のメールに使う前に、下の「気をつけること」を読んでください。Ollama・LM Studio を選べば、本文は自分の PC の外に出ません（アドオンのページに記載）。</p>
 <p>なお、Firefox にある組み込みの翻訳を Thunderbird にも入れてほしい、という要望は <a href="https://connect.mozilla.org/t5/ideas/firefox-translations-in-thunderbird/idc-p/27215">Mozilla Connect</a> に出ています。</p>
 
+<aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>Thunderbird に足すなら</b>AI Mail Auto の個人向けの月額には翻訳はありませんが、日本語のメールを本文まで探せる検索（直近3か月）と、宛名と宛先の食い違いを送る前に知らせる誤送信の防止を、無料で足すアドオンです。どちらも自分のパソコンの中だけで動き、メールを外へ送りません。Thunderbird の「アドオンとテーマ」で「AI Mail Auto」と検索しても入れられます。<span class="jr-tip-go"><a class="jr-tip-btn" href="/ai-mail-auto/?from=thunderbird-honyaku-tip#start">無料で入れる（1分）</a><a href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-honyaku-tip">公式のアドオン一覧（addons.thunderbird.net）で見る</a></span></p></aside>
+
 <h2 id="s2">方法3　ThunderAI の翻訳</h2>
 <p>ThunderAI は、API をつなげば翻訳もできるアドオンです。無料のオープンソースで、Thunderbird 140 以降で使えます。くわしくは<a href="https://addons.thunderbird.net/ja/thunderbird/addon/thunderai/">ThunderAI のページ</a>と、<a href="/ai-mail-auto/articles/thunderbird-ai/">全体の記事</a>で。</p>
 <p>翻訳のアドオンは、ほかにもあります。入れる前に、アドオンのページで、対応する Thunderbird の版・求める権限・メールの内容の送り先を確かめてください。</p>
@@ -113,6 +115,7 @@
 
 <h2 id="s4">AI Mail Auto で翻訳はできますか</h2>
 <p><a href="/ai-mail-auto/?from=thunderbird-honyaku">AI Mail Auto for Thunderbird</a> の個人向けの月 ¥980 のプランには、翻訳の機能はありません（日本語のメールの検索は直近3か月まで無料、日本語の返信の下書きは14日間のお試しのあと月 ¥980）。外国語のメールを訳す機能は、メールを外に出さない「手元の AI」を使う <a href="/ai-mail-auto/pc/">for PC</a> と社内サーバー版にあります（受信したメールの上に日本語訳が出ます）。個人向けのプランで訳したいときは、上の方法をお使いください。</p>
+<p class="jr-tip-go"><a class="jr-tip-btn" href="/ai-mail-auto/?from=thunderbird-honyaku-end#start">無料で入れる（1分）</a><a href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-honyaku-end">公式のアドオン一覧で見る</a></p>
 
 <aside class="jr-author" id="author" aria-label="この記事を書いた人">
   <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
