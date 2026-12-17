@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ヨリチカ｜ふたりのための iPhone アプリ（先行登録）</title>
+<meta name="description" content="言いにくい「ありがとう」と「お願い」を、相手に届く言い方に。ふたりだけのトーク・毎日の質問・ふたりで決めたことの記録。公開前の先行登録を受け付けています。">
+<meta name="theme-color" content="#F5F3EF">
+<link rel="canonical" href="https://pohoda.jp/yorichika/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ヨリチカ｜言いにくいことが、やさしく届く。">
+<meta property="og:description" content="ふたりのための iPhone アプリ。公開前の先行登録を受け付けています。">
+<meta property="og:url" content="https://pohoda.jp/yorichika/">
+<meta property="og:image" content="https://pohoda.jp/assets/yorichika/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<style>
+:root{--bg:#F5F3EF;--card:#fff;--ink:#1C1B19;--sub:#6B6760;--mute:#A29D94;--line:#E6E1D9;--chip:#ECE9E3;--me:#5E8A72;--you:#B06F5C}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-weight:400;line-height:1.75;-webkit-font-smoothing:antialiased;word-break:auto-phrase}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;gap:10px;padding:18px 0}
+.mark{width:30px;height:20px;position:relative;flex:none}
+.mark:before,.mark:after{content:"";position:absolute;top:0;width:20px;height:20px;border-radius:50%}
+.mark:before{left:0;background:var(--me)}.mark:after{left:10px;background:var(--you);mix-blend-mode:multiply}
+header b{font-weight:500;font-size:17px}
+header .by{font-size:12.5px;color:var(--mute);margin-left:auto}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:28px 0 56px}
+.hero>div{min-width:0}
+.kind{font-size:13.5px;color:var(--sub)}
+h1{font-size:44px;line-height:1.35;font-weight:500;margin:10px 0 16px;letter-spacing:.01em}
+.lead{font-size:16.5px;color:var(--sub);max-width:30em}
+form.join{margin-top:26px;display:flex;gap:8px;max-width:460px}
+form.join input[type=email]{flex:1;min-width:0;height:52px;border-radius:26px;border:1px solid var(--line);background:var(--card);padding:0 20px;font-size:16px;font-family:inherit;color:var(--ink)}
+form.join input[type=email]:focus{outline:2px solid var(--ink);outline-offset:1px}
+form.join button{height:52px;border-radius:26px;border:0;background:var(--ink);color:#F5F3EF;font-size:15.5px;padding:0 22px;font-family:inherit;cursor:pointer;white-space:nowrap}
+form.join button:disabled{opacity:.5}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.note{font-size:13px;color:var(--sub);margin-top:10px;max-width:460px}
+.note .price{color:var(--ink)}
+.err{font-size:13.5px;color:#A8473A;margin-top:8px;min-height:1em}
+.invited{display:none;font-size:13.5px;background:var(--card);border-radius:14px;padding:10px 14px;margin-top:18px;max-width:460px}
+.done{display:none;margin-top:24px;max-width:460px;background:var(--card);border-radius:20px;padding:20px}
+.done h3{font-weight:500;font-size:18px}
+.done p{font-size:14px;color:var(--sub);margin-top:6px}
+.share{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.share a,.share button{height:44px;border-radius:22px;border:0;padding:0 18px;font-size:14.5px;font-family:inherit;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.share .line{background:#1C1B19;color:#F5F3EF}
+.share .copy{background:var(--chip);color:var(--ink)}
+.q{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.q .opts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.q button{height:38px;border-radius:19px;border:0;background:var(--chip);padding:0 14px;font-size:13.5px;font-family:inherit;cursor:pointer;color:var(--ink)}
+.q button.on{background:var(--ink);color:#F5F3EF}
+.phones{display:flex;gap:18px;justify-content:center}
+.ph{width:250px;border-radius:34px;overflow:hidden;box-shadow:0 0 0 7px #1C1B19,0 24px 50px rgba(0,0,0,.14);background:var(--bg);flex:none}
+.ph img{display:block;width:100%;height:auto}
+.phones .ph:nth-child(2){margin-top:60px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:30px;font-weight:500;line-height:1.45}
+.sub2{font-size:15.5px;color:var(--sub);margin-top:10px;max-width:34em}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:34px}
+.feat .ph{width:100%;max-width:280px;margin:0 auto 18px;border-radius:30px;box-shadow:0 0 0 6px #1C1B19,0 18px 40px rgba(0,0,0,.12)}
+.feat h3{font-size:18px;font-weight:500}
+.feat p{font-size:14.5px;color:var(--sub);margin-top:4px}
+.price-box{display:flex;align-items:baseline;gap:6px;margin-top:20px}
+.price-box .n{font-size:56px;line-height:1}
+.price-box .u{font-size:16px;color:var(--sub)}
+.faq{margin-top:20px;max-width:720px}
+.faq details{background:var(--card);border-radius:16px;padding:16px 18px;margin-top:10px}
+.faq summary{cursor:pointer;font-size:15.5px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"＋";float:right;color:var(--mute)}
+.faq details[open] summary:after{content:"－"}
+.faq p{font-size:14.5px;color:var(--sub);margin-top:10px}
+footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);display:flex;gap:18px;flex-wrap:wrap}
+footer a{text-decoration:none}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;gap:34px;padding-top:12px}
+  h1{font-size:33px}
+  form.join{flex-direction:column}
+  form.join button{width:100%}
+  .phones{gap:14px}
+  .phones .ph{width:46%;border-radius:26px;box-shadow:0 0 0 5px #1C1B19,0 16px 34px rgba(0,0,0,.14)}
+  .phones .ph:nth-child(2){margin-top:40px}
+  .feats{grid-template-columns:1fr;gap:40px}
+  h2{font-size:25px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="mark" aria-hidden="true"></span><b>ヨリチカ</b><span class="by">by Pohoda</span></header>
+
+<div class="hero">
+  <div>
+    <div class="kind">ふたりのための iPhone アプリ・準備中</div>
+    <h1>言いにくいことが、<br>やさしく届く。</h1>
+    <p class="lead">「ありがとう」も「お願い」も、相手に届きやすい言い方に整えてから送れる、ふたりだけのトーク。毎日の質問で、ふたりがもう少し近くなります。</p>
+    <div class="invited" id="invited">相手から届いたリンクです。ふたりとも登録すると、試せる版（β）にふたりで先に入れます。</div>
+    <form class="join" data-at="top">
+      <input type="email" name="email" placeholder="メールアドレス" autocomplete="email" required aria-label="メールアドレス">
+      <input class="hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">先行登録する</button>
+    </form>
+    <div class="err" aria-live="polite"></div>
+    <p class="note">公開後は<span class="price">月980円</span>。ひとりが払えば、ふたりとも使えます。メールは公開のお知らせだけに使います。</p>
+    <div class="done" aria-live="polite">
+      <h3>登録しました</h3>
+      <p>相手にもリンクを送ってください。ふたりとも登録すると、β にふたりで先に入れます。</p>
+      <div class="share">
+        <a class="line" href="#" target="_blank" rel="noopener">LINE で送る</a>
+        <button class="copy" type="button">リンクをコピー</button>
+      </div>
+      <div class="q">
+        <div style="font-size:14px">ふたりとも iPhone ですか？（任意）</div>
+        <div class="opts"><button type="button" data-v="both">ふたりとも iPhone</button><button type="button" data-v="me">自分だけ iPhone</button><button type="button" data-v="unknown">わからない</button></div>
+      </div>
+    </div>
+  </div>
+  <div class="phones">
+    <div class="ph"><img src="/assets/yorichika/talk.jpg" alt="ふたりのトーク。ありがとう・お願いが札で届き、上に今日の質問" width="720" height="1561"></div>
+    <div class="ph"><img src="/assets/yorichika/compose.jpg" alt="書いた文が、相手に届きやすい言い方に整う画面" width="720" height="1561"></div>
+  </div>
+</div>
+
+<section>
+  <h2>毎日、少しずつ近くなる</h2>
+  <div class="feats">
+    <div class="feat">
+      <div class="ph"><img src="/assets/yorichika/compose.jpg" alt="言い方を整える画面" loading="lazy" width="720" height="1561"></div>
+      <h3>やさしく整える</h3>
+      <p>書いた文を、感謝が先・お願いは1つ・責める言葉なしの形に。AI が出すのは下書きだけで、送るのは自分です。</p>
+    </div>
+    <div class="feat">
+      <div class="ph"><img src="/assets/yorichika/question.jpg" alt="ふたりとも答えると開く今日の質問" loading="lazy" width="720" height="1561"></div>
+      <h3>今日の質問</h3>
+      <p>ふたりとも答えると、相手の答えが開きます。普段は聞かないことが、毎日1つずつ。</p>
+    </div>
+    <div class="feat">
+      <div class="ph"><img src="/assets/yorichika/decided.jpg" alt="ふたりで決めたことの一覧" loading="lazy" width="720" height="1561"></div>
+      <h3>ふたりで決めたこと</h3>
+      <p>「やってみる」と返したお願いは、自動でここに残ります。言った・言わないになりません。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>ひとりが払えば、ふたりとも</h2>
+  <div class="price-box"><span class="u">月</span><span class="n">980</span><span class="u">円</span></div>
+  <p class="sub2">ふたりで使うアプリなので、どちらかが払えば、ふたりとも全部の機能を使えます。App Store でいつでも解約できます。</p>
+</section>
+
+<section>
+  <h2>よくある質問</h2>
+  <div class="faq">
+    <details><summary>いつ使えますか？</summary><p>まず、登録した方にふたりで試せる版（β）をご案内し、そのあと App Store で公開します。時期が決まったら、登録したメールでお知らせします。</p></details>
+    <details><summary>iPhone だけですか？</summary><p>はい。ふたりとも iPhone で使えます。ふたりのトークや記録は、おふたりの iCloud の中に置きます。</p></details>
+    <details><summary>AI は何をしますか？</summary><p>「やさしく」を押したときだけ、書いた文を AI（Anthropic の Claude）に送り、言い方の下書きを作ります。初めて使う前に、送る先をお見せして確認します。下書きを見て、送るかどうかは自分で決めます。</p></details>
+    <details><summary>別れたら、記録はどうなりますか？</summary><p>「ふたりを解消する」で、トーク・質問の答え・決めたことは、ふたりの端末からすべて消えます。</p></details>
+    <details><summary>登録したメールはどう使われますか？</summary><p>β と公開のお知らせだけに使います。メールの下のリンクから、いつでも止められます。詳しくは<a href="https://pohoda.jp/legal/privacy#yorichika">プライバシーポリシー</a>をご覧ください。</p></details>
+  </div>
+  <form class="join" data-at="bottom" style="margin-top:34px">
+    <input type="email" name="email" placeholder="メールアドレス" autocomplete="email" required aria-label="メールアドレス">
+    <input class="hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">先行登録する</button>
+  </form>
+  <div class="err" aria-live="polite"></div>
+  <div class="done" aria-live="polite"><h3>登録しました</h3><p>相手にもリンクを送ってください。ふたりとも登録すると、β にふたりで先に入れます。</p><div class="share"><a class="line" href="#" target="_blank" rel="noopener">LINE で送る</a><button class="copy" type="button">リンクをコピー</button></div></div>
+</section>
+
+<footer>
+  <a href="https://pohoda.jp/">Pohoda</a>
+  <a href="https://pohoda.jp/legal/privacy#yorichika">プライバシーポリシー</a>
+  <a href="https://pohoda.jp/legal/tokushoho">特定商取引法に基づく表記</a>
+  <a href="mailto:info@pohoda.jp">info@pohoda.jp</a>
+</footer>
+</div>
+
+<script>
+(() => {
+  const qs = new URLSearchParams(location.search);
+  const pair = /^[a-z0-9]{8}$/.test(qs.get("p") || "") ? qs.get("p") : "";
+  let ref = (qs.get("ref") || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 24);
+  if (ref) sessionStorage.setItem("yc_ref", ref); else ref = sessionStorage.getItem("yc_ref") || (pair ? "pair" : "direct");
+  if (pair) document.getElementById("invited").style.display = "block";
+  const post = (op, body) => fetch("/yorichika/api/" + op, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), keepalive: true });
+  post("view", { ref }).catch(() => {});
+  let token = "";
+  document.querySelectorAll("form.join").forEach((f) => {
+    const err = f.nextElementSibling, done = err.nextElementSibling.classList.contains("done") ? err.nextElementSibling : err.nextElementSibling.nextElementSibling;
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const btn = f.querySelector("button"); btn.disabled = true; err.textContent = "";
+      try {
+        const r = await post("join", { email: f.email.value, hp: f.hp.value, ref, pair });
+        const j = await r.json();
+        if (!r.ok) { err.textContent = j.error === "email" ? "メールアドレスをもう一度確かめてください。" : "うまく送れませんでした。少し待ってからもう一度お試しください。"; btn.disabled = false; return; }
+        token = j.t || "";
+        const link = "https://pohoda.jp/yorichika/?p=" + j.code;
+        const msg = "ふたりで使うアプリ「ヨリチカ」に先行登録したよ。ふたりとも登録すると先に試せるみたい。\n" + link;
+        done.querySelector(".line").href = "https://line.me/R/share?text=" + encodeURIComponent(msg);
+        done.querySelector(".copy").onclick = async (ev) => { try { await navigator.clipboard.writeText(link); ev.target.textContent = "コピーしました"; } catch { prompt("このリンクを送ってください", link); } };
+        if (pair) done.querySelector("p").textContent = "おふたりとも登録が済みました。β にはおふたりで先に入れます。準備ができたらメールでお知らせします。";
+        if (pair) done.querySelector(".share").style.display = "none";
+        const q = done.querySelector(".q"); if (q && !token) q.style.display = "none";
+        f.style.display = "none"; done.style.display = "block";
+      } catch { err.textContent = "うまく送れませんでした。通信を確かめて、もう一度お試しください。"; btn.disabled = false; }
+    });
+  });
+  document.querySelectorAll(".q button").forEach((b) => b.addEventListener("click", () => {
+    b.parentElement.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b));
+    if (token) post("iphone", { t: token, iphone: b.dataset.v }).catch(() => {});
+  }));
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

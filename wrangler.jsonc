@@ -7,6 +7,10 @@
   "compatibility_date": "2026-11-01",
   // 記事から App Store へのタップの記録（worker.js の go()）。
   "analytics_engine_datasets": [{ "binding": "GO", "dataset": "pohoda_go" }],
+  // ヨリチカの先行登録（/yorichika/api/*。worker.js の yorichika()）。2026-12-17
+  "d1_databases": [{ "binding": "YORICHIKA", "database_name": "yorichika-waitlist", "database_id": "bfa5b6d6-9069-41cd-8d6c-0d0b6163ff51", "migrations_dir": "migrations-yorichika" }],
+  "send_email": [{ "name": "EMAIL" }],
+  "vars": { "YORICHIKA_FROM": "ヨリチカ <no-reply@pohoda.jp>" },
   "assets": {
     "directory": ".",
     "binding": "ASSETS",

@@ -31,10 +31,11 @@ const MOVED = {
 };
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (MOVED[url.pathname]) return Response.redirect(MOVED[url.pathname], 301);
     if (url.pathname.startsWith("/go/")) return go(url, request, env);
+    if (url.pathname.startsWith("/yorichika/api/")) return yorichika(url, request, env, ctx);
     const res = await route(url, request, env);
     if (res.status !== 404) return res;
     let page = await env.ASSETS.fetch(new URL("/404.html", url));
@@ -78,4 +79,85 @@ function go(url, request, env) {
   }
   const dest = `https://apps.apple.com/jp/app/id${m[1]}?pt=128987033&ct=seo-${at}&mt=8`;
   return new Response(null, { status: 302, headers: { Location: dest, "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
+}
+
+// ヨリチカの先行登録。2026-12-17
+//   POST /yorichika/api/join   {email, ref, pair, hp}  → {code, t?}（t は新しい登録のときだけ）
+//   POST /yorichika/api/iphone {t, iphone}             → 任意の質問「ふたりとも iPhone？」
+//   POST /yorichika/api/view   {ref}                   → ページを見た数（日・入口・端末ごとの合計だけ。IP は残さない）
+//   GET  /yorichika/api/unsub?t=…                      → お知らせの停止
+// 数を見る: npx wrangler d1 execute yorichika-waitlist --remote --command "SELECT ref, COUNT(*) FROM signups GROUP BY ref"
+const Y_REF = /^[a-z0-9_-]{1,24}$/;
+const Y_MAIL = /^[^\s@<>"',;]{1,64}@[^\s@<>"',;]+\.[a-z]{2,}$/i;
+const yJson = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { "content-type": "application/json", "cache-control": "no-store", "x-robots-tag": "noindex" } });
+const yRand = (n) => { const a = "abcdefghjkmnpqrstuvwxyz23456789", b = crypto.getRandomValues(new Uint8Array(n)); return [...b].map((x) => a[x % a.length]).join(""); };
+const yDevice = (ua) => (/iPhone|iPad|iPod/.test(ua) ? "ios" : /Android|Mobile/.test(ua) ? "mobile" : "desktop");
+
+async function yorichika(url, request, env, ctx) {
+  const db = env.YORICHIKA;
+  const op = url.pathname.slice("/yorichika/api/".length);
+  const ua = request.headers.get("user-agent") || "";
+  if (op === "unsub") {
+    // メールの安全確認が GET でリンクを先に開いても止まらないように、止めるのは POST だけ（ボタン・ワンクリック配信停止）。
+    const t = url.searchParams.get("t") || "";
+    const page = (msg) => new Response(`<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width"><meta name=robots content=noindex><title>ヨリチカ</title><div style="font-family:-apple-system,sans-serif;padding:40px 24px;line-height:1.8;max-width:520px">${msg}</div>`, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
+    if (request.method === "POST") {
+      if (t) await db.prepare("UPDATE signups SET unsub_at = ? WHERE token = ? AND unsub_at IS NULL").bind(new Date().toISOString(), t).run();
+      return page("お知らせのメールを止めました。<br>登録の情報を消したいときは info@pohoda.jp までご連絡ください。");
+    }
+    return page(`ヨリチカのお知らせのメールを止めますか？<form method=post action="?t=${encodeURIComponent(t)}" style="margin-top:20px"><button style="font-size:16px;padding:12px 22px;border-radius:24px;border:0;background:#1C1B19;color:#F5F3EF">止める</button></form>`);
+  }
+  if (request.method !== "POST") return yJson({ error: "method" }, 405);
+  let body;
+  try { body = await request.json(); } catch { return yJson({ error: "json" }, 400); }
+  const ref = Y_REF.test(body.ref || "") ? body.ref : "direct";
+  if (op === "view") {
+    if (!BOT.test(ua)) {
+      await db.prepare("INSERT INTO views (day, ref, device, n) VALUES (?, ?, ?, 1) ON CONFLICT(day, ref, device) DO UPDATE SET n = n + 1")
+        .bind(new Date().toISOString().slice(0, 10), ref, yDevice(ua)).run();
+    }
+    return yJson({ ok: true });
+  }
+  if (op === "iphone") {
+    const v = ["both", "me", "unknown"].includes(body.iphone) ? body.iphone : null;
+    if (v && body.t) await db.prepare("UPDATE signups SET iphone = ? WHERE token = ?").bind(v, String(body.t)).run();
+    return yJson({ ok: true });
+  }
+  if (op !== "join") return yJson({ error: "not_found" }, 404);
+  if (body.hp) return yJson({ code: yRand(8) }); // 見えない欄に入力がある = 機械。登録したふりだけする
+  const email = String(body.email || "").trim().toLowerCase();
+  if (email.length > 254 || !Y_MAIL.test(email)) return yJson({ error: "email" }, 400);
+  const found = await db.prepare("SELECT code FROM signups WHERE email = ?").bind(email).first();
+  if (found) return yJson({ code: found.code });
+  const pair = /^[a-z0-9]{8}$/.test(body.pair || "") ? body.pair : null;
+  const code = yRand(8), token = yRand(20);
+  await db.prepare("INSERT INTO signups (email, code, token, pair_of, ref, device, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)")
+    .bind(email, code, token, pair, pair ? "pair" : ref, yDevice(ua), new Date().toISOString()).run();
+  ctx.waitUntil(yWelcome(env, email, code, token, !!pair).catch((e) => console.log("yorichika mail", e && e.message)));
+  return yJson({ code, t: token });
+}
+
+async function yWelcome(env, to, code, token, fromPair) {
+  if (!env.EMAIL || !env.YORICHIKA_FROM) return;
+  const m = /^(.*?)\s*<([^>]+)>$/.exec(env.YORICHIKA_FROM);
+  const text = [
+    "ヨリチカの先行登録を受け付けました。ありがとうございます。",
+    "",
+    "準備ができたら、このアドレスにお知らせします。",
+    "・ふたりで試せる版（β）のご案内",
+    "・App Store での予約の開始",
+    "",
+    fromPair ? "おふたりとも登録が済みました。β にはおふたりで先に入れます。" : "相手にもこのリンクを送ってください。ふたりとも登録すると、β にふたりで先に入れます。",
+    fromPair ? "" : `https://pohoda.jp/yorichika/?p=${code}`,
+    "",
+    "お知らせが要らなくなったら、こちらから止められます。",
+    `https://pohoda.jp/yorichika/api/unsub?t=${token}`,
+    "",
+    "――",
+    "Pohoda（ポホダ）　https://pohoda.jp/",
+    "お問い合わせ: info@pohoda.jp",
+    "事業者の情報: https://pohoda.jp/legal/tokushoho",
+  ].filter((l, i, a) => !(l === "" && a[i - 1] === "")).join("\n");
+  await env.EMAIL.send({ to, from: { name: m[1], email: m[2] }, subject: "ヨリチカの先行登録を受け付けました", text,
+    headers: { "List-Unsubscribe": `<https://pohoda.jp/yorichika/api/unsub?t=${token}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } });
 }
