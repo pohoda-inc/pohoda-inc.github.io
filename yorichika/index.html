@@ -24,9 +24,7 @@ body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSys
 a{color:inherit}
 .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
 header{display:flex;align-items:center;gap:10px;padding:18px 0}
-.mark{width:30px;height:20px;position:relative;flex:none}
-.mark:before,.mark:after{content:"";position:absolute;top:0;width:20px;height:20px;border-radius:50%}
-.mark:before{left:0;background:var(--me)}.mark:after{left:10px;background:var(--you);mix-blend-mode:multiply}
+.mark{width:28px;height:28px;border-radius:7px;flex:none}
 header b{font-weight:500;font-size:17px}
 header .by{font-size:12.5px;color:var(--mute);margin-left:auto}
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:28px 0 56px}
@@ -55,6 +53,9 @@ form.join button:disabled{opacity:.5}
 .q .opts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .q button{height:38px;border-radius:19px;border:0;background:var(--chip);padding:0 14px;font-size:13.5px;font-family:inherit;cursor:pointer;color:var(--ink)}
 .q button.on{background:var(--ink);color:#F5F3EF}
+.idea textarea{display:block;width:100%;max-width:560px;min-height:120px;margin-top:16px;border:0;border-radius:16px;background:var(--card);padding:14px 16px;font:inherit;font-size:16px;color:var(--ink);resize:vertical}
+.idea button{margin-top:12px;height:44px;border-radius:22px;border:0;background:var(--ink);color:#F5F3EF;padding:0 22px;font:inherit;font-size:15px;cursor:pointer}
+.idea .ok{display:none;margin-top:12px;font-size:14px;color:var(--sub)}
 .phones{display:flex;gap:18px;justify-content:center}
 .ph{width:250px;border-radius:34px;overflow:hidden;box-shadow:0 0 0 7px #1C1B19,0 24px 50px rgba(0,0,0,.14);background:var(--bg);flex:none}
 .ph img{display:block;width:100%;height:auto}
@@ -82,6 +83,7 @@ footer a{text-decoration:none}
   .hero{grid-template-columns:1fr;gap:34px;padding-top:12px}
   h1{font-size:33px}
   form.join{flex-direction:column}
+  form.join input[type=email]{flex:none}
   form.join button{width:100%}
   .phones{gap:14px}
   .phones .ph{width:46%;border-radius:26px;box-shadow:0 0 0 5px #1C1B19,0 16px 34px rgba(0,0,0,.14)}
@@ -93,7 +95,7 @@ footer a{text-decoration:none}
 </head>
 <body>
 <div class="wrap">
-<header><span class="mark" aria-hidden="true"></span><b>ヨリチカ</b><span class="by">by Pohoda</span></header>
+<header><img class="mark" src="/assets/yorichika/icon.png" alt="" width="28" height="28"><b>ヨリチカ</b><span class="by">by Pohoda</span></header>
 
 <div class="hero">
   <div>
@@ -159,6 +161,17 @@ footer a{text-decoration:none}
   <p class="sub2">二人で使うアプリなので、一人が購入すれば、二人とも全部の機能を使えます。App Store でいつでも解約できます。</p>
 </section>
 
+<section class="idea" id="idea">
+  <h2>欲しい機能を、教えてください</h2>
+  <p class="note" style="max-width:560px">「こんなことができたらいいのに」「ここが使いにくそう」など、なんでも。いただいた声を見ながら作っています。登録しなくても送れます。お名前や連絡先は書かないでください。</p>
+  <form>
+    <textarea name="text" maxlength="1000" required aria-label="ご意見・欲しい機能" placeholder="例：二人の記念日を数えてほしい"></textarea>
+    <input class="hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">送る</button>
+    <div class="ok" aria-live="polite">届きました。ありがとうございます。</div>
+  </form>
+</section>
+
 <section>
   <h2>よくある質問</h2>
   <div class="faq">
@@ -216,6 +229,18 @@ footer a{text-decoration:none}
         f.style.display = "none"; done.style.display = "block";
       } catch { err.textContent = "うまく送れませんでした。通信を確かめて、もう一度お試しください。"; btn.disabled = false; }
     });
+  });
+  const idea = document.querySelector(".idea form");
+  idea.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = idea.querySelector("button"), ok = idea.querySelector(".ok");
+    btn.disabled = true;
+    try {
+      const r = await post("idea", { text: idea.text.value, hp: idea.hp.value, t: token, source: "web" });
+      ok.textContent = r.ok ? "届きました。ありがとうございます。" : "うまく送れませんでした。少し待ってからもう一度お試しください。";
+      if (r.ok) idea.text.value = "";
+    } catch { ok.textContent = "うまく送れませんでした。通信を確かめて、もう一度お試しください。"; }
+    ok.style.display = "block"; btn.disabled = false;
   });
   document.querySelectorAll(".q button").forEach((b) => b.addEventListener("click", () => {
     b.parentElement.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b));

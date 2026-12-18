@@ -83,7 +83,8 @@ function go(url, request, env) {
 
 // ヨリチカの先行登録。2026-12-17
 //   POST /yorichika/api/join   {email, ref, pair, hp}  → {code, t?}（t は新しい登録のときだけ）
-//   POST /yorichika/api/iphone {t, iphone}             → 任意の質問「ふたりとも iPhone？」
+//   POST /yorichika/api/iphone {t, iphone}             → 任意の質問「二人とも iPhone？」
+//   POST /yorichika/api/idea   {text, hp, t?, source?, v?} → ご意見・機能の要望（D1 に保存し、info@ にもメールで届ける）
 //   POST /yorichika/api/view   {ref}                   → ページを見た数（日・入口・端末ごとの合計だけ。IP は残さない）
 //   GET  /yorichika/api/unsub?t=…                      → お知らせの停止
 // 数を見る: npx wrangler d1 execute yorichika-waitlist --remote --command "SELECT ref, COUNT(*) FROM signups GROUP BY ref"
@@ -123,6 +124,23 @@ async function yorichika(url, request, env, ctx) {
     if (v && body.t) await db.prepare("UPDATE signups SET iphone = ? WHERE token = ?").bind(v, String(body.t)).run();
     return yJson({ ok: true });
   }
+  if (op === "idea") {
+    const text = String(body.text || "").trim().slice(0, 1000);
+    if (body.hp || text.length < 2) return yJson({ ok: true }); // 見えない欄に入力がある = 機械。受け取ったふりだけする
+    const day = new Date().toISOString().slice(0, 10);
+    // ponytail: 1日500件で止める（荒らし対策の上限）。足りなくなったら Turnstile を足す
+    const n = await db.prepare("SELECT COUNT(*) AS n FROM ideas WHERE created_at >= ?").bind(day).first();
+    if (n && n.n >= 500) return yJson({ error: "busy" }, 429);
+    const source = body.source === "app" ? "app" : "web";
+    const v = source === "app" ? String(body.v || "").slice(0, 20) : null;
+    const t = typeof body.t === "string" && /^[a-z0-9]{20}$/.test(body.t) ? body.t : null;
+    const at = new Date().toISOString();
+    await db.prepare("INSERT INTO ideas (created_at, source, app_version, token, text) VALUES (?, ?, ?, ?, ?)").bind(at, source, v, t, text).run();
+    // 2年より前のものは、そのつど消す
+    await db.prepare("DELETE FROM ideas WHERE created_at < ?").bind(new Date(Date.now() - 730 * 86400_000).toISOString()).run();
+    ctx.waitUntil(yIdeaMail(env, source, v, text).catch((e) => console.log("yorichika idea mail", e && e.message)));
+    return yJson({ ok: true });
+  }
   if (op !== "join") return yJson({ error: "not_found" }, 404);
   if (body.hp) return yJson({ code: yRand(8) }); // 見えない欄に入力がある = 機械。登録したふりだけする
   const email = String(body.email || "").trim().toLowerCase();
@@ -137,6 +155,14 @@ async function yorichika(url, request, env, ctx) {
   return yJson({ code, t: token });
 }
 
+async function yIdeaMail(env, source, v, text) {
+  if (!env.EMAIL || !env.YORICHIKA_FROM) return;
+  const m = /^(.*?)\s*<([^>]+)>$/.exec(env.YORICHIKA_FROM);
+  const where = source === "app" ? `アプリ（${v || "版不明"}）` : "先行登録のページ";
+  await env.EMAIL.send({ to: "info@pohoda.jp", from: { name: m[1], email: m[2] }, subject: `ヨリチカへのご意見が届きました（${where}）`,
+    text: `ヨリチカにご意見・機能の要望が届きました。\n送った場所: ${where}\n\n${text}\n\n――\n一覧: npx wrangler d1 execute yorichika-waitlist --remote --command "SELECT created_at, source, text FROM ideas ORDER BY id DESC LIMIT 50"` });
+}
+
 async function yWelcome(env, to, code, token, fromPair) {
   if (!env.EMAIL || !env.YORICHIKA_FROM) return;
   const m = /^(.*?)\s*<([^>]+)>$/.exec(env.YORICHIKA_FROM);
@@ -144,10 +170,10 @@ async function yWelcome(env, to, code, token, fromPair) {
     "ヨリチカの先行登録を受け付けました。ありがとうございます。",
     "",
     "準備ができたら、このアドレスにお知らせします。",
-    "・ふたりで試せる版（β）のご案内",
+    "・二人で試せる版（β）のご案内",
     "・App Store での予約の開始",
     "",
-    fromPair ? "おふたりとも登録が済みました。β にはおふたりで先に入れます。" : "相手にもこのリンクを送ってください。ふたりとも登録すると、β にふたりで先に入れます。",
+    fromPair ? "お二人とも登録が済みました。β にはお二人で先に入れます。" : "相手にもこのリンクを送ってください。二人とも登録すると、β に二人で先に入れます。",
     fromPair ? "" : `https://pohoda.jp/yorichika/?p=${code}`,
     "",
     "お知らせが要らなくなったら、こちらから止められます。",
