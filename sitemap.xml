@@ -1289,4 +1289,34 @@
     <loc>https://pohoda.jp/journal/gemini-live-mensetsu-renshu.html</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
+  <url>
+    <loc>https://pohoda.jp/journal/kareshi-fuman-tsutaekata.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/otto-onegai-shikata.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/fuufu-arigatou-tsutaekata.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/couple-koukan-nikki.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/dousei-hanashiai-list.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
