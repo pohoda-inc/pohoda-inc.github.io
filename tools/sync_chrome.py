@@ -25,7 +25,7 @@ BEACON = ("<!-- Cloudflare Web Analytics --><script defer src='https://static.cl
 
 # ---- 日本語
 APPS = [("/katachi.html", "KATACHI"), ("/keep-in-touch.html", "Keep In Touch"), ("/glidwell.html", "Glidwell"),
-        ("/graph.html", "Graph"), ("/utility.html", "Utility"), ("/costs.html", "Costs"), ("/limitos.html", "Limitos"), ("/dayglyph.html", "Dayglyph"),
+        ("/graph.html", "Graph"), ("/utility.html", "Utility"), ("/costs.html", "Costs"), ("/limitos.html", "Limitos"), ("/bakesum.html", "Bakesum"), ("/dayglyph.html", "Dayglyph"),
         ("/dayday.html", "DayDay"), ("/pre-interview.html", "Pre Interview")]
 WEB = [("/ai-mail-auto/", "AI Mail Auto"), ("/yane.html", "YANE"), ("/insight.html", "Insight"), ("/drivescape.html", "DriveScape")]
 # 法人向けは、トップの #business・business.html・ここの3か所で同じ顔ぶれにする。
@@ -40,7 +40,8 @@ JA_SUPPORT = [("/legal/support.html", "サポート"), ("/request.html", "要望
 
 # 日本語ページ ⇔ 英語ページ（hreflang で互いに指す）
 EN_PAIRS = {"/": "/en/", "/graph.html": "/en/graph.html", "/katachi.html": "/en/katachi.html",
-            "/keep-in-touch.html": "/en/keep-in-touch.html", "/utility.html": "/en/utility.html", "/costs.html": "/en/costs.html"}
+            "/keep-in-touch.html": "/en/keep-in-touch.html", "/utility.html": "/en/utility.html", "/costs.html": "/en/costs.html",
+            "/bakesum.html": "/en/bakesum.html"}
 INTL_LEGAL = ("ko", "zh-hant", "es", "pt-br", "fr")
 
 

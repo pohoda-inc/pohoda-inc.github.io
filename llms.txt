@@ -59,6 +59,7 @@
 - [Costs（固定費の家計簿）](https://pohoda.jp/costs.html)：家賃・サブスク・年払いなどの固定費を並べ、毎月いくら使っているかをひと目で見せる iPhone の家計簿。
   - 比較：[サブスク管理アプリの選び方と比較（2026）](https://pohoda.jp/journal/subsc-kanri-app-erabikata.html)
 - [Limitos（引き落としまでの残高の確認）](https://pohoda.jp/limitos.html)：カードの請求額と口座の残高を入れると、次の引き落としまでお金が足りるかが分かる iPhone アプリ。買い切り980円・3つまで無料。
+- [Bakesum（お菓子・パンの原価と売値の目安・近日公開）](https://pohoda.jp/bakesum.html)：お菓子やパンの材料を買った量と値段のまま入れると、1個あたりの原価・売値の目安・1個あたりに残る額が分かる iPhone・iPad アプリ。材料とレシピは端末とあなたの iCloud に保存。買い切り980円・レシピ3つまで無料。English: [Bakesum](https://pohoda.jp/en/bakesum.html)
 - [Dayglyph（Apple Watch の今日の調子の目安）](https://pohoda.jp/dayglyph.html)：Apple Watch が記録した昨夜の睡眠・心拍変動・睡眠中の心拍数を本人のふだんと比べ、朝に文字盤の印をひとつ出す Apple Watch アプリ。数字や点数は出さず、健康データは Apple Watch の中だけに置く。
   - 比較：[Apple Watch で体調を見るアプリの選び方と比較（2026）](https://pohoda.jp/journal/applewatch-taichou-app-erabikata.html)
 - [DayDay（音声日記・一日の報告）](https://pohoda.jp/dayday.html)：自分が参加する会話や独り言を Apple Watch・iPhone で録音し、日本語の文字起こしを iPhone の中で行って、一日の報告（一日のまとめと、時間ごとの話）にまとめる音声日記アプリ。音声は Pohoda のサーバーに送らない。
