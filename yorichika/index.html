@@ -105,17 +105,17 @@ footer a{text-decoration:none}
     <div class="kind">ふたりのための iPhone アプリ・準備中</div>
     <h1>言いにくいことを、<br>うまく伝える。</h1>
     <p class="lead">12問の性格の質問で、ふたりの「トリセツ」を作ります。「ありがとう」も「お願い」も、AI が相手のトリセツに合わせて伝わりやすい言葉に変えてから送れる、ふたりだけのトーク。</p>
-    <div class="invited" id="invited">相手から届いたリンクです。ふたりとも登録すると、試せる版（β）にふたりで先に入れます。</div>
+    <div class="invited" id="invited">相手から届いたリンクです。登録すると、App Store で予約が始まったときにメールでお知らせします。</div>
     <form class="join" data-at="top">
       <input type="email" name="email" placeholder="メールアドレス" autocomplete="email" required aria-label="メールアドレス">
       <input class="hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button type="submit">先行登録する</button>
     </form>
     <div class="err" aria-live="polite"></div>
-    <p class="note">公開後は<span class="price">月980円</span>。ひとりが購入すれば、ふたりとも使えます。メールは公開のお知らせだけに使います。</p>
+    <p class="note">公開後は<span class="price">月980円</span>。ひとりが購入すれば、ふたりとも使えます。メールは予約と公開のお知らせだけに使います。</p>
     <div class="done" aria-live="polite">
       <h3>登録しました</h3>
-      <p>相手にもリンクを送ってください。ふたりとも登録すると、β にふたりで先に入れます。</p>
+      <p>App Store で予約が始まったら、メールでお知らせします。ふたりで使うアプリなので、相手にもリンクを送ってください。</p>
       <div class="share">
         <a class="line" href="#" target="_blank" rel="noopener">LINE で送る</a>
         <button class="copy" type="button">リンクをコピー</button>
@@ -178,11 +178,11 @@ footer a{text-decoration:none}
 <section>
   <h2>よくある質問</h2>
   <div class="faq">
-    <details><summary>いつ使えますか？</summary><p>まず、登録した方にふたりで試せる版（β）をご案内し、そのあと App Store で公開します。時期が決まったら、登録したメールでお知らせします。</p></details>
+    <details><summary>いつ使えますか？</summary><p>はじめに App Store で予約を受け付け、そのあと公開します。予約が始まったときと公開したときに、登録したメールでお知らせします。</p></details>
     <details><summary>iPhone だけですか？</summary><p>はい。ふたりとも iPhone で使えます。ふたりのトークや記録は、おふたりの iCloud の中に置きます。</p></details>
     <details><summary>AI は何をしますか？</summary><p>「伝わりやすく」を押したときだけ、書いた文と相手のトリセツ（性格の傾向）を AI（Anthropic の Claude）に送り、言い方の下書きを作ります。初めて使う前に、送る先をお見せして確認します。下書きを見て、送るかどうかは自分で決めます。</p></details>
     <details><summary>別れたら、記録はどうなりますか？</summary><p>「ふたりを解消する」で、トーク・質問の答え・決めたことは、ふたりの iPhone からすべて消えます。</p></details>
-    <details><summary>登録したメールはどう使われますか？</summary><p>β と公開のお知らせだけに使います。メールの下のリンクから、いつでも止められます。詳しくは<a href="https://pohoda.jp/legal/privacy#yorichika">プライバシーポリシー</a>をご覧ください。</p></details>
+    <details><summary>登録したメールはどう使われますか？</summary><p>予約と公開のお知らせだけに使います。メールの下のリンクから、いつでも止められます。詳しくは<a href="https://pohoda.jp/legal/privacy#yorichika">プライバシーポリシー</a>をご覧ください。</p></details>
   </div>
   <form class="join" data-at="bottom" style="margin-top:34px">
     <input type="email" name="email" placeholder="メールアドレス" autocomplete="email" required aria-label="メールアドレス">
@@ -190,7 +190,7 @@ footer a{text-decoration:none}
     <button type="submit">先行登録する</button>
   </form>
   <div class="err" aria-live="polite"></div>
-  <div class="done" aria-live="polite"><h3>登録しました</h3><p>相手にもリンクを送ってください。ふたりとも登録すると、β にふたりで先に入れます。</p><div class="share"><a class="line" href="#" target="_blank" rel="noopener">LINE で送る</a><button class="copy" type="button">リンクをコピー</button></div></div>
+  <div class="done" aria-live="polite"><h3>登録しました</h3><p>App Store で予約が始まったら、メールでお知らせします。ふたりで使うアプリなので、相手にもリンクを送ってください。</p><div class="share"><a class="line" href="#" target="_blank" rel="noopener">LINE で送る</a><button class="copy" type="button">リンクをコピー</button></div></div>
 </section>
 
 <section>
@@ -228,10 +228,10 @@ footer a{text-decoration:none}
         if (j.again) { done.querySelector("h3").textContent = "登録済みです"; done.querySelector("p").textContent = "このアドレスはもう登録されています。相手に送るリンクは、受付のメールにあります。"; done.querySelectorAll(".share,.q").forEach((x) => (x.style.display = "none")); f.style.display = "none"; done.style.display = "block"; return; }
         token = j.t || "";
         const link = "https://pohoda.jp/yorichika/?p=" + j.code;
-        const msg = "ふたりで使うアプリ「ヨリチカ」に先行登録したよ。ふたりとも登録すると先に試せるみたい。\n" + link;
+        const msg = "ふたりで使うアプリ「ヨリチカ」に先行登録したよ。App Store で予約が始まったらメールで教えてくれるみたい。\n" + link;
         done.querySelector(".line").href = "https://line.me/R/share?text=" + encodeURIComponent(msg);
         done.querySelector(".copy").onclick = async (ev) => { try { await navigator.clipboard.writeText(link); ev.target.textContent = "コピーしました"; } catch { prompt("このリンクを送ってください", link); } };
-        if (pair) done.querySelector("p").textContent = "おふたりとも登録が済みました。β にはおふたりで先に入れます。準備ができたらメールでお知らせします。";
+        if (pair) done.querySelector("p").textContent = "おふたりとも登録が済みました。App Store で予約が始まったら、メールでお知らせします。";
         if (pair) done.querySelector(".share").style.display = "none";
         const q = done.querySelector(".q"); if (q && !token) q.style.display = "none";
         f.style.display = "none"; done.style.display = "block";
