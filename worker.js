@@ -83,7 +83,7 @@ function go(url, request, env) {
 
 // ヨリチカの先行登録。2026-12-17
 //   POST /yorichika/api/join   {email, ref, pair, hp}  → {code, t?}（t は新しい登録のときだけ）
-//   POST /yorichika/api/iphone {t, iphone}             → 任意の質問「二人とも iPhone？」
+//   POST /yorichika/api/iphone {t, iphone}             → 任意の質問「ふたりとも iPhone？」
 //   POST /yorichika/api/idea   {text, hp, t?, source?, v?} → ご意見・機能の要望（D1 に保存し、info@ にもメールで届ける）
 //   POST /yorichika/api/view   {ref}                   → ページを見た数（日・入口・端末ごとの合計だけ。IP は残さない）
 //   GET  /yorichika/api/unsub?t=…                      → お知らせの停止
@@ -170,10 +170,10 @@ async function yWelcome(env, to, code, token, fromPair) {
     "ヨリチカの先行登録を受け付けました。ありがとうございます。",
     "",
     "準備ができたら、このアドレスにお知らせします。",
-    "・二人で試せる版（β）のご案内",
+    "・ふたりで試せる版（β）のご案内",
     "・App Store での予約の開始",
     "",
-    fromPair ? "お二人とも登録が済みました。β にはお二人で先に入れます。" : "相手にもこのリンクを送ってください。二人とも登録すると、β に二人で先に入れます。",
+    fromPair ? "おふたりとも登録が済みました。β にはおふたりで先に入れます。" : "相手にもこのリンクを送ってください。ふたりとも登録すると、β にふたりで先に入れます。",
     fromPair ? "" : `https://pohoda.jp/yorichika/?p=${code}`,
     "",
     "お知らせが要らなくなったら、こちらから止められます。",
