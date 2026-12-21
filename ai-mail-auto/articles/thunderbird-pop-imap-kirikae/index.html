@@ -29,7 +29,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/styles.css?v=37">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird を POP から IMAP に切り替える手順", "description": "Thunderbird の POP アカウントを IMAP に切り替える手順。今の種類の確認方法、IMAP アカウントの追加、古いメールの移し方、容量と注意点を、順番に説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/", "datePublished": "2026-11-22", "dateModified": "2026-11-22", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/"}
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird を POP から IMAP に切り替える手順", "description": "Thunderbird の POP アカウントを IMAP に切り替える手順。今の種類の確認方法、IMAP アカウントの追加、古いメールの移し方、容量と注意点を、順番に説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/", "datePublished": "2026-11-22", "dateModified": "2026-12-22", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/"}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "AI Mail Auto for Thunderbird", "item": "https://pohoda.jp/ai-mail-auto/"}, {"@type": "ListItem", "position": 3, "name": "Thunderbird を POP から IMAP に切り替える手順", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/"}]}
@@ -66,7 +66,7 @@
   </header>
   <div class="jr-wrap jr-body">
 <aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>いまの種類は、アカウント設定の「サーバー設定」で確認できます。</li><li>切り替えは「IMAP のアカウントを追加して、古いメールをコピーする」手順です。元のメールは、確認が終わるまで消さないでください。</li><li>容量（サーバーの保存量）と、会社のサーバーで IMAP が使えるかを、先に確かめます。</li></ul></aside>
-<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">POP と IMAP の違い</a></li><li><a href="#s2">手順1　いまの種類を確認する</a></li><li><a href="#s3">手順2　始める前の確認</a></li><li><a href="#s4">手順3　IMAP のアカウントを追加する</a></li><li><a href="#s5">手順4　古いメールを IMAP へコピーする</a></li><li><a href="#s6">手順5　全部は移さない、という選び方</a></li><li><a href="#s7">手順6　切り替えたあとの設定</a></li><li><a href="#s8">手順7　確認が済んだら、POP の側を片づける</a></li><li><a href="#s9">IMAP にできない人へ</a></li></ol></nav>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">POP と IMAP の違い</a></li><li><a href="#s2">手順1　いまの種類を確認する</a></li><li><a href="#iten">サーバー移転で POP を使い続けるとき</a></li><li><a href="#s3">手順2　始める前の確認</a></li><li><a href="#s4">手順3　IMAP のアカウントを追加する</a></li><li><a href="#s5">手順4　古いメールを IMAP へコピーする</a></li><li><a href="#s6">手順5　全部は移さない、という選び方</a></li><li><a href="#s7">手順6　切り替えたあとの設定</a></li><li><a href="#s8">手順7　確認が済んだら、POP の側を片づける</a></li><li><a href="#s9">IMAP にできない人へ</a></li></ol></nav>
 
 <h2 id="s1">POP と IMAP の違い</h2>
 <table><thead><tr><th></th><th>POP</th><th>IMAP</th></tr></thead><tbody>
@@ -79,6 +79,16 @@
 
 <h2 id="s2">手順1　いまの種類を確認する</h2>
 <p>アカウント設定を開き、確認したいアカウントの「サーバー設定」を見ます。「サーバーの種類」に、POP メールサーバーか IMAP メールサーバーかが書かれています。POP だったら、この記事の手順が当てはまります。</p>
+
+<h3 id="iten">メールサーバーの移転で POP を使い続けるとき</h3>
+<p>移転先の案内で、受信方式を確認してください。「POP」または「POP3」とあれば、ここでいったん止まります。手順3から先は、受信方式を IMAP に変える人向けです。</p>
+<p>たとえば、メールアドレスはそのままで、会社から新しい受信サーバー名と送信サーバー名が届いたとします。作業前にメールをバックアップし、案内に書かれた切り替え日時と、次の2か所を確かめます。</p>
+<table><thead><tr><th>移転の案内</th><th>Thunderbird で確認する場所</th></tr></thead><tbody>
+<tr><th>受信（POP）</th><td>「アカウント設定」で対象のアドレスの「サーバー設定」を開き、サーバー名、ポート番号、ユーザー名を案内と照らし合わせます。</td></tr>
+<tr><th>送信（SMTP）</th><td>「アカウント設定」で対象のアドレスを選び、「送信 (SMTP) サーバー」にどれが選ばれているか確認します。受信と送信でサーバー名が異なる場合があります。</td></tr>
+</tbody></table>
+<p>受信できても送れないときは、表の送信欄に戻り、差出人に選んだアドレスの設定を確かめてください。移転先から新しいアカウントを追加するよう指定された場合は、元のアカウントを残して案内に従います。</p>
+<p class="jr-note">参考　Thunderbird ヘルプ「<a href="https://support.mozilla.org/ja/kb/configuration-options-accounts">アカウントに関する設定項目</a>」「<a href="https://support.mozilla.org/ja/kb/switch-pop-imap-account">POP アカウントを IMAP アカウントに切り替える</a>」「<a href="https://support.mozilla.org/ja/kb/profiles-where-thunderbird-stores-user-data">Thunderbird のプロファイル</a>」</p>
 
 <h2 id="s3">手順2　始める前の確認</h2>
 <ul>
