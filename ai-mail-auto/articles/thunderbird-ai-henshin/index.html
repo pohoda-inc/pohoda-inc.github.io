@@ -37,6 +37,16 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird で返信を AI に書かせるには？", "acceptedAnswer": {"@type": "Answer", "text": "メールを AI に貼って頼む方法、ThunderAI のワンクリックの下書き、自動で下書きまで作るアドオンがあります。どの方法でも、宛名・日付・曜日・金額は送る前に自分で確かめます。"}}]}
 </script>
+<style>
+.mail-example{margin:26px 0;padding:clamp(14px,3vw,26px);border:1px solid #d4e2e2;border-radius:16px;background:#f5faf9;color:var(--ink)}
+.mail-example p{margin:0 0 12px;line-height:1.75;font-size:15px}
+.mail-example .mail-label{font-size:12px;color:#21645d;letter-spacing:.04em;margin-bottom:4px}
+.mail-example .mail-title{font-size:clamp(17px,2vw,21px);line-height:1.5}
+.mail-example img{display:block;width:100%;max-width:540px;height:auto;margin:16px auto;border-radius:8px}
+.mail-example .mail-after{font-size:14px;margin:12px 0 0}
+.mail-links .jr-tip-btn{max-width:100%;box-sizing:border-box;text-align:center;line-height:1.55;overflow-wrap:anywhere}
+@media(max-width:520px){.mail-links .jr-tip-go{flex-direction:column;align-items:stretch;text-align:center}.mail-links .jr-tip-btn{padding:11px 9px}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -71,7 +81,16 @@
 <h2 id="s1">やり方1　貼って頼む</h2>
 <p>メールをコピーして AI の画面に貼り、返信の方針と口調を伝えます。指示文のひな形は、<a href="/ai-mail-auto/articles/mail-henshin-ai-shitagaki/">メールの返信を AI で下書きする方法</a>にあります。</p>
 
-<aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>アドオンでやるなら</b>AI Mail Auto なら、メールを貼る手間なしで、返信が必要なメールに AI が下書きを作ります。API キーは要りません（14日間のお試しのあと月 ¥980・税込）。日本語の本文検索と誤送信の防止は無料なので、先に入れて、AI は使いたくなってから決められます。ThunderAI を使っている人も、日本語の本文検索と誤送信の防止のために一緒に入れられます。Thunderbird の「アドオンとテーマ」で「AI Mail Auto」と検索しても入れられます。<span class="jr-tip-go"><a class="jr-tip-btn" href="/ai-mail-auto/?from=thunderbird-ai-henshin-tip#start">無料で入れる（1分）</a><a href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-ai-henshin-tip">公式のアドオン一覧（addons.thunderbird.net）で見る</a></span></p></aside>
+<aside class="mail-example mail-links" aria-label="AI Mail Auto の操作例">
+<p class="mail-label">AI Mail Auto の操作例</p>
+<p class="mail-title">受信したメールへの返信を「下書き」で確認する</p>
+<p>自分が宛先（To）に入った新着メールを AI Mail Auto が「要返信」と判断すると、返信案が Thunderbird の「下書き」に入ります。内容を確認して、自分で送信します。</p>
+<a href="/assets/ai-mail-auto/fig-draft.jpg" aria-label="操作画面を拡大して見る"><img src="/assets/ai-mail-auto/fig-draft.jpg" width="1760" height="1000" alt="Thunderbird の下書きフォルダーに返信案が入った画面" loading="lazy"></a>
+<p>日本語の本文検索（直近3か月）と送信前の宛先確認は無料です。AI 下書きはカード登録が必要で、14日間のお試し後は月額980円（税込）。期間内に解約すれば請求はありません。</p>
+<div class="jr-tip-go"><a class="jr-tip-btn" href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-ai-henshin-tip">Thunderbird 公式でダウンロード</a><a href="/ai-mail-auto/?from=thunderbird-ai-henshin-tip#start">追加手順を見る</a></div>
+<p class="mail-after">公式ページで「今すぐダウンロード」を選び、ファイルを保存します。Thunderbird の「アドオンとテーマ」で歯車を開き、「ファイルからアドオンをインストール…」で保存したファイルを選びます。</p>
+<p class="mail-after">追加後に「14日間のお試しを始める」を選んで設定します。次に返信が必要なメールが届いたら、「下書き」を開いて宛名と本文を確認してください。無料機能だけなら「あとで」を選べます。</p>
+</aside>
 <h2 id="s2">やり方2　ThunderAI のワンクリックの下書き</h2>
 <p>ThunderAI は、返信の下書きをワンクリック（指示つき）で作れるアドオンです。無料のオープンソースで、Thunderbird 140 以降で使えます。くわしくは<a href="https://addons.thunderbird.net/ja/thunderbird/addon/thunderai/">ThunderAI のページ</a>と、<a href="/ai-mail-auto/articles/thunderbird-ai/">全体の記事</a>で。</p>
 
@@ -95,7 +114,7 @@
 
 <h2 id="s5">下書きまで自動で用意したい人へ</h2>
 <p><a href="/ai-mail-auto/?from=thunderbird-ai-henshin">AI Mail Auto for Thunderbird</a> は、自分が To に入っていて、AI が「要返信」と判断したメールに、下書きを作って「下書き」フォルダーに入れます。宛名と署名、日付と曜日は、コードで確かめます。直した内容から書き方を学びます。自動送信はしません。14日間のお試しのあと月 ¥980 で、API キーは要りません。</p>
-<p class="jr-tip-go"><a class="jr-tip-btn" href="/ai-mail-auto/?from=thunderbird-ai-henshin-end#start">無料で入れる（1分）</a><a href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-ai-henshin-end">公式のアドオン一覧で見る</a></p>
+<div class="mail-links"><div class="jr-tip-go"><a class="jr-tip-btn" href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-ai-henshin-end">Thunderbird 公式でダウンロード</a><a href="/ai-mail-auto/?from=thunderbird-ai-henshin-end#start">追加手順を見る</a></div></div>
 <p>会社で使うなら、<a href="/ai-mail-auto/business/?from=thunderbird-ai-henshin">会社向けの契約</a>もあります。直した内容から社員一人ひとりの書き方を学び、送るのは必ず本人です。1人 月 ¥980（税込）・2人からで、請求書払い（銀行振込）もできます。</p>
 
 <aside class="jr-author" id="author" aria-label="この記事を書いた人">

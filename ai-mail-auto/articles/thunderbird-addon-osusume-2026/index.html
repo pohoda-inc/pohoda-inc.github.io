@@ -37,6 +37,16 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird のおすすめアドオンは？", "acceptedAnswer": {"@type": "Answer", "text": "用途で選びます。書き出し・バックアップなら ImportExportTools NG、送信の予約なら Send Later、AI の返信や分類なら ThunderAI（無料・自分の API キー）や AI Mail Auto for Thunderbird（API キー不要・月額）があります。"}}]}
 </script>
+<style>
+.mail-example{margin:26px 0;padding:clamp(14px,3vw,26px);border:1px solid #d4e2e2;border-radius:16px;background:#f5faf9;color:var(--ink)}
+.mail-example p{margin:0 0 12px;line-height:1.75;font-size:15px}
+.mail-example .mail-label{font-size:12px;color:#21645d;letter-spacing:.04em;margin-bottom:4px}
+.mail-example .mail-title{font-size:clamp(17px,2vw,21px);line-height:1.5}
+.mail-example img{display:block;width:100%;max-width:540px;height:auto;margin:16px auto;border-radius:8px}
+.mail-example .mail-after{font-size:14px;margin:12px 0 0}
+.mail-links .jr-tip-btn{max-width:100%;box-sizing:border-box;text-align:center;line-height:1.55;overflow-wrap:anywhere}
+@media(max-width:520px){.mail-links .jr-tip-go{flex-direction:column;align-items:stretch;text-align:center}.mail-links .jr-tip-btn{padding:11px 9px}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -77,7 +87,16 @@
 </ol>
 <p>配布ファイル（.xpi）を直接入れるときは、「アドオンとテーマ」の歯車のメニューから「ファイルからアドオンをインストール...」を選びます。</p>
 
-<aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>日本語のメールで使うなら</b>AI Mail Auto は、日本語のメールを本文まで探せる検索（直近3か月）と、宛名と宛先の食い違いを送る前に知らせる誤送信の防止を、無料で足すアドオンです。どちらも自分のパソコンの中だけで動き、メールを外へ送りません。返信の AI 下書きは、14日間のお試しのあと月 ¥980（税込）です。Thunderbird の「アドオンとテーマ」で「AI Mail Auto」と検索しても入れられます。<span class="jr-tip-go"><a class="jr-tip-btn" href="/ai-mail-auto/?from=thunderbird-addon-osusume-2026-tip#start">無料で入れる（1分）</a><a href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-addon-osusume-2026-tip">公式のアドオン一覧（addons.thunderbird.net）で見る</a></span></p></aside>
+<aside class="mail-example mail-links" aria-label="AI Mail Auto の操作例">
+<p class="mail-label">AI Mail Auto の操作例</p>
+<p class="mail-title">件名を忘れたら、本文にあった「12月」で探す</p>
+<p>AI Mail Auto の検索欄に「12月」と入力すると、件名にその言葉がなくても、本文で一致した箇所を見ながらメールを選べます。</p>
+<a href="/assets/ai-mail-auto/fig-search.jpg" aria-label="操作画面を拡大して見る"><img src="/assets/ai-mail-auto/fig-search.jpg" width="1200" height="1040" alt="検索結果の本文で「12月」が強調されている画面" loading="lazy"></a>
+<p>直近3か月の本文検索と送信前の宛先確認は無料です。カード登録は不要です。</p>
+<div class="jr-tip-go"><a class="jr-tip-btn" href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-addon-osusume-2026-tip">Thunderbird 公式でダウンロード</a><a href="/ai-mail-auto/?from=thunderbird-addon-osusume-2026-tip#start">追加手順を見る</a></div>
+<p class="mail-after">公式ページで「今すぐダウンロード」を選び、ファイルを保存します。Thunderbird の「アドオンとテーマ」で歯車を開き、「ファイルからアドオンをインストール…」で保存したファイルを選びます。</p>
+<p class="mail-after">追加後は「あとで（検索と送る前の確認だけ使う）」を選び、ツールバーの検索ボタンから、覚えている言葉を一つ入力してください。</p>
+</aside>
 <h2 id="s2">安全に使うための確認</h2>
 <ul>
 <li><strong>権限を読む</strong>：「メッセージを読む」「メールを送る」などの権限は、アドオンがメールの中身に触れられることを意味します。用途に合った権限かを確かめます。</li>
@@ -118,7 +137,7 @@
 
 <h2 id="s6">日本語の検索と、返信の下書きがほしい人へ</h2>
 <p><a href="/ai-mail-auto/?from=thunderbird-addon-osusume-2026">AI Mail Auto for Thunderbird</a> は、送る前の誤送信の確認と、日本語のメールを本文まで探せる検索（直近3か月）を無料で、返信が必要なメールへの AI の下書きを14日間のお試しのあと月 ¥980 で足すアドオンです。入れただけでは何も変えず、自動送信もしません。上の確認の観点で、自分に合うかを見てください。</p>
-<p class="jr-tip-go"><a class="jr-tip-btn" href="/ai-mail-auto/?from=thunderbird-addon-osusume-2026-end#start">無料で入れる（1分）</a><a href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-addon-osusume-2026-end">公式のアドオン一覧で見る</a></p>
+<div class="mail-links"><div class="jr-tip-go"><a class="jr-tip-btn" href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-addon-osusume-2026-end">Thunderbird 公式でダウンロード</a><a href="/ai-mail-auto/?from=thunderbird-addon-osusume-2026-end#start">追加手順を見る</a></div></div>
 <p>会社で何人かで使うなら、<a href="/ai-mail-auto/business/?from=thunderbird-addon-osusume-2026">会社向けの契約</a>もあります。1人 月 ¥980（税込）・2人からで、請求書払い（銀行振込）もできます。管理者は会社のドメインを登録するだけで、社員はそれぞれ自分で入れて使い始められます。</p>
 
 <aside class="jr-author" id="author" aria-label="この記事を書いた人">
