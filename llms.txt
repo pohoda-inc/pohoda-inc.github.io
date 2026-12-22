@@ -31,6 +31,7 @@
   - 解説：[疎遠になった友達に連絡するきっかけと、最初の一通](https://pohoda.jp/journal/sotsuen-tomodachi-renraku.html)
 - [Glidwell（転職活動の選考管理）](https://pohoda.jp/glidwell.html)：複数の転職エージェントを併用する人向けに、選考のフェーズ・次にやること・書類をまとめる iPhone アプリ。
   - 比較：[就活・転職の管理アプリの選び方と比較（2026）](https://pohoda.jp/journal/shukatsu-tenshoku-kanri-app-erabikata.html)
+  - 解説：[内定の返事の期限と保留のしかた｜中途の転職で迷ったとき](https://pohoda.jp/journal/naitei-henji-kigen.html)
 - [Graph（数字の記録とグラフ）](https://pohoda.jp/graph.html)：体重・資産・収入・勉強時間・売上などの数字を2タップで記録し、自動でグラフにする iPhone アプリ。
   - 比較：[数字を記録してグラフにするアプリの選び方と比較（2026）](https://pohoda.jp/journal/kiroku-graph-app-erabikata.html)
 - [One CRM（個人事業主・サロンの顧客管理）](https://pohoda.jp/one-crm.html)：顧客と会ったことを記録すると、最後に連絡した日・回数・売上が自動で出る顧客台帳。個人客にも法人営業にも対応。iPhone・iPad・Mac。
