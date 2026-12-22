@@ -75,6 +75,9 @@
 - [Bakesum（お菓子・パンの原価と売値の目安）](https://pohoda.jp/bakesum.html)：お菓子やパンの材料を買った量と値段のまま入れると、1個あたりの原価・売値の目安・1個あたりに残る額が分かる iPhone・iPad アプリ。材料とレシピは端末とあなたの iCloud に保存。買い切り980円・レシピ3つまで無料。English: [Bakesum](https://pohoda.jp/en/bakesum.html)
 - [Dayglyph（Apple Watch の今日の調子の目安）](https://pohoda.jp/dayglyph.html)：Apple Watch が記録した昨夜の睡眠・心拍変動・睡眠中の心拍数を本人のふだんと比べ、朝に文字盤の印をひとつ出す Apple Watch アプリ。数字や点数は出さず、健康データは Apple Watch の中だけに置く。
   - 比較：[Apple Watch で体調を見るアプリの選び方と比較（2026）](https://pohoda.jp/journal/applewatch-taichou-app-erabikata.html)
+  - 解説：[Apple Watch 心拍変動（HRV）の見方｜どこで見る・何と比べる](https://pohoda.jp/journal/applewatch-hrv-mikata.html)
+  - 解説：[Apple Watch バイタルアプリの見方｜通常範囲と7日の準備](https://pohoda.jp/journal/applewatch-vitals-app-mikata.html)
+  - 解説：[HRVの年齢別の目安｜人と比べない理由と見方](https://pohoda.jp/journal/hrv-nenrei-mokuyasu.html)
 - [DayDay（音声日記・一日の報告）](https://pohoda.jp/dayday.html)：自分が参加する会話や独り言を Apple Watch・iPhone で録音し、日本語の文字起こしを iPhone の中で行って、一日の報告（一日のまとめと、時間ごとの話）にまとめる音声日記アプリ。音声は Pohoda のサーバーに送らない。
   - 比較：[Apple Watch で録音するアプリの選び方と比較（2026）](https://pohoda.jp/journal/rokuon-lifelog-app-erabikata.html)
   - 解説：[Apple Watchで録音して文字起こし・要約する方法【2026】](https://pohoda.jp/journal/apple-watch-rokuon-mojiokoshi-youyaku.html)
