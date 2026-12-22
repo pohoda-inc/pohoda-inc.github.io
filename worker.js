@@ -34,6 +34,7 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (MOVED[url.pathname]) return Response.redirect(MOVED[url.pathname], 301);
+    if (url.pathname.startsWith("/media-entry/")) return entry(url,request,env);
     if (url.pathname.startsWith("/go/")) return go(url, request, env);
     if (url.pathname.startsWith("/yorichika/api/")) return yorichika(url, request, env, ctx);
     const res = await route(url, request, env);
@@ -64,20 +65,36 @@ async function route(url, request, env) {
 // 記録するのはアプリ・入口・記事・端末の種類だけ（IP などは残さない）。2026-12-10
 const GO_AT = new Set(["top", "mid", "card", "qr", "page"]);
 const BOT = /bot|crawl|spider|slurp|preview|facebookexternalhit|curl|wget|python|headless/i;
+const MEDIA = [
+  ["qiita", "4e24072c57b5264d5399", "pilates-karte-template", "6815231799"],
+  ["zenn", "5cbeac56fa3009", "mogi-mensetsu-check-sheet", "6818479447"]
+];
+function entry(url,request,env) {
+  const row = MEDIA.find(r => url.pathname === "/media-entry/"+r[1]);
+  if (!row || request.method !== "POST" || request.headers.get("origin") !== url.origin)
+    return new Response(null,{status:404});
+  if (!BOT.test(request.headers.get("user-agent") || "")) {
+    try { env.MEDIA.writeDataPoint({indexes:[row[0]],blobs:[row[0],row[2]],doubles:[1]}); }
+    catch { return new Response(null,{status:503}); }
+  }
+  return new Response(null,{status:204});
+}
 function go(url, request, env) {
   const m = url.pathname.match(/^\/go\/(\d{6,12})\/?$/);
   if (!m) return new Response("Not found", { status: 404 });
   const at = GO_AT.has(url.searchParams.get("at")) ? url.searchParams.get("at") : "other";
   const ua = request.headers.get("user-agent") || "";
+  const media = MEDIA.find(r => r[0] === url.searchParams.get("media") &&
+    r[2] === url.searchParams.get("from") && r[3] === m[1])?.[0] || "";
   if (!BOT.test(ua)) {
     let from = (url.searchParams.get("from") || "").replace(/[^a-z0-9-]/gi, "").slice(0, 80);
     if (!from) {
       try { from = new URL(request.headers.get("referer") || "").pathname.slice(0, 80); } catch { from = ""; }
     }
     const device = /iPhone|iPad|iPod/.test(ua) ? "ios" : /Android|Mobile/.test(ua) ? "mobile" : "desktop";
-    try { env.GO?.writeDataPoint({ indexes: [m[1]], blobs: [m[1], at, from, device], doubles: [1] }); } catch { /* 数え損ねても転送は止めない */ }
+    try { env.GO?.writeDataPoint({ indexes: [m[1]], blobs: [m[1], at, from, device, media], doubles: [1] }); } catch { /* 数え損ねても転送は止めない */ }
   }
-  const dest = `https://apps.apple.com/jp/app/id${m[1]}?pt=128987033&ct=seo-${at}&mt=8`;
+  const dest = `https://apps.apple.com/jp/app/id${m[1]}?pt=128987033&ct=${media ? media+"-pohoda" : "seo-"+at}&mt=8`;
   return new Response(null, { status: 302, headers: { Location: dest, "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
 }
 
