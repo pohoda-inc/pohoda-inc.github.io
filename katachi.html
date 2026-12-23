@@ -33,7 +33,7 @@
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "KATACHI",
-  "operatingSystem": "iOS",
+  "operatingSystem": "iOS, watchOS",
   "applicationCategory": "HealthApplication",
   "url": "https://pohoda.jp/katachi.html",
   "downloadUrl": "https://apps.apple.com/jp/app/katachi-pohoda/id6784926716",
@@ -45,7 +45,7 @@
 }
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "KATACHI は無料で使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "トレーニングの記録・体重・体型写真は無料で使えます。無料で追加できる種目は 5 つ、保存できるルーティンは 2 つまでで、見返せるのは直近 30 日分です。種目とルーティンの無制限の追加・全期間の見返し・iCloud バックアップ・ヘルスケア連携は Pro（年額 ¥2,400 または買い切り ¥4,800）で使えます。これまでの記録が消えることはありません。"}}, {"@type": "Question", "name": "体型写真やデータは外部に送信されますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。記録も体型写真も原則あなたの端末の中だけに保存し、外部に送信しません。広告や行動追跡もありません。"}}, {"@type": "Question", "name": "種目ごとの記録をグラフで見られますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。種目ごとに推定 1RM（自重種目は最高回数）の推移をグラフで確認できます。体重・体脂肪の推移グラフ、月次のまとめもあります。"}}, {"@type": "Question", "name": "ヘルスケアと連携できますか？", "acceptedAnswer": {"@type": "Answer", "text": "Pro でヘルスケア（HealthKit）から体重・体脂肪を取り込み、記録の手間を減らせます。"}}, {"@type": "Question", "name": "対応端末は？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone（iOS）向けのアプリです。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "KATACHI は無料で使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "トレーニングの記録・体重・体型写真は無料で使えます。無料で追加できる種目は 5 つ、保存できるルーティンは 2 つまでで、見返せるのは直近 30 日分です。Apple Watch での記録・種目とルーティンの無制限の追加・全期間の見返し・iCloud バックアップ・ヘルスケア連携は Pro（年額 ¥2,400 または買い切り ¥4,800）で使えます。これまでの記録が消えることはありません。"}}, {"@type": "Question", "name": "体型写真やデータは外部に送信されますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。記録も体型写真も原則あなたの端末の中だけに保存し、外部に送信しません。広告や行動追跡もありません。"}}, {"@type": "Question", "name": "種目ごとの記録をグラフで見られますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。種目ごとに推定 1RM（自重種目は最高回数）の推移をグラフで確認できます。体重・体脂肪の推移グラフ、月次のまとめもあります。"}}, {"@type": "Question", "name": "ヘルスケアと連携できますか？", "acceptedAnswer": {"@type": "Answer", "text": "Pro でヘルスケア（HealthKit）から体重・体脂肪を取り込み、記録の手間を減らせます。"}}, {"@type": "Question", "name": "対応端末は？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone 向けのアプリです。Pro では Apple Watch（watchOS 11 以降）でも記録できます。Apple Watch が無くても、iPhone だけで使えます。"}}]}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "KATACHI", "item": "https://pohoda.jp/katachi.html"}]}
@@ -78,7 +78,7 @@
         <a class="btn btn-primary" href="https://apps.apple.com/jp/app/katachi-pohoda/id6784926716?pt=128987033&amp;ct=pj-katachi&amp;mt=8">App Store で入手</a>
         <a class="btn btn-ghost" href="#screens-detail">画面ごとの使い方 ↓</a>
       </div>
-        <dl class="cat-spec"><div><dt>使う場面</dt><dd>体づくり</dd></div><div><dt>使える端末</dt><dd>iPhone</dd></div><div><dt>記録の置き場所</dt><dd>この端末の中</dd></div></dl>
+        <dl class="cat-spec"><div><dt>使う場面</dt><dd>体づくり</dd></div><div><dt>使える端末</dt><dd>iPhone・Apple Watch</dd></div><div><dt>記録の置き場所</dt><dd>この端末の中</dd></div></dl>
       </div>
       <figure class="cat-stage solo video">
         <span class="cat-phone p1"><video src="./assets/video/katachi-popout.mp4?v=3" poster="./assets/video/katachi-popout.jpg" width="1080" height="1920" autoplay muted loop playsinline preload="metadata" aria-label="KATACHI の紹介動画（画面はサンプルデータです）"></video></span>
@@ -89,9 +89,9 @@
 
   <section class="app-answer" aria-labelledby="answer-katachi">
     <div class="wrap">
-      <p class="jr-answer" id="answer-katachi"><strong>KATACHI はどんなアプリ？</strong><br>KATACHI は、筋トレ・体重・体脂肪・体型写真をひとつにまとめて記録する iPhone のトレーニング記録アプリです。前回を超える次の目標と、体型写真・推移のグラフで、体の変化を確かめられます。記録は端末の中に保存されます。</p>
+      <p class="jr-answer" id="answer-katachi"><strong>KATACHI はどんなアプリ？</strong><br>KATACHI は、筋トレ・体重・体脂肪・体型写真をひとつにまとめて記録する iPhone のトレーニング記録アプリです。前回を超える次の目標と、体型写真・推移のグラフで、体の変化を確かめられます。Apple Watch では、重量・回数・休憩を手首だけで記録でき、トレーニング中は心拍がずっと見えます（Pro）。記録は端末の中に保存されます。</p>
       <p class="app-answer-meta"><b>向いている人</b></p><ul class="app-answer-who"><li>筋トレの重さ・回数と、体型の変化を一緒に残したい人</li><li>体重の数字だけでなく、見た目の変化を写真で比べたい人</li></ul><p class="app-answer-meta">ほかのアプリとの違いは、<a href="./journal/kintore-kiroku-app-erabikata.html">筋トレ記録アプリの選び方と比較</a>にまとめています（料金・広告・保存先）。</p>
-      <p class="app-answer-meta"><b>料金</b>トレーニングの記録・体重・体型写真は無料。全期間の見返し・iCloud バックアップ・ヘルスケア連携は Pro（年額 ¥2,400 または買い切り ¥4,800）。</p>
+      <p class="app-answer-meta"><b>料金</b>トレーニングの記録・体重・体型写真は無料。Apple Watch での記録・全期間の見返し・iCloud バックアップ・ヘルスケア連携は Pro（年額 ¥2,400 または買い切り ¥4,800）。</p>
     </div>
   </section>
 
@@ -265,9 +265,13 @@
           <div class="note">一度のお支払いで、以降ずっと使えます</div>
         </div>
       </div>
-      <p class="lead" style="margin-top:14px;font-size:14px;">どちらも、種目とルーティンの無制限の追加 ・ 全期間の記録 ・ iCloud バックアップ ・ ヘルスケア連携が使えます。</p>
+      <p class="lead" style="margin-top:14px;font-size:14px;">どちらも、Apple Watch での記録 ・ 種目とルーティンの無制限の追加 ・ 全期間の記録 ・ iCloud バックアップ ・ ヘルスケア連携が使えます。</p>
 
       <div class="features" style="margin-top:34px;">
+        <div class="feature">
+          <h3><span class="dot"></span>Apple Watch で記録</h3>
+          <p>重量・回数・休憩を、手首だけで。トレーニング中は心拍がずっと見えて、決めた数より上がると振動で知らせます。</p>
+        </div>
         <div class="feature">
           <h3><span class="dot"></span>全期間の保持</h3>
           <p>30 日より前も含めて、種目ごとの伸び・写真・推移・月次の章をすべて見返せます。</p>
@@ -306,11 +310,11 @@
     <div class="wrap narrow">
       <div class="section-label">よくある質問</div>
       <div class="faq">
-        <details><summary>KATACHI は無料で使えますか？</summary><p>トレーニングの記録・体重・体型写真は無料で使えます。無料で追加できる種目は 5 つ、保存できるルーティンは 2 つまでで、見返せるのは直近 30 日分です。種目とルーティンの無制限の追加・全期間の見返し・iCloud バックアップ・ヘルスケア連携は Pro（年額 ¥2,400 または買い切り ¥4,800）で使えます。これまでの記録が消えることはありません。</p></details>
+        <details><summary>KATACHI は無料で使えますか？</summary><p>トレーニングの記録・体重・体型写真は無料で使えます。無料で追加できる種目は 5 つ、保存できるルーティンは 2 つまでで、見返せるのは直近 30 日分です。Apple Watch での記録・種目とルーティンの無制限の追加・全期間の見返し・iCloud バックアップ・ヘルスケア連携は Pro（年額 ¥2,400 または買い切り ¥4,800）で使えます。これまでの記録が消えることはありません。</p></details>
         <details><summary>体型写真やデータは外部に送信されますか？</summary><p>いいえ。記録も体型写真も原則あなたの端末の中だけに保存し、外部に送信しません。広告や行動追跡もありません。</p></details>
         <details><summary>種目ごとの記録をグラフで見られますか？</summary><p>はい。種目ごとに推定 1RM（自重種目は最高回数）の推移をグラフで確認できます。体重・体脂肪の推移グラフ、月次のまとめもあります。</p></details>
         <details><summary>ヘルスケアと連携できますか？</summary><p>Pro でヘルスケア（HealthKit）から体重・体脂肪を取り込み、記録の手間を減らせます。</p></details>
-        <details><summary>対応端末は？</summary><p>iPhone（iOS）向けのアプリです。</p></details>
+        <details><summary>対応端末は？</summary><p>iPhone 向けのアプリです。Pro では Apple Watch（watchOS 11 以降）でも記録できます。Apple Watch が無くても、iPhone だけで使えます。</p></details>
       </div>
     </div>
   </section>

@@ -6,7 +6,7 @@
 
 ## iPhone アプリ（用途別）
 
-- [KATACHI（体型記録・筋トレ記録）](https://pohoda.jp/katachi.html)：筋トレ・体重・体脂肪・体型写真をひとつに記録し、前回を超える次の目標と推移のグラフを見せる iPhone アプリ。
+- [KATACHI（体型記録・筋トレ記録）](https://pohoda.jp/katachi.html)：筋トレ・体重・体脂肪・体型写真をひとつに記録し、前回を超える次の目標と推移のグラフを見せる iPhone アプリ。Apple Watch でも記録できる（Pro）。
   - 比較：[筋トレ記録アプリの選び方と比較（2026）](https://pohoda.jp/journal/kintore-kiroku-app-erabikata.html)
   - 解説：[iPhoneのヘルスケアで体重と筋トレを記録する方法【2026】](https://pohoda.jp/journal/iphone-healthcare-taiju-kintore-kiroku.html)
   - 解説：[ヘルスケアに筋トレを記録する方法｜Watch・フィットネス](https://pohoda.jp/journal/healthcare-kintore-kiroku.html)

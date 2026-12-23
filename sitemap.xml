@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/katachi.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-katachi.png</image:loc></image:image>
     <image:image><image:loc>https://pohoda.jp/assets/screens/katachi-v2-home.jpg</image:loc></image:image>
@@ -564,7 +564,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/en/katachi.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://pohoda.jp/en/keep-in-touch.html</loc>
@@ -965,7 +965,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/kintore-kiroku-app-erabikata.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1375,11 +1375,11 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/apple-watch-kintore-workout-erabikata.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://pohoda.jp/journal/healthcare-kintore-kiroku.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://pohoda.jp/journal/iphone-healthcare-taiju-kintore-kiroku.html</loc>
