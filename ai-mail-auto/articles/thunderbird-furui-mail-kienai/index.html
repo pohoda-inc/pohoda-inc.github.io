@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thunderbird の古いメールが表示されない・消えたときの確認</title>
+<meta name="description" content="Thunderbird で古いメールが表示されない・消えたときの確認の順番です。一覧の絞り込み、アーカイブやごみ箱、IMAP の同期の設定、POP の置き場所、フォルダーの修復まで、操作の前のバックアップとともに説明します。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-kienai/">
+<link rel="alternate" hreflang="ja" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-kienai/">
+<link rel="alternate" hreflang="x-default" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-kienai/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Thunderbird の古いメールが表示されない・消えたときの確認">
+<meta property="og:description" content="Thunderbird で古いメールが表示されない・消えたときの確認の順番です。一覧の絞り込み、アーカイブやごみ箱、IMAP の同期の設定、POP の置き場所、フォルダーの修復まで、操作の前のバックアップとともに説明します。">
+<meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-kienai/">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-25">
+<meta property="article:modified_time" content="2026-12-25">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thunderbird の古いメールが表示されない・消えたときの確認">
+<meta name="twitter:description" content="Thunderbird で古いメールが表示されない・消えたときの確認の順番です。一覧の絞り込み、アーカイブやごみ箱、IMAP の同期の設定、POP の置き場所、フォルダーの修復まで、操作の前のバックアップとともに説明します。">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=25">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird の古いメールが表示されない・消えたときの確認", "description": "Thunderbird で古いメールが表示されない・消えたときの確認の順番です。一覧の絞り込み、アーカイブやごみ箱、IMAP の同期の設定、POP の置き場所、フォルダーの修復まで、操作の前のバックアップとともに説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-kienai/", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ja", "image": "https://pohoda.jp/assets/og/og-default.png?v=6", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-kienai/"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://pohoda.jp/journal/"}, {"@type": "ListItem", "position": 3, "name": "メールと Thunderbird", "item": "https://pohoda.jp/journal/#mail"}, {"@type": "ListItem", "position": 4, "name": "古いメールが表示されない・消えた", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-kienai/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird で古いメールが勝手に消えることはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "Thunderbird が、決まった期間で自動的にメールを削除することは、標準ではありません。ただし、メールサーバー側の保存期間や容量の設定、ほかの端末での削除、フォルダーごとの保存ポリシーの設定で、メールが消えることはあります。"}}, {"@type": "Question", "name": "消えたメールは復元できますか？", "acceptedAnswer": {"@type": "Answer", "text": "必ず復元できるとは言えません。ごみ箱・アーカイブ・別のフォルダー、メールサービスのウェブメール、バックアップの順に探します。バックアップが無い場合は、メールサービスの提供元に確かめます。"}}]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人向けサービス</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="/ai-mail-auto/">AI Mail Auto</a>
+  </div>
+</header>
+
+<main class="marketing jr aima">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/journal/">読みもの</a></li><li><a href="/journal/#mail">メールと Thunderbird</a></li><li>古いメールが表示されない・消えた</li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">メールと Thunderbird</span></div>
+      <h1>Thunderbird の古いメールが<wbr>表示されない・<wbr>消えたときの確認</h1>
+      <p class="jr-lead">昔のメールが、一覧から見えなくなった。消した覚えはないのに、なくなっている。Thunderbird で古いメールが見えないときは、原因が「見えていないだけ」と「手元に無い」に分かれます。確かめる順番を並べます。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-25">2026年12月25日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>最初に、プロファイルのバックアップを取ります。メールを復元できることは、保証できません。バックアップがあれば、確認の操作で状況を悪くしても戻せます。</li><li>多くは、一覧の絞り込み・並び順・アーカイブやごみ箱への移動で、メールがあるのに見えていない状態です。まず、検索でメールそのものがあるかを確かめます。</li><li>IMAP と POP で、メールの置き場所が違います。IMAP はサーバーに、POP はそのパソコンに主な保存場所があります。種類で、確認する場所が変わります。</li></ul></aside>
+<p>操作を始める前に、下の「最初に」を読んでください。メールが消えたと感じたときは、焦って設定を変えたり、フォルダーを消したりしないことが大切です。</p>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s0">最初に　プロファイルのバックアップ</a></li><li><a href="#s1">まず、メールがあるのに見えていないだけかを確かめる</a></li><li><a href="#s2">検索で、メールそのものがあるかを調べる</a></li><li><a href="#s3">IMAP のアカウントのとき</a></li><li><a href="#s4">POP のアカウントのとき</a></li><li><a href="#s5">フォルダーの一覧が壊れているとき</a></li><li><a href="#s6">それでも見つからないとき</a></li><li><a href="#sp">AI Mail Auto について</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#src">参考にした公式の情報</a></li></ol></nav>
+<aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>アドオンでやるなら</b>AI Mail Auto なら、日本語のメールを本文まで部分一致で探せます。直近3か月のメールはお支払いなしで、3か月より前も探すなら買い切り980円（税込）です。<a href="/ai-mail-auto/?from=thunderbird-furui-mail-kienai-tip">くわしく見る</a></p></aside>
+
+<h2 id="s0">最初に　プロファイルのバックアップ</h2>
+<p><b>先に、プロファイルのバックアップを取ってください。</b>この記事の操作は、メールのファイルを動かしたり、作り直したりするものを含みます。Mozilla の案内でも、メールサーバー上のデータやパソコンの中のプロファイルは、それだけではバックアップになりません。取り方は、<a href="/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/">古いメールをパソコンに保存・バックアップする方法</a>にまとめています。操作で元に戻せることは、保証できません。</p><p>バックアップがない状態で、フォルダーの修復や、ファイルの削除、アカウントの削除・作り直しをしないでください。Mozilla の案内でも、メールサーバー上のデータも、別のパソコンのプロファイルも、バックアップではないとされています。</p>
+
+<h2 id="s1">まず、メールがあるのに見えていないだけかを確かめる</h2>
+<p>次のどれかで、メールが一覧に出ていないことがあります。</p><ul><li><b>一覧の絞り込み</b>：メッセージ一覧の上のバー（クイックフィルター）で、「未読」「スター付き」などの絞り込みが入っていると、それ以外のメールは出ません。絞り込みを全部外します。検索欄に文字が残っていないかも見ます。</li><li><b>並び順</b>：一覧の並び順が「古い順」になっていると、新しいメールが下にあります。逆に、古いメールを探しているのに「新しい順」だと、何千通もスクロールしないと出てきません。日付の列で、並び順を切り替えます。</li><li><b>スレッドの表示</b>：スレッド（やり取りのまとまり）表示だと、古い返信はまとまりの中に隠れて、一覧に見えないことがあります。まとまりを開くか、スレッド表示をやめます。</li><li><b>別のフォルダーへ移っている</b>：アーカイブ、ごみ箱、迷惑メールのフォルダーを見ます。アーカイブは削除ではなく、メールを別のフォルダーへ移す機能です。<a href="/ai-mail-auto/articles/thunderbird-archive-modosu-basho/">アーカイブフォルダーの探し方はこちら。</a></li></ul><p>これで見つかるなら、メールは無事です。見つからないなら、次の「検索」へ進みます。</p>
+
+<h2 id="s2">検索で、メールそのものがあるかを調べる</h2>
+<p>フォルダーを1つずつ開くより、検索のほうが速く確かめられます。「メッセージを検索」（メニューの「編集」の中の「検索」から開きます）で、探すフォルダーに、アカウントの全フォルダーとローカルフォルダーを含め、条件を「件名」「差出人」などにして探します。条件の左の欄を「本文」にすると、本文でも探せます。</p><figure class="article-fig">
+      <img src="/assets/ai-mail-auto/fig-search.jpg" alt="「12月」で検索すると、件名に無くても本文に「12月」があるメールが、該当箇所に印がついて並ぶ" width="1200" height="1040" loading="lazy">
+      <figcaption>AI Mail Auto の検索の画面（名前と会社は架空）。本文の語でも探せる。</figcaption>
+    </figure><p>見つかれば、フォルダーの場所を確かめて、そこへ移しておきます。見つからないときに、「検索のほうがおかしい」可能性も残ります。その場合は、<a href="/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/">Thunderbird で検索がヒットしない・遅いときの直し方</a>を見てください。</p>
+
+<h2 id="s3">IMAP のアカウントのとき</h2>
+<p>IMAP では、メールの本体はメールサーバーにあります。Thunderbird の画面は、サーバーとの同期の結果です。</p><h3>サーバーに残っているかを、ウェブメールで確かめる</h3><p>お使いのメールサービスのウェブメール（ブラウザーで見るメール）にサインインして、同じメールがあるかを見ます。</p><ul><li><b>ウェブメールにある</b>：メールは無事です。Thunderbird の同期や表示の問題です。</li><li><b>ウェブメールにも無い</b>：サーバーからメールが消えています。Mozilla の案内では、IMAP は、ほかの端末（スマートフォンやウェブメール）で消したメールを、Thunderbird からも消す仕組みです。ほかの端末で消した、サーバーの保存期間や容量の設定で古いメールが消える設定になっている、などの可能性があります。保存期間は、メールサービスの契約や設定で決まります。提供元に確かめます。</li></ul><h3>手元に保存する期間の設定を確かめる</h3><p>Mozilla の案内（IMAP の同期）では、アカウント設定の「同期とストレージ」（Synchronization and Storage）で、メールを手元に保存するかどうかを決めます。</p><ul><li>上の「このアカウントのメッセージをこのコンピューターに保存する」にチェックがあると、手元に保存されます。</li><li>チェックが無い場合は、「詳細設定」のボタンで、フォルダーを1つずつ選びます。親のフォルダーにチェックがあっても、サブフォルダーは自動では同期されません。</li><li>手元に保存していないメールも、一覧には出ます。ただし、ダウンロードされるのはヘッダー（差出人・件名など）だけで、本文は、クリックしたときにダウンロードされます。本文の検索は、ダウンロード済みのメールだけが対象です。</li><li>ページの下の部分に、同期の条件（最近のメールだけ、小さなメールだけ、など）や、まとめて削除する操作があります。<b>まとめて削除は、慎重に</b>使います。</li></ul><p>画面の言葉は、Thunderbird の版で違います（Mozilla の案内は2015年の版です）。近い名前の項目を探してください。</p>
+
+<h2 id="s4">POP のアカウントのとき</h2>
+<p>POP では、メールを受信すると、そのパソコンに取り込みます。メールの主な置き場所は、パソコンの中の Thunderbird のプロファイルです。次を確かめます。</p><ul><li><b>別のパソコンで受信していた</b>：古いメールは、以前使っていたパソコンのプロファイルの中にあります。そのパソコンから、プロファイルを移します。やり方は<a href="/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/">古いメールをパソコンに保存・バックアップする方法</a>にあります。</li><li><b>サーバーにメッセージを残す設定の期間</b>：受信後、サーバーにいつまで残すかの設定が、アカウント設定の「サーバー設定」にあります。パソコンのメールを失うと、サーバーにも残っていない可能性があります。</li><li><b>別のプロファイルを開いている</b>：Thunderbird の更新や再インストールのあと、別のプロファイルで起動していることがあります。プロファイルの場所は、メニューの「ヘルプ」の「トラブルシューティング情報」の「プロファイルフォルダー」で分かります。</li></ul><p>POP から IMAP に切り替えるときのメールの動き方は、<a href="/ai-mail-auto/articles/thunderbird-pop-imap-kirikae/">Thunderbird を POP から IMAP に切り替える手順</a>で説明しています。</p>
+
+<h2 id="s5">フォルダーの一覧が壊れているとき</h2>
+<p>一覧の表示と、実際のメールのファイルがずれていると、メールがあるのに表示されないことがあります。フォルダーを右クリックして出る「プロパティ」で、「フォルダーを修復」を試せます（Mozilla の案内では、検索の問題にも、まず1つのフォルダーの修復を勧めています）。</p><p>修復は、そのフォルダーの一覧を作り直す操作です。修復のあとにメールが戻る保証はありません。<b>バックアップを取ってから、使っていない時間に</b>行います。</p>
+
+<h2 id="s6">それでも見つからないとき</h2>
+<p>サーバーにも、パソコンのプロファイルにも無い場合、メールは見つからない可能性が高いです。メールサービスの提供元に、サーバー側の復元ができるかを問い合わせます（ごみ箱の保存期間が決まっているサービスもあります）。パソコンのバックアップ、別のパソコン、外付けのドライブなど、思い当たる保存場所を探します。</p><p>次からは、<a href="/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/">古いメールの保存の方法</a>を決めて、定期的にバックアップを取っておくと安心です。</p>
+
+<h2 id="sp">AI Mail Auto について</h2>
+<p>この記事は <a href="/ai-mail-auto/?from=thunderbird-furui-mail-kienai">AI Mail Auto</a> の開発元 Pohoda が書いています。AI Mail Auto は、Thunderbird に入れて使うアドオンです。日本語のメールを、本文・件名・差出人・宛先・添付ファイル名まで部分一致で探せる検索があり、直近3か月のメールは無料で探せます。3か月より前のメールも探すには、買い切り ¥980（税込）です。返信の下書きなどの AI の機能は、14日間のお試しのあと月 ¥980（税込）で、API キーは要りません。自動では送りません。</p>
+<p>メールが「消えた」のか、「見えていない」のかを切り分けるときに、AI Mail Auto の検索が使えます。本文・件名・差出人・宛先・添付ファイル名を部分一致で探せるので、フォルダーを1つずつ開く手間が減ります。答えは AI Mail Auto が無くても成り立つように書いています。</p>
+<p>会社で何人かで使う場合は、<a href="/ai-mail-auto/business/?from=thunderbird-furui-mail-kienai">会社向けの契約</a>があります（1人 月 ¥980（税込）・2人から・請求書払いもできます）。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>Thunderbird で古いメールが勝手に消えることはありますか？</h3>
+<p>Thunderbird が、決まった期間で自動的にメールを削除することは、標準ではありません。ただし、メールサーバー側の保存期間や容量の設定、ほかの端末での削除、フォルダーごとの保存ポリシーの設定で、メールが消えることはあります。</p>
+<h3>消えたメールは復元できますか？</h3>
+<p>必ず復元できるとは言えません。ごみ箱・アーカイブ・別のフォルダー、メールサービスのウェブメール、バックアップの順に探します。バックアップが無い場合は、メールサービスの提供元に確かめます。</p>
+
+<h2 id="src">参考にした公式の情報</h2>
+<ul><li><a href="https://support.mozilla.org/kb/imap-synchronization" rel="noopener">IMAP Synchronization（Mozilla・英語）</a></li><li><a href="https://support.mozilla.org/ja/kb/profiles-where-thunderbird-stores-user-data" rel="noopener">Thunderbird のプロファイル（Mozilla）</a></li><li><a href="https://support.mozilla.org/ja/kb/thunderbird-export" rel="noopener">Thunderbird のプロファイルをエクスポートする（Mozilla）</a></li><li><a href="https://support.mozilla.org/ja/kb/archived-messages" rel="noopener">メッセージの保管（Mozilla・2025/10/22 の版）</a></li><li><a href="https://support.mozilla.org/ja/kb/compacting-folders" rel="noopener">フォルダーの最適化（Mozilla）</a></li></ul>
+
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>自分たちのアプリとウェブサービスを設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する記事"><h2 class="jr-h2">関連する記事</h2><div class="jr-rel"><a href="/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/"><small>全体の答え</small><b>Thunderbird の古いメールを整理して残す・探す方法</b></a><a href="/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/"><small>保存</small><b>Thunderbird のメールをパソコンに保存・バックアップする方法</b></a><a href="/ai-mail-auto/articles/thunderbird-archive-modosu-basho/"><small>アーカイブ</small><b>Thunderbird のアーカイブを戻す方法と、保存場所の探し方</b></a></div></nav>
+<p class="jr-back"><a href="/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/">← Thunderbird の古いメールを整理して残す・探す方法 へ</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/limitos.html">Limitos</a>
+        <a href="/bakesum.html">Bakesum</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">制作のご依頼</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

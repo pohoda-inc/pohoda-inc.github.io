@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thunderbird のメールをパソコンに保存・バックアップする方法</title>
+<meta name="description" content="Thunderbird のメールをパソコンに保存・バックアップする方法です。プロファイルの場所、エクスポートの ZIP（2GB まで）、大きいときの手動コピー、復元、メール1通を保存する方法まで、Mozilla の案内で説明します。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/">
+<link rel="alternate" hreflang="ja" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/">
+<link rel="alternate" hreflang="x-default" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Thunderbird のメールをパソコンに保存・バックアップする方法">
+<meta property="og:description" content="Thunderbird のメールをパソコンに保存・バックアップする方法です。プロファイルの場所、エクスポートの ZIP（2GB まで）、大きいときの手動コピー、復元、メール1通を保存する方法まで、Mozilla の案内で説明します。">
+<meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-25">
+<meta property="article:modified_time" content="2026-12-25">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thunderbird のメールをパソコンに保存・バックアップする方法">
+<meta name="twitter:description" content="Thunderbird のメールをパソコンに保存・バックアップする方法です。プロファイルの場所、エクスポートの ZIP（2GB まで）、大きいときの手動コピー、復元、メール1通を保存する方法まで、Mozilla の案内で説明します。">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=25">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird のメールをパソコンに保存・バックアップする方法", "description": "Thunderbird のメールをパソコンに保存・バックアップする方法です。プロファイルの場所、エクスポートの ZIP（2GB まで）、大きいときの手動コピー、復元、メール1通を保存する方法まで、Mozilla の案内で説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ja", "image": "https://pohoda.jp/assets/og/og-default.png?v=6", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://pohoda.jp/journal/"}, {"@type": "ListItem", "position": 3, "name": "メールと Thunderbird", "item": "https://pohoda.jp/journal/#mail"}, {"@type": "ListItem", "position": 4, "name": "メールを保存・バックアップ", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird のメールをまとめて保存するには？", "acceptedAnswer": {"@type": "Answer", "text": "メニューボタン（≡）の「ツール」から「エクスポート」を使うと、プロファイルを ZIP ファイルにできます。2GB までです。それより大きいときは、プロファイルのフォルダーを手でコピーします。"}}, {"@type": "Question", "name": "IMAP のメールはバックアップが要りませんか？", "acceptedAnswer": {"@type": "Answer", "text": "要ります。IMAP のメールは、メールサーバーにあります。サーバーで消したメールは、Thunderbird からも消えます。サーバー上のデータは、Mozilla の案内でも、バックアップではないとされています。"}}]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人向けサービス</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="/ai-mail-auto/">AI Mail Auto</a>
+  </div>
+</header>
+
+<main class="marketing jr aima">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/journal/">読みもの</a></li><li><a href="/journal/#mail">メールと Thunderbird</a></li><li>メールを保存・バックアップ</li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">メールと Thunderbird</span></div>
+      <h1>Thunderbird の<wbr>メールをパソコンに<wbr>保存・バックアップする方法</h1>
+      <p class="jr-lead">古いメールを、パソコンの中に残しておきたい。Thunderbird が壊れても、メールサーバーのメールが消えても、手元に残る形にしたい。Thunderbird の標準の機能でできる保存とバックアップの方法を説明します。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-25">2026年12月25日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>メールサーバーにあるだけでは、バックアップになりません。Mozilla の案内でも、サーバー上のデータも、パソコンの中のプロファイルも、それだけではバックアップではないとされています。</li><li>全部を残すなら、プロファイルのバックアップです。「エクスポート」で ZIP にできます（2GB まで）。それより大きいときは、プロファイルのフォルダーを手でコピーします。</li><li>1通ずつ残すなら、メールをファイルとして保存します。取引の記録として残したいメールは、この形が便利です。</li></ul></aside>
+<p>バックアップは、「全部」「フォルダー単位」「1通ずつ」の3つの粒度で考えると、選びやすくなります。この記事の手順は、どれもメールを消す操作ではありません。</p>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">保存の方法を選ぶ</a></li><li><a href="#s2">プロファイルとは、どこにあるか</a></li><li><a href="#s3">方法A　エクスポートで ZIP にする</a></li><li><a href="#s4">方法B　プロファイルのフォルダーを手でコピーする</a></li><li><a href="#s5">バックアップから戻す、別のパソコンへ移す</a></li><li><a href="#s6">方法C　大事なメールを1通ずつファイルに残す</a></li><li><a href="#s7">どのくらいの頻度で、どこに残すか</a></li><li><a href="#sp">AI Mail Auto について</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#src">参考にした公式の情報</a></li></ol></nav>
+<aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>アドオンでやるなら</b>残したメールを日本語の本文で探すなら、AI Mail Auto です。直近3か月のメールはお支払いなしで、3か月より前も探すなら買い切り980円（税込）です。<a href="/ai-mail-auto/?from=thunderbird-furui-mail-hozon-backup-tip">くわしく見る</a></p></aside>
+
+<h2 id="s1">保存の方法を選ぶ</h2>
+<table><thead><tr><th>方法</th><th>残るもの</th><th>向いている場合</th></tr></thead><tbody><tr><td>A. エクスポート（ZIP）</td><td>プロファイルの全部（メール・アカウント情報・アドレス帳・設定）</td><td>定期的に丸ごと残したい。プロファイルが 2GB 以下</td></tr><tr><td>B. プロファイルのフォルダーをコピー</td><td>Aと同じ</td><td>プロファイルが 2GB より大きい</td></tr><tr><td>C. メールをファイルとして保存</td><td>選んだメールだけ</td><td>取引の記録など、大事なメールだけ残す</td></tr><tr><td>D. メールサーバーに任せる（IMAP）</td><td>サーバーにあるメール</td><td>バックアップとは別。ほかの端末で見るため</td></tr></tbody></table><p>Dは、バックアップの代わりになりません。サーバーで消したメールは、Thunderbird からも消えます。大事なメールは、A〜Cのどれかで、手元にも残します。</p>
+
+<h2 id="s2">プロファイルとは、どこにあるか</h2>
+<p>Thunderbird は、メール・パスワード・設定など、使っているときのデータを、「プロファイル」という専用のフォルダーに保存します。Mozilla の案内では、プロファイルは、Thunderbird のプログラムとは別の場所にあります。そのため、アンインストールしても消えません。ただし、それはバックアップではありません。</p><p>場所の調べ方は、次のとおりです。</p><ol><li>メニューボタン（≡）から「ヘルプ」を開き、「トラブルシューティング情報」を選びます。</li><li>「アプリケーション基本情報」にある「プロファイルフォルダー」の行の、「フォルダーを開く」を押します（Mac は「Finder に表示」）。</li></ol><p>Thunderbird が開かないときは、場所を直接開きます。Windows では、キーボードの Windows キーと R を同時に押し、「ファイル名を指定して実行」に <code>%APPDATA%\Thunderbird\Profiles\</code> と入れて OK を押します。Mac では、Finder の「移動」メニューを開き、Option キーを押しながら「ライブラリ」を選びます。</p>
+
+<h2 id="s3">方法A　エクスポートで ZIP にする</h2>
+<p>Mozilla の案内では、エクスポートのツールが、アカウント情報・メール・アドレス帳・設定を含むプロファイルのバックアップを作ります。プロファイルの中身の全部が、1つの ZIP ファイルになります。</p><ol><li>メニューボタン（≡）から「ツール」を開き、「エクスポート」を選びます。</li><li>「Export」のボタンを押します。</li><li>保存先のフォルダーとファイル名を決めます。たとえば「Thunderbird_profile_backup_2026-12-14.zip」のように、日付を入れておくと、あとで分かります。</li><li>保存を押します。</li></ol><p><b>2GB の上限</b>：エクスポートのツールが対応しているバックアップは、2GB までです。プロファイルのフォルダーが 2GB より大きいときは、次の方法Bを使います。</p>
+
+<h2 id="s4">方法B　プロファイルのフォルダーを手でコピーする</h2>
+<ol><li>「プロファイルフォルダー」を開きます（手順は上の「プロファイルとは、どこにあるか」）。</li><li>Thunderbird を終了します（コピー中にメールが書き換わるのを避けるためです）。</li><li>フォルダーの中身を全部選んでコピーします。フォルダーの名前は「abc12defg.default-release」のような形です。</li><li>USB メモリーや外付けのドライブに、空のフォルダーを作ります。「Thunderbird_profile_backup_2026-12-14」のように日付を入れます。</li><li>そこへ貼り付けます。</li></ol><p>Mozilla の案内では、大きなバックアップを小さなファイルに分けたいときは、7-Zip のような、分割できる圧縮のソフトを使えます。</p><p>メールのファイルは、「Mail」「ImapMail」などのフォルダーにあります。メールが特に大きいときは、容量の整理が先かもしれません。<a href="/ai-mail-auto/articles/thunderbird-mail-yoryo-herasu/">容量を減らす整理のしかた</a>を見てください。</p>
+
+<h2 id="s5">バックアップから戻す、別のパソコンへ移す</h2>
+<p>ZIP は、Thunderbird の「設定とデータのインポート」で戻せます（メニューボタン（≡）の「ツール」から開きます。ZIP は 2GB までの案内です）。手でコピーしたフォルダーは、別のパソコンの Thunderbird のプロファイルの場所へ置いて使います。手順は、Mozilla の「Thunderbird のデータを新しいコンピューターに移動する」にあります。</p><p>戻す先に、すでに使っているプロファイルがあるときは、上書きに注意します。<b>戻す操作の前にも、いまの状態のバックアップを取ってください。</b>操作で完全に元の状態になることは、保証できません。</p>
+
+<h2 id="s6">方法C　大事なメールを1通ずつファイルに残す</h2>
+<p>取引の記録や、領収書のメールなど、大事なメールだけを残したいときは、メールをファイルとして保存します。メールを選び、「ファイル」メニューの「名前を付けて保存」から、ファイルとして保存できます（EML という形式です。ほかのメールソフトでも開けます）。メニューの名前や、複数のメールをまとめて保存する操作は、版で違います。見つからないときは、メールを右クリックして出るメニューも見ます。</p><p>紙や PDF で残したいときは、メールを印刷する機能で、PDF として保存する方法もあります。</p>
+
+<h2 id="s7">どのくらいの頻度で、どこに残すか</h2>
+<ul><li><b>頻度</b>：メールの量と、失ったときの困り方で決めます。月に1回、年末に1回、のように、思い出しやすい区切りにすると続きます。</li><li><b>保存先</b>：パソコンと別の場所に置きます。外付けのドライブ、別のパソコンなど。同じパソコンの中のフォルダーだけだと、パソコンが壊れたときに、一緒に失われます。</li><li><b>クラウドの同期フォルダー</b>：Mozilla の案内では、クラウドのストレージの上で、プロファイルを実際に動かすのは、バックアップではないとされています。バックアップの ZIP を置く、という使い方なら、保存先として使えます。</li><li><b>確認</b>：1回、別の場所に ZIP を開いて、メールが入っているかを見ておくと安心です。</li></ul>
+
+<h2 id="sp">AI Mail Auto について</h2>
+<p>この記事は <a href="/ai-mail-auto/?from=thunderbird-furui-mail-hozon-backup">AI Mail Auto</a> の開発元 Pohoda が書いています。AI Mail Auto は、Thunderbird に入れて使うアドオンです。日本語のメールを、本文・件名・差出人・宛先・添付ファイル名まで部分一致で探せる検索があり、直近3か月のメールは無料で探せます。3か月より前のメールも探すには、買い切り ¥980（税込）です。返信の下書きなどの AI の機能は、14日間のお試しのあと月 ¥980（税込）で、API キーは要りません。自動では送りません。</p>
+<p>メールを手元に残したあと、必要なときに探せることも大切です。AI Mail Auto の検索は、手元の Thunderbird のメールを、日本語の本文まで部分一致で探します。索引は、パソコンの中の Thunderbird のプロファイルにあります。答えは AI Mail Auto が無くても成り立つように書いています。</p>
+<p>会社で何人かで使う場合は、<a href="/ai-mail-auto/business/?from=thunderbird-furui-mail-hozon-backup">会社向けの契約</a>があります（1人 月 ¥980（税込）・2人から・請求書払いもできます）。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>Thunderbird のメールをまとめて保存するには？</h3>
+<p>メニューボタン（≡）の「ツール」から「エクスポート」を使うと、プロファイルを ZIP ファイルにできます。2GB までです。それより大きいときは、プロファイルのフォルダーを手でコピーします。</p>
+<h3>IMAP のメールはバックアップが要りませんか？</h3>
+<p>要ります。IMAP のメールは、メールサーバーにあります。サーバーで消したメールは、Thunderbird からも消えます。サーバー上のデータは、Mozilla の案内でも、バックアップではないとされています。</p>
+
+<h2 id="src">参考にした公式の情報</h2>
+<ul><li><a href="https://support.mozilla.org/ja/kb/thunderbird-export" rel="noopener">Thunderbird のプロファイルをエクスポートする（Mozilla）</a></li><li><a href="https://support.mozilla.org/ja/kb/profiles-where-thunderbird-stores-user-data" rel="noopener">Thunderbird のプロファイル（Mozilla）</a></li><li><a href="https://support.mozilla.org/ja/kb/thunderbird-import" rel="noopener">設定とデータを Thunderbird にインポートする（Mozilla）</a></li><li><a href="https://support.mozilla.org/ja/kb/moving-thunderbird-data-to-a-new-computer" rel="noopener">Thunderbird のデータを新しいコンピューターに移動する（Mozilla）</a></li><li><a href="https://support.mozilla.org/kb/imap-synchronization" rel="noopener">IMAP Synchronization（Mozilla・英語）</a></li></ul>
+
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>自分たちのアプリとウェブサービスを設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する記事"><h2 class="jr-h2">関連する記事</h2><div class="jr-rel"><a href="/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/"><small>全体の答え</small><b>Thunderbird の古いメールを整理して残す・探す方法</b></a><a href="/ai-mail-auto/articles/thunderbird-furui-mail-kienai/"><small>表示されない</small><b>Thunderbird の古いメールが表示されない・消えたときの確認</b></a><a href="/ai-mail-auto/articles/thunderbird-mail-yoryo-herasu/"><small>容量</small><b>Thunderbird の容量を減らす整理のしかた</b></a></div></nav>
+<p class="jr-back"><a href="/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/">← Thunderbird の古いメールを整理して残す・探す方法 へ</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/limitos.html">Limitos</a>
+        <a href="/bakesum.html">Bakesum</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">制作のご依頼</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

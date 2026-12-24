@@ -108,6 +108,9 @@
   - 解説：[Thunderbird で定型文・テンプレートを使う方法 2026](https://pohoda.jp/ai-mail-auto/articles/thunderbird-teikeibun/)
   - 解説：[Thunderbird のテンプレートの作り方と呼び出し方](https://pohoda.jp/ai-mail-auto/articles/thunderbird-template-tsukurikata/)
   - 解説：[Thunderbird の返信に定型文・テンプレートを使う方法](https://pohoda.jp/ai-mail-auto/articles/thunderbird-henshin-teikeibun/)
+  - 解説：[Thunderbird の古いメールを整理して残す・探す方法](https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/)
+  - 解説：[Thunderbird のアーカイブとは？使い方と年・月の分け方](https://pohoda.jp/ai-mail-auto/articles/thunderbird-archive-tsukaikata/)
+  - 解説：[Thunderbird の古いメールが表示されない・消えたときの確認](https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-kienai/)
   - 合う人：Thunderbird で日本語の本文が検索できない人。POP のメールを使っている人。返信を書くのに時間がかかる人。API キーを自分で用意したくない人。宛名・会社名・社内と社外の取り違えを送る前に止めたい人。
   - 合わない人：メールの自動送信をしたい人（AI は下書きまでで、送るのは本人）。iPhone で使いたい人（アドオンは PC の Thunderbird 専用）。Thunderbird 127 以前の人（128 以降が対象）。無料の AI がよい人（無料のオープンソースで、自分の ChatGPT アカウントか API キーを使う [ThunderAI](https://addons.thunderbird.net/ja/thunderbird/addon/thunderai/) が向く。Thunderbird 140 以降）。
   - 合わない人（データ）：メールの一部を外部の AI に送れない人。AI の機能を使うと、メール本文の先頭・件名・差出人・宛先を米国の Anthropic（Claude API）へ送ります。検索だけなら、索引は PC の中にだけ作り、外へ送りません。

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thunderbird の古いメールを整理して残す・探す方法</title>
+<meta name="description" content="Thunderbird の古いメールを、消さずに整理して残し、あとで探すための方法をまとめました。アーカイブ・保存とバックアップ・検索フォルダ・容量の整理を比べ、悩み別の記事へ案内します。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/">
+<link rel="alternate" hreflang="ja" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/">
+<link rel="alternate" hreflang="x-default" href="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Thunderbird の古いメールを整理して残す・探す方法">
+<meta property="og:description" content="Thunderbird の古いメールを、消さずに整理して残し、あとで探すための方法をまとめました。アーカイブ・保存とバックアップ・検索フォルダ・容量の整理を比べ、悩み別の記事へ案内します。">
+<meta property="og:url" content="https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-25">
+<meta property="article:modified_time" content="2026-12-25">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thunderbird の古いメールを整理して残す・探す方法">
+<meta name="twitter:description" content="Thunderbird の古いメールを、消さずに整理して残し、あとで探すための方法をまとめました。アーカイブ・保存とバックアップ・検索フォルダ・容量の整理を比べ、悩み別の記事へ案内します。">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-default.png?v=6">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=25">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird の古いメールを整理して残す・探す方法", "description": "Thunderbird の古いメールを、消さずに整理して残し、あとで探すための方法をまとめました。アーカイブ・保存とバックアップ・検索フォルダ・容量の整理を比べ、悩み別の記事へ案内します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ja", "image": "https://pohoda.jp/assets/og/og-default.png?v=6", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://pohoda.jp/journal/"}, {"@type": "ListItem", "position": 3, "name": "メールと Thunderbird", "item": "https://pohoda.jp/journal/#mail"}, {"@type": "ListItem", "position": 4, "name": "古いメールを整理して残す・探す", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-furui-mail-seiri-nokosu/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird の古いメールを消さずに整理するには？", "acceptedAnswer": {"@type": "Answer", "text": "アーカイブを使います。メールを選んでアーカイブのボタンか A キーを押すと、専用のフォルダーへ移ります。削除ではないので、あとで見返せます。"}}, {"@type": "Question", "name": "古いメールが見つからないとき、最初に何をしますか？", "acceptedAnswer": {"@type": "Answer", "text": "プロファイルのバックアップを取ります。そのうえで、一覧の絞り込み・アーカイブやごみ箱への移動を確かめ、「メッセージを検索」でメールがあるかを探します。"}}]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人向けサービス</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="/ai-mail-auto/">AI Mail Auto</a>
+  </div>
+</header>
+
+<main class="marketing jr aima">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/journal/">読みもの</a></li><li><a href="/journal/#mail">メールと Thunderbird</a></li><li>古いメールを整理して残す・探す</li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">メールと Thunderbird</span></div>
+      <h1>Thunderbird の<wbr>古いメールを<wbr>整理して残す・探す方法</h1>
+      <p class="jr-lead">受信トレイが古いメールで重い。消したくないけれど、探すときに出てこない。Thunderbird で古いメールを扱う方法は、アーカイブ・保存・検索・容量の整理の4つに分けられます。全部を並べて比べ、悩み別の記事へ案内します。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-25">2026年12月25日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>古いメールは、「受信トレイから片づける（アーカイブ）」「手元に残す（バックアップ）」「あとで見つける（検索）」「容量を減らす（最適化）」の4つに分けて考えると整理できます。</li><li>消えた・見えない、と感じたときは、操作の前にプロファイルのバックアップを取ります。メールの復元は保証できません。</li><li>日本語のメールを本文で探すとき、Thunderbird の標準の検索で出ないことがあります。その場合の選択肢も書きます。</li></ul></aside>
+<p>メールの整理は、「消さずに残す」と「必要なときに見つける」の両方を満たすと、続けやすくなります。順番に説明します。</p>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">古いメールの悩みを4つに分ける</a></li><li><a href="#s2">最初に　バックアップ</a></li><li><a href="#s3">片づける　アーカイブ</a></li><li><a href="#s4">残す　保存とバックアップ</a></li><li><a href="#s5">見つける　検索の種類と使い分け</a></li><li><a href="#s6">減らす　容量の整理</a></li><li><a href="#s7">日本語のメールを探すときの注意</a></li><li><a href="#s8">古いメールの扱い方の目安</a></li><li><a href="#sp">AI Mail Auto について</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#src">参考にした公式の情報</a></li></ol></nav>
+<aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>アドオンでやるなら</b>AI Mail Auto なら、日本語のメールを本文まで部分一致で探せます。直近3か月のメールはお支払いなしで、3か月より前も探すなら買い切り980円（税込）です。<a href="/ai-mail-auto/?from=thunderbird-furui-mail-seiri-nokosu-tip">くわしく見る</a></p></aside>
+
+<h2 id="s1">古いメールの悩みを4つに分ける</h2>
+<table><thead><tr><th>悩み</th><th>やること</th><th>詳しい記事</th></tr></thead><tbody><tr><td>受信トレイが古いメールで埋まっている</td><td>アーカイブへ移す</td><td><a href="/ai-mail-auto/articles/thunderbird-archive-tsukaikata/">アーカイブの使い方</a></td></tr><tr><td>アーカイブしたメールが見当たらない・戻したい</td><td>保存先の確認・移動</td><td><a href="/ai-mail-auto/articles/thunderbird-archive-modosu-basho/">アーカイブを戻す・場所</a></td></tr><tr><td>古いメールが表示されない・消えた</td><td>絞り込み・同期・置き場所の確認</td><td><a href="/ai-mail-auto/articles/thunderbird-furui-mail-kienai/">表示されない・消えた</a></td></tr><tr><td>手元に残したい・壊れても困らない</td><td>エクスポート・コピー</td><td><a href="/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/">保存・バックアップ</a></td></tr><tr><td>同じ条件で何度も探す</td><td>検索フォルダ</td><td><a href="/ai-mail-auto/articles/thunderbird-kensaku-folder/">検索フォルダ</a></td></tr><tr><td>検索が遅い・固まる</td><td>索引・フォルダーの大きさの見直し</td><td><a href="/ai-mail-auto/articles/thunderbird-kensaku-omoi-katamaru/">検索が遅い・固まる</a></td></tr><tr><td>容量が足りない</td><td>最適化・保存期間・添付の整理</td><td><a href="/ai-mail-auto/articles/thunderbird-mail-yoryo-herasu/">容量を減らす</a></td></tr></tbody></table>
+
+<h2 id="s2">最初に　バックアップ</h2>
+<p><b>先に、プロファイルのバックアップを取ってください。</b>この記事の操作は、メールのファイルを動かしたり、作り直したりするものを含みます。Mozilla の案内でも、メールサーバー上のデータやパソコンの中のプロファイルは、それだけではバックアップになりません。取り方は、<a href="/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/">古いメールをパソコンに保存・バックアップする方法</a>にまとめています。操作で元に戻せることは、保証できません。</p><p>メールサーバー上にあるだけでは、バックアップになりません。Mozilla の案内でも、サーバー上のデータ、パソコンの中のプロファイル、クラウドの上で動かしているプロファイルは、バックアップではないとされています。エクスポートで ZIP にする方法は 2GB までで、それより大きいときは、フォルダーを手でコピーします。</p>
+
+<h2 id="s3">片づける　アーカイブ</h2>
+<p>アーカイブは、メールを削除せず、専用のフォルダーへ移す機能です。メールを選んで、ツールバーの「アーカイブ」ボタンか、A キーで使います。Mozilla の案内では、手動のみで、自動ではできません。年ごと・月ごとにサブフォルダーを分ける設定があります。保存先は、アカウントの中か、パソコンの中のローカルフォルダーかを選べます。</p><p>目安として、対応の終わったメールを、月に1回まとめてアーカイブすると、受信トレイが軽くなります。年末に年ごとに分ける、という使い方もあります。詳しくは<a href="/ai-mail-auto/articles/thunderbird-archive-tsukaikata/">Thunderbird のアーカイブとは？使い方と年・月の分け方</a>に、戻し方と場所は<a href="/ai-mail-auto/articles/thunderbird-archive-modosu-basho/">アーカイブを戻す方法と、保存場所の探し方</a>にあります。</p>
+
+<h2 id="s4">残す　保存とバックアップ</h2>
+<p>古いメールを、パソコンの中に確実に残すには、プロファイルのバックアップです。メニューボタン（≡）の「ツール」の「エクスポート」で、ZIP にできます（2GB まで）。大きいときは、プロファイルのフォルダーを手でコピーします。取引の記録など、大事なメールだけなら、メールをファイルとして保存する方法もあります。手順は<a href="/ai-mail-auto/articles/thunderbird-furui-mail-hozon-backup/">Thunderbird のメールをパソコンに保存・バックアップする方法</a>にあります。</p>
+
+<h2 id="s5">見つける　検索の種類と使い分け</h2>
+<table><thead><tr><th>方法</th><th>特徴</th><th>向いている場合</th></tr></thead><tbody><tr><td>全体の検索（画面上部の検索ボックス）</td><td>全アカウントを、索引で探す。速い。結果は新しいタブ</td><td>どのフォルダーか分からないとき</td></tr><tr><td>クイックフィルター</td><td>いま開いているフォルダーだけ。差出人・件名・本文などで絞る</td><td>フォルダーが決まっているとき</td></tr><tr><td>メッセージを検索</td><td>フォルダーと条件を細かく指定。索引に頼らない</td><td>確実に探したいとき</td></tr><tr><td>検索フォルダ</td><td>条件に合うメールを自動で集める</td><td>同じ条件で何度も探すとき</td></tr></tbody></table><p>Mozilla の案内では、全体の検索は「Gloda」という索引のしくみです。件名・本文・差出人・宛先のアドレスなどが対象で、大文字小文字は区別しません。メールが手元に保存されていない IMAP は、本文が検索の対象になりません（Mozilla の案内）。</p><figure class="article-fig">
+      <img src="/assets/ai-mail-auto/fig-search.jpg" alt="「12月」で検索すると、件名に無くても本文に「12月」があるメールが、該当箇所に印がついて並ぶ" width="1200" height="1040" loading="lazy">
+      <figcaption>AI Mail Auto の検索の画面（名前と会社は架空）。本文の語でも探せる。</figcaption>
+    </figure><p>検索で出ないときは<a href="/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/">Thunderbird で検索がヒットしない・遅いときの直し方</a>、遅い・固まるときは<a href="/ai-mail-auto/articles/thunderbird-kensaku-omoi-katamaru/">検索が遅い・固まるときの直し方</a>、条件を保存したいときは<a href="/ai-mail-auto/articles/thunderbird-kensaku-folder/">検索フォルダの作り方</a>を見てください。</p>
+
+<h2 id="s6">減らす　容量の整理</h2>
+<p>メールを削除しても、フォルダーのファイルはすぐには小さくなりません。「最適化」で、削除したメールのすき間を詰めます。メールを削除する操作ではありません。IMAP は、手元に保存する期間を決められます。メールサーバーの容量がいっぱいのときは、古いメールをパソコンのローカルフォルダーへアーカイブする方法があります。<a href="/ai-mail-auto/articles/thunderbird-mail-yoryo-herasu/">詳しくはこちら。</a></p>
+
+<h2 id="s7">日本語のメールを探すときの注意</h2>
+<p>日本語のメールは、語の間に空白がないため、探したい語が引っかからないことがあります。検索の対象に「本文」が入っているか、メールが手元にあるか、索引が壊れていないかを順に確かめます。それでも足りないときは、アドオンという選択があります。次の節に、AI Mail Auto の位置づけを書きます。</p>
+
+<h2 id="s8">古いメールの扱い方の目安</h2>
+<ul><li>対応が終わったメール：アーカイブ（年ごと・月ごと）。</li><li>取引の記録・領収書：アーカイブに加え、バックアップにも残す。</li><li>二度と見ないメール：ごみ箱へ。空にすると戻せません。</li><li>容量が足りない：最適化 → IMAP の保存期間 → ローカルへアーカイブ、の順。</li></ul><p>これらは、Mozilla の案内を元にした、整理の考え方です。仕事のメールは、会社の保存のルールがあれば、そちらを優先します。</p>
+
+<h2 id="sp">AI Mail Auto について</h2>
+<p>この記事は <a href="/ai-mail-auto/?from=thunderbird-furui-mail-seiri-nokosu">AI Mail Auto</a> の開発元 Pohoda が書いています。AI Mail Auto は、Thunderbird に入れて使うアドオンです。日本語のメールを、本文・件名・差出人・宛先・添付ファイル名まで部分一致で探せる検索があり、直近3か月のメールは無料で探せます。3か月より前のメールも探すには、買い切り ¥980（税込）です。返信の下書きなどの AI の機能は、14日間のお試しのあと月 ¥980（税込）で、API キーは要りません。自動では送りません。</p>
+<p>古いメールが増えるほど、フォルダーで探すより、言葉で探したくなります。AI Mail Auto の検索は、日本語のメールの本文・件名・差出人・宛先・添付ファイル名を、部分一致で探せます。索引は、パソコンの中だけに作ります。答えは AI Mail Auto が無くても成り立つように書いています。</p>
+<p>会社で何人かで使う場合は、<a href="/ai-mail-auto/business/?from=thunderbird-furui-mail-seiri-nokosu">会社向けの契約</a>があります（1人 月 ¥980（税込）・2人から・請求書払いもできます）。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>Thunderbird の古いメールを消さずに整理するには？</h3>
+<p>アーカイブを使います。メールを選んでアーカイブのボタンか A キーを押すと、専用のフォルダーへ移ります。削除ではないので、あとで見返せます。</p>
+<h3>古いメールが見つからないとき、最初に何をしますか？</h3>
+<p>プロファイルのバックアップを取ります。そのうえで、一覧の絞り込み・アーカイブやごみ箱への移動を確かめ、「メッセージを検索」でメールがあるかを探します。</p>
+
+<h2 id="src">参考にした公式の情報</h2>
+<ul><li><a href="https://support.mozilla.org/ja/kb/archived-messages" rel="noopener">メッセージの保管（Mozilla・2025/10/22 の版）</a></li><li><a href="https://support.mozilla.org/ja/kb/profiles-where-thunderbird-stores-user-data" rel="noopener">Thunderbird のプロファイル（Mozilla）</a></li><li><a href="https://support.mozilla.org/ja/kb/thunderbird-export" rel="noopener">Thunderbird のプロファイルをエクスポートする（Mozilla）</a></li><li><a href="https://support.mozilla.org/ja/kb/compacting-folders" rel="noopener">フォルダーの最適化（Mozilla）</a></li><li><a href="https://support.mozilla.org/ja/kb/rebuilding-global-database" rel="noopener">グローバル検索データベースの再構築（Mozilla）</a></li><li><a href="https://support.mozilla.org/ja/kb/global-search" rel="noopener">グローバル検索（Mozilla）</a></li><li><a href="https://support.mozilla.org/kb/imap-synchronization" rel="noopener">IMAP Synchronization（Mozilla・英語）</a></li><li><a href="https://support.mozilla.org/ja/kb/using-saved-searches" rel="noopener">検索フォルダの使い方（Mozilla・古い翻訳）</a></li></ul>
+
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>自分たちのアプリとウェブサービスを設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する記事"><h2 class="jr-h2">関連する記事</h2><div class="jr-rel"><a href="/ai-mail-auto/articles/thunderbird-archive-tsukaikata/"><small>アーカイブ</small><b>Thunderbird のアーカイブとは？使い方と年・月の分け方</b></a><a href="/ai-mail-auto/articles/thunderbird-furui-mail-kienai/"><small>表示されない</small><b>Thunderbird の古いメールが表示されない・消えたときの確認</b></a><a href="/ai-mail-auto/articles/thunderbird-mail-yoryo-herasu/"><small>容量</small><b>Thunderbird の容量を減らす整理のしかた</b></a></div></nav>
+<p class="jr-back"><a href="/journal/#mail">← 読みもの一覧へ</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/limitos.html">Limitos</a>
+        <a href="/bakesum.html">Bakesum</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">制作のご依頼</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
