@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6784926716">
+<title>筋トレの記録をスプレッドシートでつける｜テンプレート（xlsx）つき</title>
+<meta name="description" content="筋トレの記録用の表（xlsx）を配っています。ExcelでもGoogleスプレッドシートでも開け、重量と回数から推定1RMが出ます。種目別の最高値とグラフ、列の式の意味、スマホで入力する不便も書きました。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/journal/kintore-kiroku-spreadsheet.html">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="筋トレの記録をスプレッドシートでつける｜テンプレート（xlsx）つき">
+<meta property="og:description" content="筋トレの記録用の表（xlsx）を配っています。ExcelでもGoogleスプレッドシートでも開け、重量と回数から推定1RMが出ます。種目別の最高値とグラフ、列の式の意味、スマホで入力する不便も書きました。">
+<meta property="og:url" content="https://pohoda.jp/journal/kintore-kiroku-spreadsheet.html">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-katachi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta property="article:author" content="https://pohoda.jp/operator.html">
+<meta property="article:section" content="体づくり・筋トレ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="筋トレの記録をスプレッドシートでつける｜テンプレート（xlsx）つき">
+<meta name="twitter:description" content="筋トレの記録用の表（xlsx）を配っています。ExcelでもGoogleスプレッドシートでも開け、重量と回数から推定1RMが出ます。種目別の最高値とグラフ、列の式の意味、スマホで入力する不便も書きました。">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-katachi.png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=23">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"筋トレの記録をスプレッドシートでつける｜テンプレート（xlsx）つき","description":"筋トレの記録用の表（xlsx）を配っています。ExcelでもGoogleスプレッドシートでも開け、重量と回数から推定1RMが出ます。種目別の最高値とグラフ、列の式の意味、スマホで入力する不便も書きました。","image":["https://pohoda.jp/assets/og/og-katachi.png"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"ja","articleSection":"体づくり・筋トレ","author":{"@type":"Person","name":"杉本 啓輔","url":"https://pohoda.jp/operator.html"},"publisher":{"@type":"Organization","name":"Pohoda","url":"https://pohoda.jp/","logo":{"@type":"ImageObject","url":"https://pohoda.jp/apple-touch-icon.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pohoda.jp/journal/kintore-kiroku-spreadsheet.html"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://pohoda.jp/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://pohoda.jp/journal/"},{"@type":"ListItem","position":3,"name":"体づくり・筋トレ","item":"https://pohoda.jp/journal/#karada"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"筋トレの記録は、Excelとスプレッドシートのどちらでつけるのがよいですか？","acceptedAnswer":{"@type":"Answer","text":"どちらでも同じ表が使えます。パソコンで見返すことが多いならExcel、スマホとパソコンの両方から入れたいならGoogleスプレッドシートが向いています。この表のxlsxは、どちらでも開けます。"}},{"@type":"Question","name":"推定1RMの列は、どんな式で計算していますか？","acceptedAnswer":{"@type":"Answer","text":"「重量×回数÷30＋重量」です。60kgを8回なら76kgです。回数が1回のときは、挙げた重さをそのまま入れています。式の違いと、どのくらいずれるかは、ベンチプレスの換算表の記事にまとめています。"}},{"@type":"Question","name":"Googleスプレッドシートに取り込んでも、式は動きますか？","acceptedAnswer":{"@type":"Answer","text":"推定1RMの列も、種目別の最高値（MAXIFS）も、Googleスプレッドシートの関数として用意されているものだけで作っています。取り込んだあとは、数字が合っているかを自分の記録で一度確かめてください。"}},{"@type":"Question","name":"スマホでも、この表に記録できますか？","acceptedAnswer":{"@type":"Answer","text":"開いて入力はできますが、セルが小さく、ジムで表を開くまでに手間がかかります。毎回の記録はスマホ向けのアプリに任せ、表は見返しや分析に使う分け方もあります。"}}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人向けサービス</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="https://apps.apple.com/jp/developer/keisuke-sugimoto/id6776073638">App Store で見る</a>
+  </div>
+</header>
+
+<main class="marketing jr">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/journal/">読みもの</a></li><li><a href="/journal/#karada">体づくり・筋トレ</a></li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/katachi.html"><img src="/assets/katachi-icon.png" alt="" width="22" height="22">KATACHI</a><span class="jr-theme">体づくり・筋トレ</span><span class="jr-theme is-sheet">xlsxつき</span></div>
+      <h1>筋トレの記録を<wbr>スプレッドシートでつける<wbr>｜テンプレート<wbr>（xlsx）つき</h1>
+      <p class="jr-lead">ExcelでもGoogleスプレッドシートでも開ける、筋トレの記録用の表です。重量と回数を入れると推定1RMが出て、種目ごとの最高値と折れ線グラフも見られます。列の意味と式、取り込み方、スマホで入力するときの不便も書きました。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-26">2026年12月26日</time></dd></div><div><dt>読む目安</dt><dd>約5分</dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><p class="jr-answer"><strong>筋トレの記録は、スプレッドシートでどうつける？</strong><br>1行に「日付・種目・重量・回数」を書き、推定1RMは「重量×回数÷30＋重量」の式で自動で出します。この記事のxlsxは、その列と、種目別の最高値、グラフを用意してあります。</p><ul><li>1回のセットを1行にすると、あとで種目ごとに集計しやすい。</li><li>ExcelでもGoogleスプレッドシートでも、同じ表が使える。</li><li>スマホでの入力は小さなセルが不便。毎回の記録と見返しで、道具を分ける手もある。</li></ul></aside>
+<p>表のダウンロードはこちらです：<a class="btn btn-primary" href="/assets/kintore-kiroku-spreadsheet.xlsx" download>筋トレ記録表（xlsx）をダウンロード</a></p>
+<p>毎回の重量と回数を表に打ち込むのが続かないなら、<a href="/go/6784926716?at=top&amp;from=kintore-kiroku-spreadsheet" rel="nofollow">KATACHI</a>（iPhone 用アプリ）は、種目ごとに重量と回数を記録すると推定1RMの推移をグラフにします。</p>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#contents">xlsxに入っているもの</a></li><li><a href="#columns">列の意味と、推定1RMの式</a></li><li><a href="#open">Excelで開く／Googleスプレッドシートに取り込む</a></li><li><a href="#howto">つけ方：1セット1行、限界まで挙げたセットを残す</a></li><li><a href="#byitem">種目別の最高値とグラフ</a></li><li><a href="#phone">スマホで入力するときの不便</a></li><li><a href="#paper">紙のほうが合うとき</a></li><li><a href="#source">参考にした公式の情報</a></li></ol></nav>
+
+<h2 id="contents">xlsxに入っているもの</h2>
+<p>ダウンロードしたxlsxには、2つのシートがあります。</p>
+<table class="stack">
+<tr><th>シート「記録」</th><td>1行に1回のセットを書く表です。日付・種目・重量・回数・セット・推定1RM・メモの7列で、推定1RMの列には、300行分の式を入れてあります。最初の11行は、見本の架空の記録です（上書きして使ってください）。</td></tr>
+<tr><th>シート「種目別」</th><td>A列に種目名を書くと、その種目の最高の推定1RMが出ます。ベンチプレス・スクワット・デッドリフトの3種目を入れてあり、10種目まで書けます。右にある折れ線グラフは、見本のベンチプレス8回分の推定1RMの推移です。</td></tr>
+</table>
+<p>種目の欄は、ベンチプレス・スクワット・デッドリフトを選べますが、ほかの種目名も自由に書けます。種目の名前は、毎回同じ書き方にそろえてください（「ベンチ」と「ベンチプレス」を混ぜると、別の種目として数えられます）。</p>
+
+<h2 id="columns">列の意味と、推定1RMの式</h2>
+<table class="stack">
+<tr><th>日付</th><td>トレーニングした日です。「2026/12/15」のように書くと、グラフの横軸に使えます。</td></tr>
+<tr><th>種目</th><td>ベンチプレスなど。種目別の集計は、この名前が一致した行だけを数えます。</td></tr>
+<tr><th>重量（kg）</th><td>バーの重さを含む合計です。扱いはベンチプレスの換算表と同じです。</td></tr>
+<tr><th>回数</th><td>限界まで挙げた回数です。</td></tr>
+<tr><th>セット</th><td>同じ重量・回数を何セットやったかのメモです。推定1RMの計算には使いません。</td></tr>
+<tr><th>推定1RM（kg）</th><td>1回だけ挙げられる重さの目安です。式は <code>重量×回数÷30＋重量</code>（セルの式は <code>=ROUND(C2*D2/30+C2,1)</code> の形）で、回数が1回のときは、挙げた重さをそのまま入れます。重量か回数が空の行は、空欄になります。</td></tr>
+<tr><th>メモ</th><td>調子や、フォームで気づいたことなど。</td></tr>
+</table>
+<p>÷30の式と、÷40の式の違い、どのくらいずれるかは、<a href="/journal/bench-press-kansan-hyo.html">ベンチプレス換算表</a>にまとめています。この表で÷30を使ったのは、KATACHI が推定1RMに使っている式と同じにして、あとでアプリに移っても数字が変わらないようにするためです。10回を超えるセットは式の精度が落ちるので、推定1RMの列は、10回以下のセットで見てください。</p>
+
+<h2 id="open">Excelで開く／Googleスプレッドシートに取り込む</h2>
+<h3>Excelで開く</h3>
+<p>ダウンロードしたxlsxをダブルクリックして開くだけです。「種目別」の最高値には MAXIFS 関数を使っています。マイクロソフトのページでは、MAXIFS は Office 2019 か Microsoft 365 のサブスクリプションで使える関数とされています。それより古い Excel では、「種目別」の最高値が出ないことがあります（「記録」シートの推定1RMは、古い版でも計算できます）。</p>
+<h3>Googleスプレッドシートに取り込む</h3>
+<p>Google のヘルプでは、パソコンで Google スプレッドシートを開き、上部の［ファイル］→［インポート］でxlsxを選ぶ手順が案内されています。読み込みのオプションには「新しいスプレッドシートを作成する」などがあります。取り込んだあとの流れは、次のとおりです。</p>
+<ol>
+<li>この記事のxlsxをパソコンにダウンロードする。</li>
+<li>Google スプレッドシートで、［ファイル］→［インポート］から、xlsxを選ぶ。</li>
+<li>読み込みのオプションで、新しいスプレッドシートを作成する形を選ぶ。</li>
+<li>取り込めたら、「記録」シートの見本の数字（60kg×8回→76）が合っているかを確かめる。</li>
+</ol>
+<p>MAXIFS は Google スプレッドシートにも同じ名前の関数があり（Google の関数一覧に載っています）、式は書き換えずに使える想定です。ただ、グラフは取り込みで見た目が変わることがあります。崩れたときは、「種目別」シートのグラフを、新しく作り直してください。</p>
+
+<h2 id="howto">つけ方：1セット1行、限界まで挙げたセットを残す</h2>
+<ul>
+<li><strong>1行に1回のセットを書く。</strong>60kgを8回・8回・7回やったなら、3行書いてもかまいませんし、いちばん数字が大きいセットだけでも構いません。何セットか書いたときの扱いは、ベンチプレスの換算表と同じです。推定1RMを見るのは、数字がいちばん大きくなる1セットです。</li>
+<li><strong>限界まで挙げたセットに、印をつける。</strong>あと2回できる余裕を残したセットは、推定1RMが実力より低く出ます。メモの列に「余裕あり」と書いておくと、グラフが下がったときに見分けられます。</li>
+<li><strong>種目の名前をそろえる。</strong>集計は名前の一致で数えるので、同じ書き方にします。</li>
+<li><strong>同じ式で比べる。</strong>列の式を途中で変えると、力が変わっていなくても数字だけ動きます。</li>
+</ul>
+<p>重量を何kgずつ上げるかは、<a href="/journal/kintore-juuryou-agehaba.html">筋トレの重量を上げる幅</a>で整理しています。</p>
+
+<h2 id="byitem">種目別の最高値とグラフ</h2>
+<p>「種目別」シートの B 列は、<code>=IF(COUNTIF(記録!$B$2:$B$301,A2)=0,"",MAXIFS(記録!$F$2:$F$301,記録!$B$2:$B$301,A2))</code> の形です。種目名が一致する行の推定1RMのうち、最大のものを返します。まだ記録のない種目は空欄になります。</p>
+<p>折れ線グラフは、「記録」シートの日付（A2〜A9）と推定1RM（F2〜F9）を指定した、見本の8行分です。自分の記録で作り直すには、次のようにします。</p>
+<ol>
+<li>種目ごとに記録を続けて並べておく（ベンチプレスの行、そのあとにスクワットの行、のように）。</li>
+<li>グラフを選び、データの範囲を、そのベンチプレスの行に合わせる。範囲の変え方は、Excel・Googleスプレッドシートそれぞれの画面の案内に従ってください。</li>
+</ol>
+<p>種目ごとに別のグラフを作るか、種目を並べ替えて範囲を選び直すことになります。ここは、表で続ける作業のうち、手間のかかる所です。</p>
+<p>種目が増えるたびにグラフの範囲を直すのが面倒なら、<a href="/go/6784926716?at=mid&amp;from=kintore-kiroku-spreadsheet" rel="nofollow">KATACHI</a>は、記録した種目ごとの推定1RMの推移を、あとから種目を選んで見られます。</p>
+<figure class="article-fig"><img src="/assets/screens/katachi-v2-record.jpg" alt="KATACHI の記録画面" width="880" height="1912" loading="lazy"><figcaption>種目を選ぶと、前回の記録が出ます。</figcaption></figure>
+
+<h2 id="phone">スマホで入力するときの不便</h2>
+<p>スプレッドシートはスマホでも開けますが、筋トレの記録に使うと、次の不便があります。</p>
+<ul>
+<li><strong>セルが小さい。</strong>1行に7列あり、手袋や汗で濡れた手で、狙ったセルを押しにくくなります。</li>
+<li><strong>開くまでが長い。</strong>ジムでスマホを出し、アプリを開き、ファイルを探し、その日の入力行まで動かす。この手順が、セットの合間に入ります。</li>
+<li><strong>前回の数字が見えない。</strong>今日どの重さで何回狙うかは、前の行まで戻って探すことになります。</li>
+</ul>
+<p>一方で、表には強みもあります。数字を自由に並べ替えたり、独自の列を足したり、ほかの人と共有したりできます。ジムではスマホ向けのアプリで記録して、見返しや分析はスプレッドシートで、という分け方もあります。</p>
+
+<h2 id="paper">紙のほうが合うとき</h2>
+<p>ジムにスマホを持ち込みたくない、書くほうが覚えやすい、という人には、紙の記録表が合います。A4に印刷できる表は、<a href="/journal/kintore-kirokuhyo-template.html">筋トレの記録表（印刷用）</a>にあります。</p>
+
+<h2 id="source">参考にした公式の情報</h2>
+<ul>
+<li><a href="https://support.google.com/docs/answer/40608?hl=ja" rel="noopener">Google ドキュメント エディタ ヘルプ「データセットとスプレッドシートを読み込む」</a>（［ファイル］→［インポート］の手順と、xlsxを読み込めること。2026年12月15日に確認）</li>
+<li><a href="https://support.google.com/docs/table/25273?hl=ja" rel="noopener">Google ドキュメント エディタ ヘルプ「Google スプレッドシートの関数リスト」</a>（MAXIFS の構文。2026年12月15日に確認）</li>
+<li><a href="https://support.microsoft.com/ja-jp/office/maxifs-関数-dfd611e6-da2c-488a-919b-9b6376b28883" rel="noopener">Microsoft サポート「MAXIFS 関数」</a>（Office 2019 または Microsoft 365 のサブスクリプションで使えること。2026年12月15日に確認）</li>
+</ul>
+<p class="jr-note">表は Pohoda が作ったもので、見本の記録は架空の数字です。自由に使い、書き換えてください。</p>
+
+<h2 id="app" style="margin-top:2rem">KATACHI について</h2>
+<p>この記事は KATACHI の開発元 Pohoda が書いています。KATACHI は、筋トレ・体重・体型写真を記録する iPhone アプリです。種目ごとに重量と回数を記録すると推定1RMの推移がグラフになり、種目を選ぶと前回の記録も出ます。トレーニングの記録は無料で使え、無料で追加できる種目は5つ、見返せるのは直近30日分です。種目の無制限の追加と全期間の見返しは、Pro（年額 ¥2,400 または買い切り ¥4,800）で使えます。詳しくは<a href="/katachi.html">KATACHI の紹介ページ</a>をご覧ください。表で記録するかアプリで記録するかは、続けやすいほうで選んでください。</p>
+<aside class="jr-appcard" aria-label="KATACHIの紹介">
+  <div class="jr-appcard-main">
+    <div class="jr-appcard-id"><img src="/assets/katachi-icon.png" alt="KATACHI のアイコン" width="56" height="56" loading="lazy"><div><p class="jr-appcard-name">KATACHI</p><p class="jr-appcard-kind">筋トレ・体重・体型写真を、ひとつに記録する iOS アプリ</p></div></div>
+    <p class="jr-appcard-benefit">表に毎回書き込む代わりに、重量と回数を記録すると、種目ごとの推定1RMがグラフになります。種目を選ぶと前回の記録も出ます。</p>
+    <ul><li>種目を選ぶと前回の記録が出て、今日狙う重量と回数を一行で提示。セットの合間は休憩タイマー</li><li>よく使う種目の組み合わせを「ルーティン」として保存し、記録の画面から呼び出せる（メニューの自動作成はしない）</li><li>記録も写真も原則、端末の中に保存。広告も追跡もない</li></ul>
+    <p class="jr-appcard-price">Pro は年額 ¥2,400 または買い切り ¥4,800（税込）で、全期間の見返し・iCloud バックアップ・ヘルスケア連携が使えます。</p>
+    <div class="jr-appcard-actions"><a class="btn btn-primary" href="/go/6784926716?at=card&amp;from=kintore-kiroku-spreadsheet" rel="nofollow">App Store で入手</a><a class="btn btn-ghost" href="/katachi.html">製品ページを見る</a></div>
+    <p class="jr-qr"><img src="/assets/qr/6784926716.svg" alt="App Store を開く QR コード" width="96" height="96" loading="lazy"><span>パソコンで読んでいる方は、iPhone のカメラでこのコードを読み取ると App Store が開きます。</span></p>
+  </div>
+  <div class="jr-appcard-shots"><span><img src="/assets/screens/katachi-v2-record.jpg" alt="KATACHI の記録画面" width="880" height="1912" loading="lazy"></span><span><img src="/assets/screens/katachi-v2-trends.jpg" alt="KATACHI の体重・体脂肪の推移" width="880" height="1912" loading="lazy"></span></div>
+</aside>
+
+<div class="jr-faq" id="faq"><h2 class="jr-h2">よくある質問</h2><div class="faq"><details><summary>筋トレの記録は、Excelとスプレッドシートのどちらでつけるのがよいですか？</summary><p>どちらでも同じ表が使えます。パソコンで見返すことが多いならExcel、スマホとパソコンの両方から入れたいならGoogleスプレッドシートが向いています。この表のxlsxは、どちらでも開けます。</p></details><details><summary>推定1RMの列は、どんな式で計算していますか？</summary><p>「重量×回数÷30＋重量」です。60kgを8回なら76kgです。回数が1回のときは、挙げた重さをそのまま入れています。式の違いと、どのくらいずれるかは、ベンチプレスの換算表の記事にまとめています。</p></details><details><summary>Googleスプレッドシートに取り込んでも、式は動きますか？</summary><p>推定1RMの列も、種目別の最高値（MAXIFS）も、Googleスプレッドシートの関数として用意されているものだけで作っています。取り込んだあとは、数字が合っているかを自分の記録で一度確かめてください。</p></details><details><summary>スマホでも、この表に記録できますか？</summary><p>開いて入力はできますが、セルが小さく、ジムで表を開くまでに手間がかかります。毎回の記録はスマホ向けのアプリに任せ、表は見返しや分析に使う分け方もあります。</p></details></div></div>
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>東京を拠点に、自分たちのアプリ（iOS アプリとウェブサービス）を設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する読みもの"><h2 class="jr-h2">関連する読みもの</h2><div class="jr-rel"><a href="/journal/kintore-kirokuhyo-template.html"><small>KATACHI</small><b>筋トレの記録表（印刷用・無料）</b><span>種目・重量・回数を書く表と、体の記録表。紙で書きたい人向け。</span></a><a href="/journal/squat-deadlift-kansan-hyo.html"><small>KATACHI</small><b>スクワット・デッドリフト換算表（印刷用・無料）</b><span>2種目の換算表と、式のずれ方の違い。</span></a><a href="/journal/dumbbell-press-bench-kansan.html"><small>KATACHI</small><b>ダンベルプレスからベンチプレスを換算できる？</b><span>ダンベルとバーベルの比を、研究と自分の記録から見る。</span></a></div></nav>
+<p class="jr-back"><a href="/journal/">← 読みもの一覧へ戻る</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/limitos.html">Limitos</a>
+        <a href="/bakesum.html">Bakesum</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">制作のご依頼</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

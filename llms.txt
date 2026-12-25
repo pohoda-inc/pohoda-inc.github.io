@@ -12,6 +12,8 @@
   - 解説：[ヘルスケアに筋トレを記録する方法｜Watch・フィットネス](https://pohoda.jp/journal/healthcare-kintore-kiroku.html)
   - 解説：[筋トレの重量を上げるタイミングと上げ方](https://pohoda.jp/journal/kintore-juuryou-ageru-timing.html)
   - 解説：[ベンチプレスが伸びないとき｜初心者が見直す順番](https://pohoda.jp/journal/bench-press-nobinai.html)
+  - 解説：[スクワット・デッドリフト換算表（印刷用・無料）](https://pohoda.jp/journal/squat-deadlift-kansan-hyo.html)
+  - 解説：[筋トレの記録をスプレッドシートでつける（テンプレートつき）](https://pohoda.jp/journal/kintore-kiroku-spreadsheet.html)
 - [KATACHI +（パーソナルトレーナーの顧客管理）](https://pohoda.jp/katachi-plus.html)：パーソナルトレーナーと小規模ジム・スタジオ向けの顧客カルテとトレーニング記録。スタッフと店舗で共有、予約台帳・同意書の署名にも対応。iPhone・iPad・Mac。
   - 比較：[パーソナルトレーナーの顧客管理アプリの選び方と比較（2026）](https://pohoda.jp/journal/trainer-kokyaku-kanri-app-erabikata.html)
   - 比較：[ピラティススタジオの顧客管理・予約システムの選び方と比較（2026）](https://pohoda.jp/journal/pilates-studio-kokyaku-kanri-erabikata.html)

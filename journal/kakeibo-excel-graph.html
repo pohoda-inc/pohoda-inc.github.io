@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6785250301">
+<title>家計簿をエクセルでグラフにする方法｜円・棒・折れ線（テンプレートつき）</title>
+<meta name="description" content="家計簿をエクセルでグラフにする手順を説明します。費目別の円グラフ、月ごとの棒グラフ、推移の折れ線グラフの作り方と、SUMIFS で集計する見本のエクセル（xlsx）を配布します。">
+<meta name="author" content="杉本 啓輔">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://pohoda.jp/journal/kakeibo-excel-graph.html">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pohoda">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="家計簿をエクセルでグラフにする方法｜円・棒・折れ線（テンプレートつき）">
+<meta property="og:description" content="家計簿をエクセルでグラフにする手順を説明します。費目別の円グラフ、月ごとの棒グラフ、推移の折れ線グラフの作り方と、SUMIFS で集計する見本のエクセル（xlsx）を配布します。">
+<meta property="og:url" content="https://pohoda.jp/journal/kakeibo-excel-graph.html">
+<meta property="og:image" content="https://pohoda.jp/assets/og/og-graph.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta property="article:author" content="https://pohoda.jp/operator.html">
+<meta property="article:section" content="数字の記録">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="家計簿をエクセルでグラフにする方法｜円・棒・折れ線（テンプレートつき）">
+<meta name="twitter:description" content="家計簿をエクセルでグラフにする手順を説明します。費目別の円グラフ、月ごとの棒グラフ、推移の折れ線グラフの作り方と、SUMIFS で集計する見本のエクセル（xlsx）を配布します。">
+<meta name="twitter:image" content="https://pohoda.jp/assets/og/og-graph.png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=3" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=23">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"家計簿をエクセルでグラフにする方法｜円・棒・折れ線（テンプレートつき）","description":"家計簿をエクセルでグラフにする手順を説明します。費目別の円グラフ、月ごとの棒グラフ、推移の折れ線グラフの作り方と、SUMIFS で集計する見本のエクセル（xlsx）を配布します。","image":["https://pohoda.jp/assets/og/og-graph.png"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"ja","articleSection":"数字の記録","author":{"@type":"Person","name":"杉本 啓輔","url":"https://pohoda.jp/operator.html"},"publisher":{"@type":"Organization","name":"Pohoda","url":"https://pohoda.jp/","logo":{"@type":"ImageObject","url":"https://pohoda.jp/apple-touch-icon.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pohoda.jp/journal/kakeibo-excel-graph.html"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://pohoda.jp/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://pohoda.jp/journal/"},{"@type":"ListItem","position":3,"name":"数字の記録","item":"https://pohoda.jp/journal/#kazu"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"家計簿をエクセルでグラフにするには、どう始めますか？","acceptedAnswer":{"@type":"Answer","text":"1行に1回の支出（日付・費目・内容・金額）を書く表を作り、SUMIFS 関数で費目ごと・月ごとの合計を出します。その合計の表を選んで、「挿入」タブからグラフを入れます。この記事のファイルが、そのまま使えます。"}},{"@type":"Question","name":"円グラフと棒グラフは、どう使い分けますか？","acceptedAnswer":{"@type":"Answer","text":"ある1か月の費目の割合を見るなら円グラフ、月ごとの合計を比べるなら縦棒グラフです。Microsoft のサポートでは、円グラフはデータ系列が1つで、項目が7以下の場合に向くとされています。"}},{"@type":"Question","name":"費目別の推移を見るには、どのグラフがいいですか？","acceptedAnswer":{"@type":"Answer","text":"折れ線グラフが向いています。費目の行を選んで折れ線を入れると、月ごとの動きが分かります。線が多すぎると見にくいので、3〜4本までにします。"}},{"@type":"Question","name":"Graph は家計簿アプリですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。支出の明細を1件ずつ記録したり、費目に自動で分けたりするアプリではありません。月ごとの合計や貯金額など、毎月の数字の推移を記録して、グラフにするアプリです。"}}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/brand/pohoda-mark.svg" alt="" width="30" height="30"><span class="brand-word">Pohoda</span></a>
+    <nav class="nav">
+      <a href="/#apps">アプリ</a>
+      <a href="/business.html">法人向けサービス</a>
+      <a class="nav-sub" href="/journal/">読みもの</a>
+      <a href="/news.html">お知らせ</a>
+      <a href="/#about">Pohodaについて</a>
+    </nav>
+    <a class="nav-cta" href="https://apps.apple.com/jp/developer/keisuke-sugimoto/id6776073638">App Store で見る</a>
+  </div>
+</header>
+
+<main class="marketing jr">
+<article>
+  <header class="jr-head">
+    <div class="jr-wrap">
+      <nav class="jr-crumb" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/journal/">読みもの</a></li><li><a href="/journal/#kazu">数字の記録</a></li></ol></nav>
+      <div class="jr-tags"><a class="jr-app" href="/graph.html"><img src="/assets/graph-icon.png" alt="" width="22" height="22">Graph</a><span class="jr-theme">数字の記録</span><span class="jr-theme is-sheet">エクセルつき</span></div>
+      <h1>家計簿を<wbr>エクセルでグラフにする方法<wbr>（テンプレートつき）</h1>
+      <p class="jr-lead">費目別の円グラフ、月ごとの棒グラフ、費目ごとの推移の折れ線グラフを、エクセルで作る手順です。SUMIFS で集計する見本のファイル（xlsx）を配布します。</p>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-26">2026年12月26日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-26">2026年12月26日</time></dd></div><div><dt>読む目安</dt><dd>約8分</dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+    </div>
+  </header>
+
+  <div class="jr-wrap jr-body">
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><p class="jr-answer"><strong>家計簿をエクセルでグラフにするには？</strong><br>1行に1回の支出（日付・費目・金額）を書いた表を作り、SUMIFS 関数で費目ごと・月ごとの合計を出します。その合計の表を選んで、円グラフ（ある月の費目の割合）・棒グラフ（月ごとの合計）・折れ線グラフ（費目ごとの推移）を挿入します。この記事の最後に、見本の数字が入ったエクセルのファイルを置いています。</p><ol class="jr-steps"><li>「入力」の表に、日付・費目・内容・金額を1行ずつ書く</li><li>「集計」の表で、SUMIFS 関数で費目×月の合計を出す</li><li>集計の表を選んで、円・棒・折れ線のグラフを挿入する</li></ol><ul><li>円グラフは「ある1か月の費目の割合」、棒グラフは「月ごとの合計の比べ」、折れ線グラフは「費目ごとの推移」を見る。</li><li>Microsoft のサポートでは、円グラフはデータ系列が1つで、項目が7以下のときに向くとされている。</li><li>配布のファイルは、架空の6か月分（262行）で、LibreOffice で計算し直した集計の合計が、Python の集計と一致することを確かめた。</li></ul></aside>
+<p>明細を書かず、毎月の合計だけを残して推移を見たいなら、<a href="/go/6785250301?at=top&amp;from=kakeibo-excel-graph" rel="nofollow" data-at="top">Graph（iPhone 用アプリ）</a>で月ごとの合計を記録できます。明細の記録や費目の自動分類をする家計簿アプリではありません。</p>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#table">先に、表の形を決める</a></li><li><a href="#file">見本のエクセル</a></li><li><a href="#sumifs">費目ごと・月ごとの合計を出す</a></li><li><a href="#pie">費目別の円グラフ</a></li><li><a href="#bar">月ごとの棒グラフ</a></li><li><a href="#line">費目ごとの推移の折れ線</a></li><li><a href="#choose">どのグラフを使うか</a></li><li><a href="#read">グラフを見るときの注意</a></li><li><a href="#app">Graph について</a></li><li><a href="#src">参考にした公式の情報</a></li></ol></nav>
+
+<p>家計簿の数字は、表のままだと「何にいくら使ったか」が分かりにくいものです。エクセルでグラフにすると、費目の割合や、月ごとの増減が見えてきます。この記事では、費目別の円グラフ・月ごとの棒グラフ・推移の折れ線グラフを作る手順を、見本のエクセルファイルつきで説明します。</p>
+<p>貯金額（残高）の推移を折れ線にしたいときは、別の記事の<a href="/journal/chokin-graph-tsukurikata.html">貯金グラフの作り方</a>をご覧ください。この記事は、毎月の「支出」を費目ごとにグラフにする方法です。</p>
+
+<h2 id="table">先に、表の形を決める</h2>
+<p>グラフを作る前に、記録する表の形を決めます。いちばん扱いやすいのは、<strong>1行に1回の支出</strong>を書く形です。列は4つ（日付・費目・内容・金額）で足ります。</p>
+<table class="sheet" style="min-width:0"><thead><tr><th>日付</th><th>費目</th><th>内容</th><th>金額（円）</th></tr></thead><tbody><tr><td class="ctr">2026/6/1</td><td>交通費</td><td>タクシー</td><td class="ctr">1,270</td></tr><tr><td class="ctr">2026/6/2</td><td>交通費</td><td>タクシー</td><td class="ctr">660</td></tr><tr><td class="ctr">2026/6/2</td><td>交通費</td><td>バス</td><td class="ctr">250</td></tr><tr><td class="ctr">2026/6/2</td><td>食費</td><td>コンビニ</td><td class="ctr">970</td></tr><tr><td class="ctr">2026/6/5</td><td>食費</td><td>スーパー</td><td class="ctr">420</td></tr><tr><td class="ctr">2026/6/6</td><td>食費</td><td>パン屋</td><td class="ctr">1,210</td></tr></tbody></table>
+<p>費目は、7つ以内にしておくと、あとで円グラフが見やすくなります。見本は「食費・住まい・光熱費・通信費・交通費・日用品・趣味・娯楽」の7つです。入力のとき、費目の書き方がぶれる（「食費」と「食事」など）と、あとの集計から漏れます。見本のファイルでは、費目を一覧から選べるようにしています。</p>
+
+<h2 id="file">見本のエクセル（テンプレート）</h2>
+<p>次のファイルには、「入力」（見本の262行）・「集計」・「グラフ」の3つのシートが入っています。見本の数字はすべて架空です。消して、自分の記録を入れて使ってください。エクセルで開けます。Google スプレッドシートにアップロードしても開けますが、グラフの見た目は変わることがあります。</p>
+<div class="sheet-actions"><a class="btn btn-primary" href="/assets/kakeibo-excel-graph-template.xlsx" download>エクセルのファイルをダウンロード（.xlsx）</a></div>
+
+<h2 id="sumifs">費目ごと・月ごとの合計を出す（SUMIFS）</h2>
+<p>グラフの元になる「集計」の表を作ります。縦に費目、横に月を並べ、交差する所に、その費目・その月の合計を入れます。ここで使うのが SUMIFS 関数です。Microsoft のサポートでは、複数の条件をすべて満たす数値を合計する関数で、最初に合計する範囲、そのあとに「条件の範囲と条件」を組にして並べると説明されています。</p>
+<p>見本の B2（食費・6月）には、次の式が入っています。</p>
+<p><code>=SUMIFS(入力!$D$2:$D$500,入力!$B$2:$B$500,$A2,入力!$A$2:$A$500,"&gt;="&amp;B$1,入力!$A$2:$A$500,"&lt;"&amp;EDATE(B$1,1))</code></p>
+<p>意味は、「入力の金額（D列）を、費目（B列）が A2 と同じで、日付（A列）が B1（その月の1日）以上、翌月の1日より前の行だけ足す」です。B1 には、その月の1日の日付を入れます。この式を表全体にコピーすれば、費目×月の合計が埋まります。</p>
+<p>見本の11月の合計は、次の表のようになりました。</p>
+<table class="sheet" style="min-width:0"><thead><tr><th>費目</th><th>11月の合計（円）</th><th>割合</th></tr></thead><tbody><tr><td>食費</td><td class="ctr">63,170</td><td class="ctr">35%</td></tr><tr><td>住まい</td><td class="ctr">78,000</td><td class="ctr">43%</td></tr><tr><td>光熱費</td><td class="ctr">12,200</td><td class="ctr">7%</td></tr><tr><td>通信費</td><td class="ctr">7,800</td><td class="ctr">4%</td></tr><tr><td>交通費</td><td class="ctr">9,240</td><td class="ctr">5%</td></tr><tr><td>日用品</td><td class="ctr">6,810</td><td class="ctr">4%</td></tr><tr><td>趣味・娯楽</td><td class="ctr">4,000</td><td class="ctr">2%</td></tr><tr class="sum"><td>合計</td><td class="ctr">181,220</td><td class="ctr">100%</td></tr></tbody></table>
+
+<h2 id="pie">費目別の円グラフを作る</h2>
+<p>ある1か月で、何にお金が向かったかを見るなら円グラフです。Microsoft の「Office で利用できるグラフの種類」では、円グラフを検討するのは、次のような場合とされています。</p>
+<ul><li>データ系列が1つしかない</li><li>データ内の値が、いずれも負の値ではない</li><li>データ内の値に0がほとんどない</li><li>項目数が7以下で、いずれの項目も全体の一部分を表している</li></ul>
+<ol>
+  <li>「集計」の表で、費目の名前の列と、見たい月の列を選びます（見本では A2:A8 と G2:G8。Ctrl キーを押しながら選びます）。</li>
+  <li>「挿入」タブで、グラフの種類から円グラフを選びます。</li>
+  <li>グラフの要素から、データラベル（パーセントの表示）を足します。</li>
+</ol>
+<p>見本の11月は、住まいが約43％、食費が約35％でした。月で比べるときは、円グラフを何枚も並べるより、次の棒グラフや折れ線のほうが読みやすくなります。</p>
+
+<h2 id="bar">月ごとの合計を棒グラフにする</h2>
+<p>月ごとの支出の合計を比べるなら、縦棒グラフです。Microsoft のサポートでは、縦棒グラフは、一定期間でのデータの変化や、項目の比較を示すのに便利とされています。</p>
+<ol>
+  <li>「集計」の表で、月の見出しの行（1行目）と、合計の行（9行目）を選びます。</li>
+  <li>「挿入」タブで「縦棒グラフまたは横棒グラフの挿入」を選び、縦棒グラフを選びます。</li>
+  <li>縦軸が途中から始まっていると、差が大きく見えます。縦軸の最小値を0にして、比べます。</li>
+</ol>
+<p>見本の6か月の合計（円）は、次のとおりです。</p>
+<table class="sheet" style="min-width:0"><thead><tr><th>月</th><th>合計（円）</th></tr></thead><tbody><tr><td class="ctr">6月</td><td class="ctr">172,590</td></tr><tr><td class="ctr">7月</td><td class="ctr">180,130</td></tr><tr><td class="ctr">8月</td><td class="ctr">167,120</td></tr><tr><td class="ctr">9月</td><td class="ctr">173,470</td></tr><tr><td class="ctr">10月</td><td class="ctr">169,570</td></tr><tr><td class="ctr">11月</td><td class="ctr">181,220</td></tr></tbody></table>
+<p>11月が最も高く、181,220 円です。8月が最も低く、167,120 円です。差は 14,100 円で、見本では住まいと通信費が毎月同じなので、動いているのは食費・光熱費などです。</p>
+
+<h2 id="line">費目ごとの推移を折れ線にする</h2>
+<p>「食費だけが増えていないか」のように、費目ごとの動きを見るなら折れ線グラフです。</p>
+<ol>
+  <li>「集計」の表で、見たい費目の行（費目の名前と、月ごとの合計）を選びます。複数の行を選ぶと、線が複数になります。</li>
+  <li>「挿入」タブで、グラフの種類から折れ線を選びます。</li>
+</ol>
+<p>見本の食費は、6月の 46,350 円から、11月の 63,170 円まで、上下しながら動いています（食費は日々の買い物の合計なので、月ごとのぶれが大きい費目です）。線を引くと、増減の動きと、どの月が突出しているかが分かります。ぶれの大きい数字を傾向で見る考え方は、<a href="/journal/taiju-graph-gizagiza.html">体重のグラフがギザギザになる理由</a>の記事にも書いています。</p>
+<p>月末に合計を1つ打つだけで、折れ線に残したいなら、<a href="/go/6785250301?at=mid&amp;from=kakeibo-excel-graph" rel="nofollow" data-at="mid">Graph（iPhone 用アプリ）</a>が使えます。</p>
+<figure class="article-fig"><img src="/assets/screens/graph-home-light.png" alt="Graph のホーム画面" width="880" height="1912" loading="lazy"><figcaption>Graph のホーム。記録した数字が、前回比とミニグラフのカードで並びます。</figcaption></figure>
+
+<h2 id="choose">どのグラフを使うか</h2>
+<table class="stack">
+  <tr><th>円グラフ</th><td>ある1か月の費目の割合を見る。系列は1つ、項目は7以下。月どうしの比べには向かない。</td></tr>
+  <tr><th>棒グラフ</th><td>月ごとの合計を比べる。縦軸を0から始める。</td></tr>
+  <tr><th>折れ線グラフ</th><td>費目ごとの推移を見る。線が多すぎると見にくいので、3〜4本までにする。</td></tr>
+</table>
+<p>Microsoft のサポートには、ピボットテーブルからグラフ（ピボットグラフ）を作る方法もあります。集計の式を書かずに、費目や月の組み合わせを変えながら見たいときは、そちらも使えます。</p>
+
+<h2 id="read">グラフを見るときの注意</h2>
+<ul>
+  <li><strong>1か月の突出は、理由をメモする。</strong>旅行・家電・保険料など、年に数回の大きな支払いがあると、その月だけ棒が伸びます。「入力」の内容欄に書いておくと、あとで見て焦りません。</li>
+  <li><strong>平均の月と、突出した月を分けて見る。</strong>平均を見るなら、突出した月を除いて見ます。</li>
+  <li><strong>費目は途中で変えない。</strong>費目の分け方が変わると、月どうしを比べられなくなります。変えるなら、変えた月をメモします。</li>
+</ul>
+
+<h2 id="app">Graph について</h2>
+<p>この記事は Graph の開発元 Pohoda が書いています。Graph は、暮らしの数字を「＋」から2タップで記録し、グラフにする iPhone アプリです。家計簿アプリではないため、支出の明細を1件ずつ記録したり、費目に自動で分けたりする機能はありません。月ごとの支出の合計・貯金額・収入など、「毎月の数字の推移」を残す使い方に向いています。</p>
+<p>記録すると、推移のグラフ・前回比・サマリー（開始時点・最高・最安・平均）が自動で整い、折れ線でも棒でも見られます。記録は端末の中に保存され、AI・通信・広告はありません。明細のあるエクセルの家計簿は続けながら、月の合計だけをアプリに残す、という使い方もできます。</p>
+
+<h2 id="src">参考にした公式の情報</h2>
+<ul>
+  <li><a href="https://support.microsoft.com/ja-jp/office/%E3%82%B0%E3%83%A9%E3%83%95%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B-0baf399e-dd61-4e18-8a73-b3fd5d5680c2" rel="noopener">Microsoft サポート「グラフを作成する」</a></li>
+  <li><a href="https://support.microsoft.com/ja-jp/office/office-%E3%81%A7%E5%88%A9%E7%94%A8%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E7%A8%AE%E9%A1%9E-a6187218-807e-4103-9e0a-27cdb19afb90" rel="noopener">Microsoft サポート「Office で利用できるグラフの種類」</a>（円グラフの条件）</li>
+  <li><a href="https://support.microsoft.com/ja-jp/excel/present-your-data-in-a-column-chart" rel="noopener">Microsoft サポート「データを縦棒グラフで表示する」</a></li>
+  <li><a href="https://support.microsoft.com/ja-jp/excel/functions/sumifs-function" rel="noopener">Microsoft サポート「SUMIFS 関数」</a></li>
+</ul>
+<p class="jr-note">配布のファイルと表の数字は、Pohoda が作った架空の記録です。ボタンの名前や位置は、エクセルの版（Windows・Mac・Web）で違うことがあります。この記事は記録のしかたを紹介するもので、家計や投資についての助言ではありません。</p>
+
+<aside class="jr-appcard" aria-label="Graphの紹介">
+  <div class="jr-appcard-main">
+    <div class="jr-appcard-id"><img src="/assets/graph-icon.png" alt="Graph のアイコン" width="56" height="56" loading="lazy"><div><p class="jr-appcard-name">Graph</p><p class="jr-appcard-kind">暮らしの数字を2タップで記録して、グラフにする iOS アプリ</p></div></div>
+    <p class="jr-appcard-benefit">月ごとの合計や貯金額などを2タップで記録すると、折れ線・棒の推移グラフと前回比が自動で整います。</p>
+    <ul><li>「＋」から数字を打つだけ。単位と日付は自動</li><li>折れ線も棒も。推移・前回比・サマリー（開始時点・最高・最安・平均）が自動で整う</li><li>記録はすべて端末の中。AI・通信・広告はない</li></ul>
+    <p class="jr-appcard-price">自作の指標は3つ、記録は指標ごとに12件まで。それ以上は、サポーター（買い切り ¥980・税込）で上限がなくなります。</p>
+    <div class="jr-appcard-actions"><a class="btn btn-primary" href="/go/6785250301?at=card&amp;from=kakeibo-excel-graph" rel="nofollow" data-at="card">App Store で入手</a><a class="btn btn-ghost" href="/graph.html">製品ページを見る</a></div>
+    <p class="jr-qr"><img src="/assets/qr/6785250301.svg" alt="App Store を開く QR コード" width="96" height="96" loading="lazy"><span>パソコンで読んでいる方は、iPhone のカメラでこのコードを読み取ると App Store が開きます。</span></p>
+  </div>
+  <div class="jr-appcard-shots"><span><img src="/assets/screens/graph-home-light.png" alt="Graph のホーム画面" width="880" height="1912" loading="lazy"></span><span><img src="/assets/screens/graph-detail-light.png" alt="Graph のグラフ詳細" width="880" height="1912" loading="lazy"></span></div>
+</aside>
+
+<div class="jr-faq" id="faq"><h2 class="jr-h2">よくある質問</h2><div class="faq"><details><summary>家計簿をエクセルでグラフにするには、どう始めますか？</summary><p>1行に1回の支出（日付・費目・内容・金額）を書く表を作り、SUMIFS 関数で費目ごと・月ごとの合計を出します。その合計の表を選んで、「挿入」タブからグラフを入れます。この記事のファイルが、そのまま使えます。</p></details><details><summary>円グラフと棒グラフは、どう使い分けますか？</summary><p>ある1か月の費目の割合を見るなら円グラフ、月ごとの合計を比べるなら縦棒グラフです。Microsoft のサポートでは、円グラフはデータ系列が1つで、項目が7以下の場合に向くとされています。</p></details><details><summary>費目別の推移を見るには、どのグラフがいいですか？</summary><p>折れ線グラフが向いています。費目の行を選んで折れ線を入れると、月ごとの動きが分かります。線が多すぎると見にくいので、3〜4本までにします。</p></details><details><summary>Graph は家計簿アプリですか？</summary><p>いいえ。支出の明細を1件ずつ記録したり、費目に自動で分けたりするアプリではありません。月ごとの合計や貯金額など、毎月の数字の推移を記録して、グラフにするアプリです。</p></details></div></div>
+<aside class="jr-author" id="author" aria-label="この記事を書いた人">
+  <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
+  <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>
+  <p>東京を拠点に、自分たちのアプリ（iOS アプリとウェブサービス）を設計・開発・運営している個人事業主です。屋号は Pohoda。<a href="/operator.html">運営者情報</a></p></div>
+</aside>
+<nav class="jr-rel-wrap" aria-label="関連する読みもの"><h2 class="jr-h2">関連する読みもの</h2><div class="jr-rel"><a href="/journal/kakeibo-shisan-mieruka.html"><small>Graph</small><b>家計簿が続かない・三日坊主になる理由と、資産を「見える化」する記録のコツ</b><span>明細ではなく、残高の数字だけを残す。</span></a><a href="/journal/shisan-kanrihyo-template.html"><small>Graph</small><b>資産管理表のテンプレート（印刷用・無料）</b><span>残高を書いて、点を打つだけで折れ線になるシート。</span></a><a href="/journal/one-line-number-log.html"><small>Graph</small><b>記録アプリが続かないのは、入力が重いから</b><span>打つのは数字だけ、という解。</span></a></div></nav>
+<p class="jr-back"><a href="/journal/">← 読みもの一覧へ戻る</a></p>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>アプリ</h4>
+        <a href="/katachi.html">KATACHI</a>
+        <a href="/keep-in-touch.html">Keep In Touch</a>
+        <a href="/glidwell.html">Glidwell</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/utility.html">Utility</a>
+        <a href="/costs.html">Costs</a>
+        <a href="/limitos.html">Limitos</a>
+        <a href="/bakesum.html">Bakesum</a>
+        <a href="/dayglyph.html">Dayglyph</a>
+        <a href="/dayday.html">DayDay</a>
+        <a href="/pre-interview.html">Pre Interview</a>
+      </div>
+      <div class="footer-col">
+        <h4>Web サービス</h4>
+        <a href="/ai-mail-auto/">AI Mail Auto</a>
+        <a href="/yane.html">YANE</a>
+        <a href="/insight.html">Insight</a>
+        <a href="/drivescape.html">DriveScape</a>
+      </div>
+      <div class="footer-col">
+        <h4>法人向けサービス</h4>
+        <a href="/business.html">サービスの一覧と料金</a>
+        <a href="/one-crm.html">One CRM</a>
+        <a href="/katachi-plus.html">KATACHI +</a>
+        <a href="/one-inventory.html">One Inventory</a>
+        <a href="/neage/">ネアゲル</a>
+        <a href="/ai-mail-auto/business/">AI Mail Auto（会社で使う）</a>
+        <a href="https://yane.pohoda.jp/business/">YANE for Business</a>
+        <a href="/pre-interview-business.html">Pre Interview（法人・団体）</a>
+        <a href="/development.html">制作のご依頼</a>
+      </div>
+      <div class="footer-col">
+        <h4>サポート・規約</h4>
+        <a href="/legal/support.html">サポート</a>
+        <a href="/request.html">要望箱</a>
+        <a href="/news.html">お知らせ</a>
+        <a href="/journal/">読みもの</a>
+        <a href="/operator.html">運営者情報</a>
+        <a href="/legal/privacy.html">プライバシーポリシー</a>
+        <a href="/legal/terms.html">利用規約</a>
+        <a href="/legal/tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+      <div class="footer-col">
+        <h4>お問い合わせ</h4>
+        <a href="mailto:pohoda.inc@gmail.com">アプリ：pohoda.inc@gmail.com</a>
+        <a href="mailto:info@pohoda.jp">法人・お仕事：info@pohoda.jp</a>
+        <a href="/about.html" lang="en">About Pohoda (English)</a>
+        <a href="/en/" lang="en">Apps in English</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pohoda（杉本 啓輔）</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
