@@ -40,6 +40,18 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ベンチプレスの換算は、どう計算しますか？","acceptedAnswer":{"@type":"Answer","text":"「重量×回数÷40＋重量」か「重量×回数÷30＋重量」で計算します。60kgを8回なら、÷40で72kg、÷30で76kgが、1回だけ挙げられる重さの目安です。比べるときは、いつも同じ式を使います。"}},{"@type":"Question","name":"ベンチプレスの換算表は、あてになりますか？","acceptedAnswer":{"@type":"Answer","text":"目安としては使えますが、人によって数kgずれます。大学生の女性103人の研究では、÷40の式の推定が実測の前後2.3kg以内に収まったのは57〜67%でした。10回以下で、限界まで挙げたセットを使うと、ずれを抑えやすくなります。"}},{"@type":"Question","name":"換算するとき、セット数はどう数えますか？","acceptedAnswer":{"@type":"Answer","text":"セット数は計算に入れません。何セットかやったなら、換算した数字がいちばん大きくなる1セットだけを使います。"}},{"@type":"Question","name":"ベンチプレスの重量に、バーの重さは含めますか？","acceptedAnswer":{"@type":"Answer","text":"含めます。20kgのバーに片側20kgずつ付けたら、60kgとして計算します。バーの重さはジムや種類で違うので、表示を確かめてください。"}},{"@type":"Question","name":"ベンチプレス100kgは、80kgを何回挙げられれば届きますか？","acceptedAnswer":{"@type":"Answer","text":"換算では、÷40の式で10回、÷30の式で8回が目安です。実際に挙がるかどうかは人によって違うので、100kgに挑むときはセーフティバーと補助を用意してください。"}}]}
 </script>
+<style>
+.jr .kt-log {margin:1.25rem 0 2rem;padding:clamp(16px,4vw,26px);background:#f8f6f2;border:1px solid #e5dfd4;border-radius:18px;color:#27231c}
+.jr .kt-log header {display:flex;gap:10px;align-items:center;font-size:14px;letter-spacing:.04em}
+.jr .kt-log header img {width:36px;height:36px;border-radius:9px;margin:0}
+.jr .kt-log h3 {font-weight:500;font-size:clamp(19px,4vw,24px);line-height:1.45;margin:14px 0 8px;letter-spacing:.01em}
+.jr .kt-log p {font-size:15px;margin:0 0 14px;line-height:1.8}
+.jr .kt-log .kt-links {display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.jr .kt-log .kt-store {display:inline-flex;justify-content:center;align-items:center;background:#29241d;color:white;border-radius:24px;text-decoration:none;min-height:46px;padding:0 19px;font-size:15px}
+.jr .kt-log .kt-detail {font-size:14px;color:#5e4b2a;text-underline-offset:4px}
+.jr .kt-log small {display:block;color:#60584e;font-size:13px;line-height:1.65;margin-top:12px}
+@media print {.jr .kt-log {display:none!important}}
+</style>
 </head>
 <body>
 
@@ -79,6 +91,28 @@
   <label>回数（1〜10）<br><input name="r" type="number" inputmode="numeric" min="1" max="10" step="1" value="8" style="font:inherit;font-size:16px;width:7.5em;padding:9px 10px;border:1px solid var(--line-2);border-radius:8px;background:#fff;color:var(--ink)"></label>
 </form>
 <p><output id="rm-out" aria-live="polite">÷40の式：72.0kg　／　÷30の式：76.0kg</output></p>
+
+<aside class="kt-log" aria-labelledby="kt-title">
+  <header><img src="/assets/katachi-icon.png" width="36" height="36" alt="">KATACHI · iPhone用</header>
+  <h3 id="kt-title">推定1RMの伸びをグラフで見る</h3>
+  <p>アプリでベンチプレスを選び、<span id="kt-set">60kg × 8回</span>を入力。次回は重量や回数が変わっても、前回の推定1RMと比べられます。</p>
+  <div class="kt-links"><a class="kt-store" rel="nofollow" href="/go/6784926716?at=mid&amp;from=bench-press-kansan-hyo">App Storeで見る</a><a class="kt-detail" href="/katachi.html#screens-detail">記録画面を見る</a></div>
+  <small>無料で5種目まで追加でき、直近30日分を見返せます。計算結果はアプリに自動転送されません。</small>
+</aside>
+<script>
+(() => {
+  const form = document.querySelector('form.sheet-actions');
+  const example = document.getElementById('kt-set');
+  if (!form || !example) return;
+  const sync = () => {
+    const {w,r} = form.elements;
+    example.textContent = w.value && r.value && w.validity.valid && r.validity.valid
+      ? w.valueAsNumber + 'kg × ' + r.valueAsNumber + '回' : '重量と回数';
+  };
+  form.addEventListener('input', sync);
+  sync();
+})();
+</script>
 
 <h2 id="sheet">ベンチプレス換算表（30〜140kg・1〜10回）</h2>
 <p>左の重量と上の回数が交わる所が、1RMの目安です。例えば60kgを8回なら、÷40の表で72.0kg、÷30の表で76.0kgです。1枚目が÷40、2枚目が÷30の表です。印刷ボタンを押すと、2枚だけがA4で印刷されます。</p>
