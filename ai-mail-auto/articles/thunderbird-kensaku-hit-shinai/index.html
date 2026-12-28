@@ -29,13 +29,13 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/styles.css?v=37">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird で検索がヒットしない・遅いときの直し方", "description": "Thunderbird で本文の検索がヒットしない・遅いときの直し方。検索の種類の切り替え、クイックフィルターの対象、フォルダーの修復、全文検索の索引の作り直しまで、設定だけで試せる手順を順に説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/", "datePublished": "2026-11-22", "dateModified": "2026-11-22", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/"}
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Thunderbird で検索がヒットしない・遅いときの直し方", "description": "Thunderbird で本文の検索がヒットしない・遅いときの直し方。検索の種類の切り替え、クイックフィルターの対象、フォルダーの修復、全文検索の索引の作り直しまで、設定だけで試せる手順を順に説明します。", "url": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/", "datePublished": "2026-11-22", "dateModified": "2026-12-29", "inLanguage": "ja", "author": {"@type": "Person", "name": "杉本 啓輔", "url": "https://pohoda.jp/operator.html"}, "publisher": {"@type": "Organization", "name": "Pohoda", "url": "https://pohoda.jp/"}, "mainEntityOfPage": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/"}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "AI Mail Auto for Thunderbird", "item": "https://pohoda.jp/ai-mail-auto/"}, {"@type": "ListItem", "position": 3, "name": "Thunderbird で検索がヒットしない・遅いときの直し方", "item": "https://pohoda.jp/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/"}]}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird で本文を検索してもヒットしないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "主な原因は、検索の対象に本文が入っていない、IMAP でメールが手元に保存されていない、全文検索の索引が古い・壊れている、日本語の語の切れ目が索引に合っていない、のいずれかです。「メッセージを検索」で本文を条件に探すと、索引に頼らず確実に探せます。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thunderbird で本文を検索してもヒットしないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "まず、検索するフォルダーと「本文」の指定を確認します。IMAP なら本文が手元に保存されているかも確かめます。上部の検索だけで見つからない場合は、語の区切りや索引の状態も関係します。"}}, {"@type": "Question", "name": "引用符で囲めば、件名が完全に一致するメールだけが出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。上部の検索で二重引用符を使うと語の並びを指定できますが、前後に別の語があるメールや、本文にそのフレーズがあるメールも候補です。"}}]}
 </script>
 </head>
 <body>
@@ -61,32 +61,41 @@
       <div class="jr-tags"><a class="jr-app" href="/ai-mail-auto/">Thunderbird のアドオン AI Mail Auto</a><span class="jr-theme">検索</span></div>
       <h1>Thunderbird で検索が<wbr>ヒットしない・<wbr>遅いときの直し方</h1>
       <p class="jr-lead">メールはあるはずなのに、検索に出てこない。出てくるまでに何十秒もかかる。Thunderbird の検索の困りごとは、原因が一つではありません。まず設定で直せるものを、試しやすい順に全部書きます。</p>
-      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-11-22">2026年11月22日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-11-22">2026年11月22日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-29">2026年12月29日</time></dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
     </div>
   </header>
   <div class="jr-wrap jr-body">
-<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>検索には種類が3つあり、「メッセージを検索」は索引を使わず直接探すので、いちばん確実です。</li><li>本文が探せないときは、検索の対象に「本文」が入っているか、メールが手元に保存されているか（IMAP）を確かめます。</li><li>遅いときは、フォルダーの修復・最適化と、全文検索の索引の作り直しを試します。</li></ul></aside>
-<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">まず、どの検索かを切り分ける</a></li><li><a href="#s2">手順1　「メッセージを検索」で探してみる</a></li><li><a href="#s3">手順2　クイックフィルターの対象を確かめる</a></li><li><a href="#s4">手順3　IMAP のアカウントなら、メールを手元に保存する</a></li><li><a href="#s5">手順4　フォルダーを修復・最適化する</a></li><li><a href="#s6">手順5　全文検索の索引を作り直す</a></li><li><a href="#s7">手順6　探し方を変えてみる</a></li><li><a href="#s8">それでも直らないとき</a></li><li><a href="#s9">日本語の本文を、取りこぼしにくく探したい人へ</a></li></ol></nav>
+<aside class="jr-points" aria-label="この記事の要点"><p class="jr-box-title">この記事の要点</p><ul><li>検索方法は3つあります。「メッセージを検索」ではフォルダーと条件を指定して探せます。</li><li>本文が探せないときは、検索の対象に「本文」が入っているか、メールが手元に保存されているか（IMAP）を確かめます。</li><li>遅いときは、フォルダーの修復・最適化と、全文検索の索引の作り直しを試します。</li></ul></aside>
+<nav class="jr-toc" aria-label="目次"><p class="jr-box-title">目次</p><ol><li><a href="#s1">まず、どの検索かを切り分ける</a></li><li><a href="#phrase">完全一致で探したいとき</a></li><li><a href="#s2">手順1　「メッセージを検索」で探してみる</a></li><li><a href="#s3">手順2　クイックフィルターの対象を確かめる</a></li><li><a href="#s4">手順3　IMAP のアカウントなら、メールを手元に保存する</a></li><li><a href="#s5">手順4　フォルダーを修復・最適化する</a></li><li><a href="#s6">手順5　全文検索の索引を作り直す</a></li><li><a href="#s7">手順6　探し方を変えてみる</a></li><li><a href="#s8">それでも直らないとき</a></li><li><a href="#s9">日本語の本文を、取りこぼしにくく探したい人へ</a></li></ol></nav>
 
 <h2 id="s1">まず、どの検索かを切り分ける</h2>
 <p>Thunderbird には、見た目の似た検索が3種類あります。どれで探しているかで、直し方が変わります。</p>
 <ul>
 <li><strong>画面の上部の検索ボックス（全体の検索）</strong>：すべてのメールを全文検索の索引で探します。速い代わりに、索引が古い・壊れていると、探せないメールが出ます。</li>
 <li><strong>クイックフィルター</strong>：いま開いているフォルダーの一覧を、その場で絞り込みます（メッセージ一覧の上のバー）。</li>
-<li><strong>「メッセージを検索」の画面</strong>：条件を細かく指定して、選んだフォルダーを直接探します。索引に頼らないので、遅くても確実です。</li>
+<li><strong>「メッセージを検索」の画面</strong>：条件を細かく指定して、選んだフォルダーを直接探します。フォルダーが分かっているときに便利です。</li>
 </ul>
 <p>※ メニューやボタンの名前は、Thunderbird 128 以降の日本語の画面を目安にしています。版や設定によって表示が少し違うことがあります。見つからないときは、メニューの名前に近い項目を探してください。</p>
 
+<h3 id="phrase">完全一致で検索したいときの引用符の使い方</h3>
+<p>語の並びをそろえたいときは、画面上部の検索ボックスで、複数の語を半角の二重引用符で囲みます。例えば、件名が「Re: order confirmation 123」のメールを探すとします。</p>
+<table class="stack">
+<tr><th scope="row"><code>order confirmation</code></th><td>両方の語を含むメールを探します。本文の別々の場所に出てくるメールも候補です。</td></tr>
+<tr><th scope="row"><code>"order confirmation"</code></th><td>この順に並ぶフレーズで絞ります。「Re:」や注文番号が付いた件名も候補に残ります。</td></tr>
+</table>
+<p>件名全体の一致を確かめるなら、<a href="#s2">「メッセージを検索」</a>で対象を「件名」に絞り、候補の件名を元の文字列と見比べてください。全体の検索では大文字と小文字を区別せず、句読点の違いも見分けられません。注文番号の区切り記号まで確認したいときは、元のメールを開いて照合します。</p>
+<p>出典　<a href="https://support.mozilla.org/ja/kb/global-search" rel="noopener">Thunderbird ヘルプ「グローバル検索」</a>（検索語の区切りと複数の語の検索）</p>
+
 <aside class="jr-tip"><img src="/assets/ai-mail-auto-icon.png" alt="" width="36" height="36" loading="lazy"><p><b>設定で直らないときは</b>AI Mail Auto は、日本語のメールを本文まで部分一致で探せる検索を Thunderbird に足します。直近3か月のメールは無料で、3か月より前も探すなら買い切り980円（税込）です。索引は自分のパソコンの中だけに作ります。Thunderbird の「アドオンとテーマ」で「AI Mail Auto」と検索しても入れられます。<span class="jr-tip-go"><a class="jr-tip-btn" href="/ai-mail-auto/?from=thunderbird-kensaku-hit-shinai-tip#start">無料で入れる（1分）</a><a href="https://mail-ai.pohoda.jp/download/atn?from=thunderbird-kensaku-hit-shinai-tip">公式のアドオン一覧（addons.thunderbird.net）で見る</a></span></p></aside>
 <h2 id="s2">手順1　「メッセージを検索」で探してみる</h2>
-<p>まず、確実に探せる方法を一つ持っておきます。メニューの「編集」の中の「検索」から「メッセージを検索...」を開きます（キーボードなら Windows・Linux は Ctrl＋Shift＋F、Mac は ⌘＋Shift＋F）。</p>
+<p>見つけたいメールが入っているフォルダーを選びます。メニューの「編集」の中の「検索」から「メッセージを検索...」を開きます（キーボードなら Windows・Linux は Ctrl＋Shift＋F、Mac は ⌘＋Shift＋F）。</p>
 <ol>
 <li>「次の中からメッセージを検索」で、探したいアカウントやフォルダーを選びます。</li>
 <li>条件の左の欄を「本文」にして、真ん中を「含む」にし、右に探したい語を入れます。</li>
 <li>条件を足したいときは「+」で行を増やします。「すべての条件に一致」にすると、全部の条件を満たすメールだけが出ます。</li>
 <li>「検索」を押します。</li>
 </ol>
-<p>これで見つかるなら、メールそのものは無事で、全体の検索の索引だけが古い・壊れている状態です。手順4・5へ進みます。</p>
+<p>これで見つかったら、同じメールを全体の検索でもう一度探します。件名から特徴のある語を一つ選び、引用符を外して試してください。探し方の違いでも結果が変わるので、すぐに索引を作り直す必要はありません。</p>
 
 <h2 id="s3">手順2　クイックフィルターの対象を確かめる</h2>
 <p>クイックフィルターで本文が探せないときは、絞り込みの対象に「本文」が入っていないことがあります。メッセージ一覧の上のバーの検索欄の下（または横）に、「送信者」「受信者」「件名」「本文」の選択肢が出ます。探したいものにチェックを入れて、もう一度入力します。バーが見えないときは、Ctrl＋Shift＋K（Mac は ⌘＋Shift＋K）で表示を切り替えられます。</p>
@@ -115,18 +124,19 @@
 <ul>
 <li>短い語で探す。「見積書の件」より「見積」のほうが見つかりやすくなります。</li>
 <li>表記ゆれを疑う。「見積もり」「お見積り」「御見積」のように、同じ意味でも書き方が分かれます。</li>
-<li>全角と半角、大文字と小文字を変えてみる。</li>
+<li>全角と半角を確認する。全体の検索では大文字と小文字を変えても結果は同じです。</li>
 <li>差出人や期間で絞ってから探す（クイックフィルターの「送信者」）。</li>
 <li>Thunderbird を最新の版にする。検索まわりの不具合は、更新で直ることがあります。</li>
 </ul>
 
 <h2 id="s8">それでも直らないとき</h2>
-<p>日本語は語と語の間に空白がないため、全文検索の索引が語の切れ目を正しくつかめず、一部のメールしか引っかからないことがあります。手順1の「メッセージを検索」なら確実ですが、そのたびに条件を入れる手間と、待つ時間がかかります。メールが数万通ある場合は、特に遅く感じます。</p>
+<p>日本語は語と語の間に空白がないため、全文検索の索引が語の切れ目を正しくつかめず、一部のメールしか引っかからないことがあります。手順1の「メッセージを検索」で本文を指定する方法もありますが、そのたびに条件を入れる手間と、待つ時間がかかります。メールが数万通ある場合は、特に遅く感じます。</p>
 
 <h2 id="s9">日本語の本文を、取りこぼしにくく探したい人へ</h2>
 <p>私たちが作っている <a href="/ai-mail-auto/?from=thunderbird-kensaku-hit-shinai">AI Mail Auto for Thunderbird</a> は、Thunderbird の索引に頼らず、アドオンが日本語向けの索引を手元の PC に作ります。本文・件名・差出人・宛先を部分一致で探せて、この検索は直近3か月のメールまで無料でずっと使えます（AI の下書きなどは、14日間のお試しのあと月 ¥980）。上の手順で足りるなら、入れなくて大丈夫です。</p>
 <p>会社で何人かで使うなら、<a href="/ai-mail-auto/business/?from=thunderbird-kensaku-hit-shinai">会社向けの契約</a>もあります。1人 月 ¥980（税込）・2人からで、請求書払い（銀行振込）もできます。管理者は会社のドメインを登録するだけで、社員はそれぞれ自分で入れて使い始められます。</p>
 
+<div class="jr-faq" id="faq"><h2 class="jr-h2">よくある質問</h2><div class="faq"><details><summary>Thunderbird で本文を検索してもヒットしないのはなぜですか？</summary><p>まず、検索するフォルダーと「本文」の指定を確認します。IMAP なら本文が手元に保存されているかも確かめます。上部の検索だけで見つからない場合は、語の区切りや索引の状態も関係します。</p></details><details><summary>引用符で囲めば、件名が完全に一致するメールだけが出ますか？</summary><p>いいえ。上部の検索で二重引用符を使うと語の並びを指定できますが、前後に別の語があるメールや、本文にそのフレーズがあるメールも候補です。</p></details></div></div>
 <aside class="jr-author" id="author" aria-label="この記事を書いた人">
   <div class="jr-author-mark"><img src="/assets/brand/pohoda-mark.svg" alt="" width="26" height="26" loading="lazy"></div>
   <div><p class="jr-author-name">杉本 啓輔（Pohoda）</p>

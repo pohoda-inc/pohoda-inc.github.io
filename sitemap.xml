@@ -117,7 +117,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/personal-training-karte-template.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-katachi-plus.png</image:loc></image:image>
@@ -840,7 +840,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/articles/thunderbird-kensaku-hit-shinai/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1200,6 +1200,10 @@
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/articles/thunderbird-policies-json-kaisha/</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/career-mendan-shitsumon.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://pohoda.jp/journal/jinzai-shoukai-suisenbun.html</loc>
