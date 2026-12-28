@@ -4,6 +4,7 @@
 // pohoda-site と pohoda-legal で同じファイル。法務側には 404.html が無いので本体のものを借りる。
 // 移した古いページ（0秒で移動する HTML の代わりに 301 で転送する。2026-11-24）。
 const MOVED = {
+  "/%23apps": "https://pohoda.jp/#apps", // Instagram のプロフィールのリンクが # を %23 にしたとき
   "/glidwell-story.html": "https://pohoda.jp/glidwell.html#screens-detail",
   "/graph-story.html": "https://pohoda.jp/graph.html#screens-detail",
   "/journal/bukken-hikaku-houhou.html": "https://yane.pohoda.jp/guide/bukken-hikaku-houhou",

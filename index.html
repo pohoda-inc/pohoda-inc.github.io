@@ -467,6 +467,7 @@
 })();
 </script>
 
+<!-- Instagram は # の後ろに ?utm_… を足すので、外してからその場所へ飛ぶ --><script>if(/^#[\w-]+\?/.test(location.hash)){var h=location.hash.split("?")[0];history.replaceState(null,"",location.pathname+location.search+h);var t=document.getElementById(h.slice(1));if(t)t.scrollIntoView({behavior:"instant"})}</script>
 <script type="module" src="/assets/home/hero-shader.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
