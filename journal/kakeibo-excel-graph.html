@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/styles.css?v=23">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":"家計簿をエクセルでグラフにする方法｜円・棒・折れ線（テンプレートつき）","description":"家計簿をエクセルでグラフにする手順を説明します。費目別の円グラフ、月ごとの棒グラフ、推移の折れ線グラフの作り方と、SUMIFS で集計する見本のエクセル（xlsx）を配布します。","image":["https://pohoda.jp/assets/og/og-graph.png"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"ja","articleSection":"数字の記録","author":{"@type":"Person","name":"杉本 啓輔","url":"https://pohoda.jp/operator.html"},"publisher":{"@type":"Organization","name":"Pohoda","url":"https://pohoda.jp/","logo":{"@type":"ImageObject","url":"https://pohoda.jp/apple-touch-icon.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pohoda.jp/journal/kakeibo-excel-graph.html"}}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"家計簿をエクセルでグラフにする方法｜円・棒・折れ線（テンプレートつき）","description":"家計簿をエクセルでグラフにする手順を説明します。費目別の円グラフ、月ごとの棒グラフ、推移の折れ線グラフの作り方と、SUMIFS で集計する見本のエクセル（xlsx）を配布します。","image":["https://pohoda.jp/assets/og/og-graph.png"],"datePublished":"2026-12-26","dateModified":"2026-12-30","inLanguage":"ja","articleSection":"数字の記録","author":{"@type":"Person","name":"杉本 啓輔","url":"https://pohoda.jp/operator.html"},"publisher":{"@type":"Organization","name":"Pohoda","url":"https://pohoda.jp/","logo":{"@type":"ImageObject","url":"https://pohoda.jp/apple-touch-icon.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pohoda.jp/journal/kakeibo-excel-graph.html"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://pohoda.jp/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://pohoda.jp/journal/"},{"@type":"ListItem","position":3,"name":"数字の記録","item":"https://pohoda.jp/journal/#kazu"}]}
@@ -65,7 +65,7 @@
       <div class="jr-tags"><a class="jr-app" href="/graph.html"><img src="/assets/graph-icon.png" alt="" width="22" height="22">Graph</a><span class="jr-theme">数字の記録</span><span class="jr-theme is-sheet">エクセルつき</span></div>
       <h1>家計簿を<wbr>エクセルでグラフにする方法<wbr>（テンプレートつき）</h1>
       <p class="jr-lead">費目別の円グラフ、月ごとの棒グラフ、費目ごとの推移の折れ線グラフを、エクセルで作る手順です。SUMIFS で集計する見本のファイル（xlsx）を配布します。</p>
-      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-26">2026年12月26日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-26">2026年12月26日</time></dd></div><div><dt>読む目安</dt><dd>約8分</dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-12-26">2026年12月26日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-30">2026年12月30日</time></dd></div><div><dt>読む目安</dt><dd>約8分</dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
     </div>
   </header>
 
@@ -142,7 +142,7 @@
 
 <h2 id="app">Graph について</h2>
 <p>この記事は Graph の開発元 Pohoda が書いています。Graph は、暮らしの数字を「＋」から2タップで記録し、グラフにする iPhone アプリです。家計簿アプリではないため、支出の明細を1件ずつ記録したり、費目に自動で分けたりする機能はありません。月ごとの支出の合計・貯金額・収入など、「毎月の数字の推移」を残す使い方に向いています。</p>
-<p>記録すると、推移のグラフ・前回比・サマリー（開始時点・最高・最安・平均）が自動で整い、折れ線でも棒でも見られます。記録は端末の中に保存され、AI・通信・広告はありません。明細のあるエクセルの家計簿は続けながら、月の合計だけをアプリに残す、という使い方もできます。</p>
+<p>記録すると、推移のグラフ・前回比・サマリー（開始時点・最高・最安・平均）が自動で整い、折れ線でも棒でも見られます。記録は端末の中と、自分の iCloud のバックアップに保存され、AI・広告はありません。明細のあるエクセルの家計簿は続けながら、月の合計だけをアプリに残す、という使い方もできます。</p>
 
 <h2 id="src">参考にした公式の情報</h2>
 <ul>
@@ -157,7 +157,7 @@
   <div class="jr-appcard-main">
     <div class="jr-appcard-id"><img src="/assets/graph-icon.png" alt="Graph のアイコン" width="56" height="56" loading="lazy"><div><p class="jr-appcard-name">Graph</p><p class="jr-appcard-kind">暮らしの数字を2タップで記録して、グラフにする iOS アプリ</p></div></div>
     <p class="jr-appcard-benefit">月ごとの合計や貯金額などを2タップで記録すると、折れ線・棒の推移グラフと前回比が自動で整います。</p>
-    <ul><li>「＋」から数字を打つだけ。単位と日付は自動</li><li>折れ線も棒も。推移・前回比・サマリー（開始時点・最高・最安・平均）が自動で整う</li><li>記録はすべて端末の中。AI・通信・広告はない</li></ul>
+    <ul><li>「＋」から数字を打つだけ。単位と日付は自動</li><li>折れ線も棒も。推移・前回比・サマリー（開始時点・最高・最安・平均）が自動で整う</li><li>記録は端末の中と、自分の iCloud のバックアップに。AI・広告はない</li></ul>
     <p class="jr-appcard-price">自作の指標は3つ、記録は指標ごとに12件まで。それ以上は、サポーター（買い切り ¥980・税込）で上限がなくなります。</p>
     <div class="jr-appcard-actions"><a class="btn btn-primary" href="/go/6785250301?at=card&amp;from=kakeibo-excel-graph" rel="nofollow" data-at="card">App Store で入手</a><a class="btn btn-ghost" href="/graph.html">製品ページを見る</a></div>
     <p class="jr-qr"><img src="/assets/qr/6785250301.svg" alt="App Store を開く QR コード" width="96" height="96" loading="lazy"><span>パソコンで読んでいる方は、iPhone のカメラでこのコードを読み取ると App Store が開きます。</span></p>
