@@ -467,6 +467,24 @@
 })();
 </script>
 
+<script>
+(function(){
+  const u=new URL(location.href);
+  let via=u.searchParams.get("via");
+  if(!via && /^#apps(?:\?|$)/.test(u.hash)){
+    const host=document.referrer ? new URL(document.referrer).hostname : "";
+    if(/(^|\.)instagram\.com$/.test(host)||/Instagram/i.test(navigator.userAgent)||/[?&]utm_source=ig(?:&|$)/.test(u.hash)) via="ig";
+    else if(/(^|\.)threads\.(net|com)$/.test(host)) via="threads";
+    else if(/(^|\.)youtube\.com$/.test(host)) via="yt";
+  }
+  if(!["ig","threads","yt"].includes(via)) return;
+  const codes=new Map(Object.entries({"6826817393": "costs", "6785250301": "graph", "6813791048": "onecrm", "6815231799": "katachiplus", "6784926716": "katachi", "6776073636": "kit", "6836320041": "dayday", "6815232764": "utility", "6785211683": "glidwell", "6818479447": "preinterview", "6817768169": "yane", "6846631316": "limitos", "6835417382": "dayglyph", "6843331276": "oneinventory", "6849480274": "bake", "6849050833": "yorichika"}));
+  for(const a of document.querySelectorAll('a[href^="https://apps.apple.com/"]')){
+    const match=new URL(a.href).pathname.match(/[/]id([0-9]+)\/?$/);
+    if(match && codes.has(match[1])) a.href="/v/"+via+"/"+codes.get(match[1]);
+  }
+})();
+</script>
 <!-- Instagram は # の後ろに ?utm_… を足すので、外してからその場所へ飛ぶ --><script>if(/^#[\w-]+\?/.test(location.hash)){var h=location.hash.split("?")[0];history.replaceState(null,"",location.pathname+location.search+h);var t=document.getElementById(h.slice(1));if(t)t.scrollIntoView({behavior:"instant"})}</script>
 <script type="module" src="/assets/home/hero-shader.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0edf017e187e4defbdbfdf457f3a7f1a"}'></script><!-- End Cloudflare Web Analytics -->

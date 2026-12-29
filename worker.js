@@ -34,6 +34,7 @@ const MOVED = {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.pathname.startsWith("/v/")) return videoLink(url, request, env);
     if (MOVED[url.pathname]) return Response.redirect(MOVED[url.pathname], 301);
     if (url.pathname.startsWith("/media-entry/")) return entry(url,request,env);
     if (url.pathname.startsWith("/go/")) return go(url, request, env);
@@ -204,4 +205,26 @@ async function yWelcome(env, to, code, token, fromPair) {
   ].filter((l, i, a) => !(l === "" && a[i - 1] === "")).join("\n");
   await env.EMAIL.send({ to, from: { name: m[1], email: m[2] }, subject: "ヨリチカの先行登録を受け付けました", text,
     headers: { "List-Unsubscribe": `<https://pohoda.jp/yorichika/api/unsub?t=${token}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } });
+}
+
+// SNSのプロフィールと投稿を別集計。行き先は公開済みのアプリに限定。
+const videoApps = new Map(Object.entries({"costs": "6826817393", "graph": "6785250301", "onecrm": "6813791048", "katachiplus": "6815231799", "katachi": "6784926716", "kit": "6776073636", "dayday": "6836320041", "utility": "6815232764", "glidwell": "6785211683", "preinterview": "6818479447", "yane": "6817768169", "limitos": "6846631316", "dayglyph": "6835417382", "oneinventory": "6843331276", "bake": "6849480274", "yorichika": "6849050833"}));
+function videoLink(url, request, env) {
+  const m = /^\/v\/(yt|ig|threads)(?:\/([a-z0-9]+))?\/?$/.exec(url.pathname);
+  if (!m || (m[2] && !videoApps.has(m[2]))) return new Response(null,{status:404});
+  if (!["GET","HEAD"].includes(request.method)) return new Response(null,{status:405});
+  const [,channel,app] = m;
+  const id = videoApps.get(app);
+  const source = url.searchParams.get("via")==="post" ? "post" : "profile";
+  const dest = id ? "https://apps.apple.com/jp/app/id"+id+"?pt=128987033&ct="+channel+"-"+app+"&mt=8"
+                  : "https://pohoda.jp/?via="+channel+"#apps";
+  const ua=request.headers.get("user-agent")||"";
+  const purpose=(request.headers.get("purpose")||"")+" "+(request.headers.get("sec-purpose")||"");
+  if (request.method==="GET" && ua && !BOT.test(ua) && !/prefetch|prerender/i.test(purpose)) {
+    try {
+      if (id) env.GO.writeDataPoint({indexes:[id],blobs:[id,source,"video-"+source,/iPhone|iPad/i.test(ua)?"ios":"other",channel],doubles:[1]});
+      else env.MEDIA.writeDataPoint({indexes:[channel],blobs:[channel,"video-profile"],doubles:[1]});
+    } catch { /* 記録が失敗しても転送は続ける */ }
+  }
+  return new Response(null,{status:302,headers:{Location:dest,"Cache-Control":"no-store","X-Robots-Tag":"noindex"}});
 }
