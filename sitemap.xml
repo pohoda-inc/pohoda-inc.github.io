@@ -90,7 +90,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-default.png</image:loc></image:image>
   </url>
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/kintore-menu-hyo-template.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-katachi.png</image:loc></image:image>
@@ -124,14 +124,14 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/anken-kanrihyo-template.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-one-crm.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://pohoda.jp/journal/kokyaku-kanrihyo-excel.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-one-crm.png</image:loc></image:image>
@@ -1202,6 +1202,10 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
+    <loc>https://pohoda.jp/journal/neage-service-getsugaku.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://pohoda.jp/journal/career-mendan-shitsumon.html</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -1211,7 +1215,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/neage-ritsu-keisan.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://pohoda.jp/limitos.html</loc>

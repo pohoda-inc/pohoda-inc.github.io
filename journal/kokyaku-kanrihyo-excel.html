@@ -20,7 +20,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="article:published_time" content="2026-10-31">
-<meta property="article:modified_time" content="2026-12-17">
+<meta property="article:modified_time" content="2026-12-30">
 <meta property="article:author" content="https://pohoda.jp/operator.html">
 <meta property="article:section" content="顧客管理・カルテ">
 <meta name="twitter:card" content="summary_large_image">
@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/styles.css?v=23">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":"顧客管理表のエクセルの作り方｜無料テンプレート（xlsx・印刷用）つき","description":"顧客管理表をエクセルで作る方法を、顧客と来店の2シートと関数で整理。アプリに取り込める列名の無料xlsxと、印刷用の列設計シート（A4）を配布します。個人事業主・サロン向け。","image":["https://pohoda.jp/assets/og/og-one-crm.png"],"datePublished":"2026-10-31","dateModified":"2026-12-17","inLanguage":"ja","articleSection":"顧客管理・カルテ","author":{"@type":"Person","name":"杉本 啓輔","url":"https://pohoda.jp/operator.html"},"publisher":{"@type":"Organization","name":"Pohoda","url":"https://pohoda.jp/","logo":{"@type":"ImageObject","url":"https://pohoda.jp/apple-touch-icon.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pohoda.jp/journal/kokyaku-kanrihyo-excel.html"}}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"顧客管理表のエクセルの作り方｜無料テンプレート（xlsx・印刷用）つき","description":"顧客管理表をエクセルで作る方法を、顧客と来店の2シートと関数で整理。アプリに取り込める列名の無料xlsxと、印刷用の列設計シート（A4）を配布します。個人事業主・サロン向け。","image":["https://pohoda.jp/assets/og/og-one-crm.png"],"datePublished":"2026-10-31","dateModified":"2026-12-30","inLanguage":"ja","articleSection":"顧客管理・カルテ","author":{"@type":"Person","name":"杉本 啓輔","url":"https://pohoda.jp/operator.html"},"publisher":{"@type":"Organization","name":"Pohoda","url":"https://pohoda.jp/","logo":{"@type":"ImageObject","url":"https://pohoda.jp/apple-touch-icon.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://pohoda.jp/journal/kokyaku-kanrihyo-excel.html"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://pohoda.jp/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://pohoda.jp/journal/"},{"@type":"ListItem","position":3,"name":"顧客管理・カルテ","item":"https://pohoda.jp/journal/#kokyaku"}]}
@@ -65,7 +65,7 @@
       <div class="jr-tags"><a class="jr-app" href="/one-crm.html"><img src="/assets/onecrm-icon.png" alt="" width="22" height="22">One CRM</a><span class="jr-theme">顧客管理・カルテ</span><span class="jr-theme is-sheet">エクセル（xlsx）・印刷用シートつき</span></div>
       <h1>顧客管理表の<wbr>エクセルの<wbr>作り方｜<wbr>無料テンプレート<wbr>（xlsx・印刷用）つき</h1>
       <p class="jr-lead">顧客管理表は、1シートに詰め込むと、すぐに崩れます。顧客と来店の2シートに分ける作り方と、最後に来た日・回数・累計・今月を出す関数を整理しました。そのまま使える xlsx と、印刷用の列設計シートを無料で配布します。</p>
-      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-10-31">2026年10月31日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-17">2026年12月17日</time></dd></div><div><dt>読む目安</dt><dd>約7分</dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
+      <dl class="jr-meta"><div><dt>公開</dt><dd><time datetime="2026-10-31">2026年10月31日</time></dd></div><div><dt>更新</dt><dd><time datetime="2026-12-30">2026年12月30日</time></dd></div><div><dt>読む目安</dt><dd>約7分</dd></div><div><dt>書いた人</dt><dd><a href="#author">杉本 啓輔</a></dd></div></dl>
     </div>
   </header>
 
@@ -94,6 +94,14 @@
 <tr><th>はじめにシート</th><td>使い方と、取り込みの手順です。</td></tr>
 </table>
     <p>下の列設計シート（印刷用）は顧客IDでつなぐ作りですが、この xlsx は<strong>名前</strong>でつなぎます。アプリが名前で顧客と来店をつなぐためです。同じ名前の人が2人以上いるときは、名前に区別（例：山田 花子（B））をつけてください。</p>
+    <h3>購入履歴の記入例。同じ日に2点買ったら何行にする？</h3>
+    <p>来店回数を知りたいときは、1回の来店を1行にまとめます。例えば、山田 花子さんが同じ日にシャンプーとブラシを買い、後日シャンプーだけを買いに来たとします。<a href="/assets/kokyaku-kanrihyo-excel.xlsx">配布ファイル</a>の見本を消し、「顧客」に名前を1回登録してから、「来店」に次の2行を入力します。日付と金額は架空の例です。</p>
+<table class="stack">
+<tr><th>12月3日</th><td>お客様は「山田 花子」、メニューは「店販」。内容に「シャンプー 2,000円、ブラシ 1,200円」、金額に「3200」と入力します。</td></tr>
+<tr><th>12月18日</th><td>同じ名前とメニューで、内容に「シャンプー 1本」、金額に「2000」と入力します。</td></tr>
+</table>
+    <p>両方の日付が過ぎたら、「集計」で最後に来た日が12月18日、回数が2回、累計が5,200円になるかを確認します。商品別に3行に分けると、合計金額は同じでも回数が3回になります。配布表の回数は、名前が一致する今日までの来店行を数えているためです。</p>
+    <p>商品ごとの残りの本数も知りたい店では、顧客の購入履歴とは別に、<a href="/one-inventory.html">One Inventory</a>で入荷や販売を記録して在庫を確認できます。</p>
     <h3>One CRM に取り込むとき</h3>
     <ol class="jr-steps">
       <li>顧客シートを開き、「名前を付けて保存」で CSV（コンマ区切り）にして保存します。Excel は開いているシートだけが保存されます。</li>
