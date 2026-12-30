@@ -90,7 +90,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-default.png</image:loc></image:image>
   </url>
@@ -1179,7 +1179,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/personal-gym-yoyaku-kanri.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/articles/outlook-pst-thunderbird-import/</loc>
@@ -1200,6 +1200,10 @@
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/articles/thunderbird-policies-json-kaisha/</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/lesson-kiroku-app.html</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://pohoda.jp/journal/neage-service-getsugaku.html</loc>
@@ -1239,7 +1243,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/personal-gym-denshi-karte.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://pohoda.jp/journal/pilates-karte-template.html</loc>
