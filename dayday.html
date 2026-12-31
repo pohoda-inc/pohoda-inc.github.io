@@ -51,7 +51,7 @@
 }
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "録音を隠せますか？", "acceptedAnswer": {"@type": "Answer", "text": "隠せません。録音は自分で始めて自分で止め、録音中は iPhone と Apple Watch のマイクの表示が出ます。録音するのは、自分が参加している会話だけにしてください。"}}, {"@type": "Question", "name": "音声や文字起こしはどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone と Apple Watch の中だけです。Pohoda のサーバーはありません。アプリを削除すると消えます。"}}, {"@type": "Question", "name": "報告づくりでデータは外に出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "設定で「Private Cloud Compute を使う」を選んだときだけ、文字にした文章（音声は含みません）を Apple の Private Cloud Compute で処理します。週のふり返りも同じ仕組みで、日ごとの報告の文章だけを使います。「端末内だけで使う」を選ぶと外には出ませんが、報告は簡易な形になり、週のふり返りは作りません。"}}, {"@type": "Question", "name": "書き出した記録は証拠になりますか？", "acceptedAnswer": {"@type": "Answer", "text": "書き出しは記録を手元に残すための機能で、証拠としての効力を約束するものではありません。使うときは、弁護士などの専門家にご相談ください。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "録音を隠せますか？", "acceptedAnswer": {"@type": "Answer", "text": "隠せません。録音は自分で始めて自分で止め、録音中は iPhone と Apple Watch のマイクの表示が出ます。録音するのは、自分が参加している会話だけにしてください。"}}, {"@type": "Question", "name": "音声や文字起こしはどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone と Apple Watch の中です。設定でバックアップをオンにしたときだけ、文字起こしや報告を、あなた自身の iCloud にも残します（音声は入りません）。Pohoda のサーバーはありません。アプリを削除すると端末の中の記録は消えますが、iCloud のバックアップは残ります。"}}, {"@type": "Question", "name": "報告づくりでデータは外に出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "設定で「Private Cloud Compute を使う」を選んだときだけ、文字にした文章（音声は含みません）を Apple の Private Cloud Compute で処理します。週のふり返りも同じ仕組みで、日ごとの報告の文章だけを使います。「端末内だけで使う」を選ぶと外には出ませんが、報告は簡易な形になり、週のふり返りは作りません。"}}, {"@type": "Question", "name": "書き出した記録は証拠になりますか？", "acceptedAnswer": {"@type": "Answer", "text": "書き出しは記録を手元に残すための機能で、証拠としての効力を約束するものではありません。使うときは、弁護士などの専門家にご相談ください。"}}]}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://pohoda.jp/"}, {"@type": "ListItem", "position": 2, "name": "DayDay", "item": "https://pohoda.jp/dayday.html"}]}
@@ -153,6 +153,10 @@
           <h3><span class="dot"></span>見られたくない記録のために</h3>
           <p>アプリを開くときの Face ID。通知には中身が出ません。音声・文字起こし・報告は、日ごと・期間ごとにいつでも消せます。</p>
         </div>
+        <div class="feature">
+          <h3><span class="dot"></span>iCloud にバックアップ（使いたい人だけ）</h3>
+          <p>文字起こしや報告を、あなた自身の iCloud にバックアップし、日付を選んで戻せます。最初はオフです。音声は入りません。</p>
+        </div>
       </div>
     </div>
   </section>
@@ -183,7 +187,7 @@
     <div class="wrap narrow">
       <div class="section-label">プライバシー</div>
       <h2>録音は、手元の端末の中に。</h2>
-      <p class="lead">音声・文字起こし・報告は iPhone と Apple Watch の中だけに保存します。Pohoda のサーバーはなく、アカウント登録も広告もありません。報告と週のふり返りを作る Private Cloud Compute は、選んだときだけ使います。詳しくは <a href="./legal/privacy.html#dayday">プライバシーポリシー</a> をご覧ください。</p>
+      <p class="lead">音声・文字起こし・報告は iPhone と Apple Watch の中に保存します。あなた自身の iCloud へのバックアップは、設定でオンにしたときだけです。Pohoda のサーバーはなく、アカウント登録も広告もありません。報告と週のふり返りを作る Private Cloud Compute は、選んだときだけ使います。詳しくは <a href="./legal/privacy.html#dayday">プライバシーポリシー</a> をご覧ください。</p>
       <p class="lead" style="font-size:13.5px;">録音するのは、自分が参加している会話だけにしてください。文字起こしと報告は自動の処理による結果で、聞き間違いを含むことがあります。書き出した記録の法的な効力は約束しません。</p>
     </div>
   </section>
@@ -195,7 +199,7 @@
       <div class="section-label">よくある質問</div>
       <div class="faq">
         <details><summary>録音を隠せますか？</summary><p>隠せません。録音は自分で始めて自分で止め、録音中は iPhone と Apple Watch のマイクの表示が出ます。録音するのは、自分が参加している会話だけにしてください。</p></details>
-        <details><summary>音声や文字起こしはどこに保存されますか？</summary><p>iPhone と Apple Watch の中だけです。Pohoda のサーバーはありません。アプリを削除すると消えます。</p></details>
+        <details><summary>音声や文字起こしはどこに保存されますか？</summary><p>iPhone と Apple Watch の中です。設定でバックアップをオンにしたときだけ、文字起こしや報告を、あなた自身の iCloud にも残します（音声は入りません）。Pohoda のサーバーはありません。アプリを削除すると端末の中の記録は消えますが、iCloud のバックアップは残ります。</p></details>
         <details><summary>報告づくりでデータは外に出ますか？</summary><p>設定で「Private Cloud Compute を使う」を選んだときだけ、文字にした文章（音声は含みません）を Apple の Private Cloud Compute で処理します。週のふり返りも同じ仕組みで、日ごとの報告の文章だけを使います。「端末内だけで使う」を選ぶと外には出ませんが、報告は簡易な形になり、週のふり返りは作りません。</p></details>
         <details><summary>書き出した記録は証拠になりますか？</summary><p>書き出しは記録を手元に残すための機能で、証拠としての効力を約束するものではありません。使うときは、弁護士などの専門家にご相談ください。</p></details>
       </div>
