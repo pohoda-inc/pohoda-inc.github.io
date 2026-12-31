@@ -48,6 +48,7 @@
   - テンプレート：[顧客管理表のエクセルの作り方](https://pohoda.jp/journal/kokyaku-kanrihyo-excel.html)
   - テンプレート：[美容室のカウンセリングシート・顧客カルテのテンプレート](https://pohoda.jp/journal/salon-counseling-sheet-template.html)
   - テンプレート：[案件管理表のテンプレート](https://pohoda.jp/journal/anken-kanrihyo-template.html)
+  - 解説：[商談記録アプリの選び方｜外回りのあとに残す3行と、次の電話のかけ方](https://pohoda.jp/journal/shodan-kiroku-app.html)
   - テンプレート：[対応履歴の書き方と管理表のテンプレート](https://pohoda.jp/journal/taiou-rireki-kanrihyo.html)
 - [One Inventory（小さなお店の在庫管理）](https://pohoda.jp/one-inventory.html)：入荷と使用を記録すると、今の数・足りないもの・期限の近いものが分かる在庫管理。棚卸し・発注リスト・バーコード・レジに対応し、スタッフと共有できる。品目20件まで無料、Pro は記録する人1人 月 ¥980。iPhone・iPad・Mac。
   - 読みもの：[個人事業主の棚卸表の書き方（記入例つき・エクセル）](https://pohoda.jp/journal/tanaoroshi-hyo-kojin-jigyonushi.html)

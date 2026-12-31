@@ -124,7 +124,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/anken-kanrihyo-template.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-one-crm.png</image:loc></image:image>
@@ -348,7 +348,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/mogi-mensetsu-yarikata-shiensha.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-pre-interview.png</image:loc></image:image>
@@ -915,7 +915,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/articles/thunderbird-houjin-riyou/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1013,7 +1013,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/kokyaku-kanri-app-erabikata.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1200,6 +1200,10 @@
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/articles/thunderbird-policies-json-kaisha/</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/shodan-kiroku-app.html</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://pohoda.jp/journal/lesson-kiroku-app.html</loc>
