@@ -90,7 +90,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-default.png</image:loc></image:image>
   </url>
@@ -406,7 +406,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/kintore-diet-kiroku-hoho.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-katachi.png</image:loc></image:image>
     <image:image><image:loc>https://pohoda.jp/assets/screens/katachi-v2-record.jpg</image:loc></image:image>
@@ -860,7 +860,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/articles/thunderbird-addon-osusume-2026/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -870,7 +870,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/articles/thunderbird-benri/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -880,7 +880,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/ai-mail-auto/articles/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1048,7 +1048,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/kintore-juuryou-nobinai.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pohoda.jp/assets/og/og-katachi.png</image:loc></image:image>
@@ -1451,7 +1451,7 @@
   </url>
   <url>
     <loc>https://pohoda.jp/journal/kintore-juuryou-agehaba.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://pohoda.jp/journal/kintore-juuryou-ageru-timing.html</loc>
@@ -1680,5 +1680,17 @@
   <url>
     <loc>https://pohoda.jp/legal/yorichika-terms.html</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/ai-mail-auto/articles/thunderbird-kensaku-addon/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pohoda.jp/journal/kensui-kiroku-app.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

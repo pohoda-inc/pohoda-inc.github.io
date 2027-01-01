@@ -7,6 +7,7 @@
 ## iPhone アプリ（用途別）
 
 - [KATACHI（体型記録・筋トレ記録）](https://pohoda.jp/katachi.html)：筋トレ・体重・体脂肪・体型写真をひとつに記録し、前回を超える次の目標と推移のグラフを見せる iPhone アプリ。Apple Watch でも記録できる（Pro）。
+  - 解説：[懸垂の記録アプリの選び方｜最高回数と合計を分ける3日分の例](https://pohoda.jp/journal/kensui-kiroku-app.html)
   - 比較：[筋トレ記録アプリの選び方と比較（2026）](https://pohoda.jp/journal/kintore-kiroku-app-erabikata.html)
   - 解説：[iPhoneのヘルスケアで体重と筋トレを記録する方法【2026】](https://pohoda.jp/journal/iphone-healthcare-taiju-kintore-kiroku.html)
   - 解説：[ヘルスケアに筋トレを記録する方法｜Watch・フィットネス](https://pohoda.jp/journal/healthcare-kintore-kiroku.html)
@@ -111,6 +112,7 @@
 - [DriveScape（絶景ドライブ）](https://pohoda.jp/drivescape.html)：編集部が全国から選んだ絶景ロードを、都道府県ごとの一覧や地図から、いま見頃かどうかと所要時間で選べる Web サービス（https://drivescape.pohoda.jp/）。気になった道はワンタップで Google マップへ。アカウント不要。自治体・観光協会向けに、写真提供で掲載（1本 ¥30,000・税別）と実走取材（1本 ¥90,000・税別＋実費）があり、どちらも PR と明記する（https://drivescape.pohoda.jp/partners）。
 
 - [AI Mail Auto for Thunderbird（日本語のメール検索と AI の下書き）](https://pohoda.jp/ai-mail-auto/)：Thunderbird 128 以降のアドオン。日本語の本文まで探せる検索（直近3か月は無料・全期間は買い切り ¥980）と、返信が必要なメールへの AI の下書き・分類・修正からの学習（14日間お試し・月 ¥980）。自動送信はしません。
+  - 解説：[Thunderbirdのメール検索アドオンを選ぶ｜3通で試す方法](https://pohoda.jp/ai-mail-auto/articles/thunderbird-kensaku-addon/)
   - 解説：[Outlook から Thunderbird へ移行する手順 2026](https://pohoda.jp/ai-mail-auto/articles/outlook-thunderbird-ikou/)
   - 解説：[Outlook の PST を Thunderbird に取り込む方法](https://pohoda.jp/ai-mail-auto/articles/outlook-pst-thunderbird-import/)
   - 解説：[Thunderbird を会社でまとめて入れる方法（policies.json）](https://pohoda.jp/ai-mail-auto/articles/thunderbird-policies-json-kaisha/)
